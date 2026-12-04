@@ -1,0 +1,26 @@
+# Équipe : CAPELLO
+# Repo   : zo9lifa/fieldready
+team-name: "CAPELLO"
+repo: "zo9lifa/fieldready"
+identity-hash: "05958440d50c72d5fcdacca112b46abaefd55a4e7ebc4c879c8c2114c40c9c35"
+sonar-org: "zo9lifa"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "CAPELLO"
+      identity-hash: "05958440d50c72d5fcdacca112b46abaefd55a4e7ebc4c879c8c2114c40c9c35"
+      sonar-org: "zo9lifa"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
