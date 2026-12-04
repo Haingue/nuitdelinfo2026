@@ -1,0 +1,26 @@
+# Équipe : Equipe 7
+# Repo   : Erwan-7/musee-2046
+team-name: "Equipe 7"
+repo: "Erwan-7/musee-2046"
+identity-hash: "6bce864e2ccf86cc28856aba5f971e8ba8326ca49059c210a49f6dd990019037"
+sonar-org: "erwan-7"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "Equipe 7"
+      identity-hash: "6bce864e2ccf86cc28856aba5f971e8ba8326ca49059c210a49f6dd990019037"
+      sonar-org: "erwan-7"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
