@@ -1,0 +1,26 @@
+# Équipe : portail de cookies
+# Repo   : Amaxi76/nuitdelinfo
+team-name: "portail de cookies"
+repo: "Amaxi76/nuitdelinfo"
+identity-hash: "f00368ec652d444e71bb2b187dce63b7a14103756211ab9f02c71d053817238f"
+sonar-org: "amaxi76"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "portail de cookies"
+      identity-hash: "f00368ec652d444e71bb2b187dce63b7a14103756211ab9f02c71d053817238f"
+      sonar-org: "amaxi76"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
