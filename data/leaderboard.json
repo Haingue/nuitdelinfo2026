@@ -1,27 +1,86 @@
 [
   {
-    "team": "spyder edn",
-    "repo": "SamiIlyas-Nouicer/Woovy",
-    "score": 96.02,
+    "team": "Root Access",
+    "repo": "youssef-ayari/NI2018",
+    "score": 97.95,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 7.5,
-      "heijunka": 8.52,
+      "resilience": 10.0,
+      "heijunka": 7.95,
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:47:16.287253+00:00",
+    "timestamp": "2026-12-04T03:05:11.726935+00:00",
     "details": {
       "measures": {
-        "coverage": "100.0",
+        "coverage": "69.2",
         "code_smells": "0",
         "security_rating": "1.0",
         "sqale_debt_ratio": "0.0",
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 236,
+      "commits": 50,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 4,
+      "identity": {
+        "ok": true,
+        "expected_hash": "bcf867df001657f4ecfb5172ef3969c4bdcfc5e33c1b2271572e4fb1fea41fa6",
+        "repo_id": 1482445863,
+        "created_at": "2026-12-03T17:10:57Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 2,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/NI2018/NI2018/frontend), Node (/__w/NI2018/NI2018/backend)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 69.2,
+        "technical_debt_minutes": 0.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 0.0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 1
+  },
+  {
+    "team": "spyder edn",
+    "repo": "SamiIlyas-Nouicer/Woovy",
+    "score": 95.52,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 7.5,
+      "heijunka": 8.02,
+      "bonus_malus": 0.0
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T03:03:21.642912+00:00",
+    "details": {
+      "measures": {
+        "coverage": "99.9",
+        "code_smells": "0",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "0",
+        "sqale_rating": "1.0"
+      },
+      "commits": 241,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 3,
       "identity": {
@@ -44,69 +103,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 100.0,
+        "coverage_percent": 99.9,
         "technical_debt_minutes": 0.0,
         "technical_debt_ratio_percent": 0.0,
         "code_smells": 0.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 1
-  },
-  {
-    "team": "MM Restaurant",
-    "repo": "Funaki25/heritage-2046",
-    "score": 94.79,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 20,
-      "resilience": 0.0,
-      "heijunka": 9.79,
-      "bonus_malus": 5.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T02:44:25.956502+00:00",
-    "details": {
-      "measures": {
-        "coverage": "98.1",
-        "code_smells": "52",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.1",
-        "sqale_index": "260",
-        "sqale_rating": "1.0"
-      },
-      "commits": 101,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
-      "identity": {
-        "ok": true,
-        "expected_hash": "46339315012208279a782f8361984402fc37b75eddac22bdfaf6298492f9cf0e",
-        "repo_id": 1482468816,
-        "created_at": "2026-12-03T17:31:20Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/heritage-2046/heritage-2046)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 98.1,
-        "technical_debt_minutes": 260.0,
-        "technical_debt_ratio_percent": 0.1,
-        "code_smells": 52.0,
         "supply_chain": 5,
         "total": 60
       },
@@ -120,16 +120,16 @@
   {
     "team": "RedRum",
     "repo": "NDI2026/machine-a-souvenirs",
-    "score": 94.72,
+    "score": 94.88,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
       "resilience": 0.0,
-      "heijunka": 9.72,
+      "heijunka": 9.88,
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:43:11.042889+00:00",
+    "timestamp": "2026-12-04T02:58:12.383359+00:00",
     "details": {
       "measures": {
         "coverage": "91.4",
@@ -139,7 +139,7 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 67,
+      "commits": 78,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -177,18 +177,77 @@
     "rank": 3
   },
   {
-    "team": "LUCIA CAMINOS",
-    "repo": "nuit-lucide/nuitlucide",
-    "score": 94.57,
+    "team": "MM Restaurant",
+    "repo": "Funaki25/heritage-2046",
+    "score": 94.81,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
       "resilience": 0.0,
-      "heijunka": 9.57,
+      "heijunka": 9.81,
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:47:05.923104+00:00",
+    "timestamp": "2026-12-04T02:59:41.085379+00:00",
+    "details": {
+      "measures": {
+        "coverage": "98.1",
+        "code_smells": "52",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.1",
+        "sqale_index": "260",
+        "sqale_rating": "1.0"
+      },
+      "commits": 105,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "46339315012208279a782f8361984402fc37b75eddac22bdfaf6298492f9cf0e",
+        "repo_id": 1482468816,
+        "created_at": "2026-12-03T17:31:20Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/heritage-2046/heritage-2046)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 98.1,
+        "technical_debt_minutes": 260.0,
+        "technical_debt_ratio_percent": 0.1,
+        "code_smells": 52.0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 4
+  },
+  {
+    "team": "LUCIA CAMINOS",
+    "repo": "nuit-lucide/nuitlucide",
+    "score": 94.3,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 9.3,
+      "bonus_malus": 5.0
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T03:03:09.736294+00:00",
     "details": {
       "measures": {
         "coverage": "97.0",
@@ -198,7 +257,7 @@
         "sqale_index": "194",
         "sqale_rating": "1.0"
       },
-      "commits": 844,
+      "commits": 871,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -233,7 +292,66 @@
         "high": 0
       }
     },
-    "rank": 4
+    "rank": 5
+  },
+  {
+    "team": "QuantiteQualite",
+    "repo": "AzizMejbri/QuantiteQualite",
+    "score": 94.04,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 5.0,
+      "heijunka": 9.04,
+      "bonus_malus": 0.0
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T03:00:36.494186+00:00",
+    "details": {
+      "measures": {
+        "coverage": "92.6",
+        "code_smells": "3",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "15",
+        "sqale_rating": "1.0"
+      },
+      "commits": 40,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 2,
+      "identity": {
+        "ok": true,
+        "expected_hash": "a8205996acd94942b689a129dad46716c9ef4c3ad762888a2a0e78ec257c2177",
+        "repo_id": 1482576797,
+        "created_at": "2026-12-03T19:14:15Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/QuantiteQualite/QuantiteQualite)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 92.6,
+        "technical_debt_minutes": 15.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 3.0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 6
   },
   {
     "team": "Kernel Zombies",
@@ -247,7 +365,7 @@
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:48:37.716128+00:00",
+    "timestamp": "2026-12-04T03:05:20.551990+00:00",
     "details": {
       "measures": {
         "coverage": "70.9",
@@ -292,21 +410,21 @@
         "high": 0
       }
     },
-    "rank": 5
+    "rank": 7
   },
   {
     "team": "esione",
     "repo": "Estcool9/nuit-de-l-info-2026",
-    "score": 93.33,
+    "score": 93.34,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
       "resilience": 0.0,
-      "heijunka": 8.33,
+      "heijunka": 8.34,
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:46:30.939684+00:00",
+    "timestamp": "2026-12-04T03:02:22.759820+00:00",
     "details": {
       "measures": {
         "coverage": "98.5",
@@ -316,7 +434,7 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 143,
+      "commits": 147,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -351,7 +469,7 @@
         "high": 0
       }
     },
-    "rank": 6
+    "rank": 8
   },
   {
     "team": "Chuck Norris forever",
@@ -365,7 +483,7 @@
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:43:48.917389+00:00",
+    "timestamp": "2026-12-04T02:58:55.602194+00:00",
     "details": {
       "measures": {
         "coverage": "97.4",
@@ -410,21 +528,21 @@
         "high": 0
       }
     },
-    "rank": 7
+    "rank": 9
   },
   {
     "team": "Capybariste X Carre VIP",
     "repo": "CapyNDI2025/NDI2026",
-    "score": 92.2,
+    "score": 92.28,
     "breakdown": {
       "qualite": 60,
       "pente": 18.0,
       "resilience": 0.0,
-      "heijunka": 9.2,
+      "heijunka": 9.28,
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:44:00.345201+00:00",
+    "timestamp": "2026-12-04T02:59:09.154939+00:00",
     "details": {
       "measures": {
         "coverage": "98.6",
@@ -434,7 +552,7 @@
         "sqale_index": "30",
         "sqale_rating": "1.0"
       },
-      "commits": 509,
+      "commits": 515,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -469,7 +587,66 @@
         "high": 0
       }
     },
-    "rank": 8
+    "rank": 10
+  },
+  {
+    "team": "Ctrl + C",
+    "repo": "JUC0AG0G0/CTRL-C-nuit-de-linfo-2026",
+    "score": 91.86,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 18.0,
+      "resilience": 0.0,
+      "heijunka": 8.86,
+      "bonus_malus": 5.0
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T02:58:48.771004+00:00",
+    "details": {
+      "measures": {
+        "coverage": "98.1",
+        "code_smells": "0",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "0",
+        "sqale_rating": "1.0"
+      },
+      "commits": 182,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "e5084c51f16c99deda1df9cbcef8d4c80f08b8231f9d05fb593e6fc28f17dcd7",
+        "repo_id": 1477114613,
+        "created_at": "2026-11-29T22:23:22Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 2,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/CTRL-C-nuit-de-linfo-2026/CTRL-C-nuit-de-linfo-2026/frontend), Node (/__w/CTRL-C-nuit-de-linfo-2026/CTRL-C-nuit-de-linfo-2026/backend)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 98.1,
+        "technical_debt_minutes": 0.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 0.0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 11
   },
   {
     "team": "(CLUBBIZARRE × AWAVE × AKIIRRAN.MP3)²",
@@ -483,7 +660,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:44:12.647966+00:00",
+    "timestamp": "2026-12-04T02:59:24.351883+00:00",
     "details": {
       "measures": {
         "coverage": "99.0",
@@ -528,7 +705,66 @@
         "high": 0
       }
     },
-    "rank": 9
+    "rank": 12
+  },
+  {
+    "team": "PROS",
+    "repo": "Ccestmoi/NuitInfo2026",
+    "score": 91.77,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 2.5,
+      "heijunka": 9.27,
+      "bonus_malus": 0.0
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T03:00:06.286784+00:00",
+    "details": {
+      "measures": {
+        "coverage": "96.1",
+        "code_smells": "3",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "15",
+        "sqale_rating": "1.0"
+      },
+      "commits": 124,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 1,
+      "identity": {
+        "ok": true,
+        "expected_hash": "c6ba27e61094a74125ee92f527a97be7bb22e23b6cb7c361fc14d659c3f63dd5",
+        "repo_id": 1482385531,
+        "created_at": "2026-12-03T16:18:32Z"
+      },
+      "tests": {
+        "status": "not_found",
+        "detected": 0,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": ""
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 96.1,
+        "technical_debt_minutes": 15.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 3.0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 13
   },
   {
     "team": "Andiamo",
@@ -542,7 +778,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:47:39.059902+00:00",
+    "timestamp": "2026-12-04T03:03:57.975593+00:00",
     "details": {
       "measures": {
         "coverage": "93.7",
@@ -587,139 +823,21 @@
         "high": 0
       }
     },
-    "rank": 10
-  },
-  {
-    "team": "Le plus beau macon de France... et les autres",
-    "repo": "inspflof/nuit-de-l-info-2026",
-    "score": 90.44,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 20,
-      "resilience": 2.5,
-      "heijunka": 7.94,
-      "bonus_malus": 0.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T02:45:34.448233+00:00",
-    "details": {
-      "measures": {
-        "coverage": "87.3",
-        "code_smells": "0",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "0",
-        "sqale_rating": "1.0"
-      },
-      "commits": 24,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 1,
-      "identity": {
-        "ok": true,
-        "expected_hash": "754035a9184927e0a23a21b92855a04152ae989e977b5760b80439252dd56ad2",
-        "repo_id": 1482386100,
-        "created_at": "2026-12-03T16:19:02Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/nuit-de-l-info-2026/nuit-de-l-info-2026)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 87.3,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 11
-  },
-  {
-    "team": "Le plus beau maçon de France... et les autres",
-    "repo": "inspflof/nuit-de-l-info-2026",
-    "score": 90.44,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 20,
-      "resilience": 2.5,
-      "heijunka": 7.94,
-      "bonus_malus": 0.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T02:45:56.796114+00:00",
-    "details": {
-      "measures": {
-        "coverage": "87.3",
-        "code_smells": "0",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "0",
-        "sqale_rating": "1.0"
-      },
-      "commits": 24,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 1,
-      "identity": {
-        "ok": true,
-        "expected_hash": "a3709c8a4c76e19fb2f59a5ebe588109cb76ce37d77de3190c8a720051b31e8e",
-        "repo_id": 1482386100,
-        "created_at": "2026-12-03T16:19:02Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/nuit-de-l-info-2026/nuit-de-l-info-2026)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 87.3,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 12
+    "rank": 14
   },
   {
     "team": "1 of 1’s",
     "repo": "amazing-source/nuit-de-l-info",
-    "score": 88.57,
+    "score": 88.8,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
       "resilience": 0.0,
-      "heijunka": 8.57,
+      "heijunka": 8.8,
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:42:44.358340+00:00",
+    "timestamp": "2026-12-04T02:57:41.407647+00:00",
     "details": {
       "measures": {
         "coverage": "82.6",
@@ -729,7 +847,7 @@
         "sqale_index": "5",
         "sqale_rating": "1.0"
       },
-      "commits": 47,
+      "commits": 49,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -764,31 +882,31 @@
         "high": 0
       }
     },
-    "rank": 13
+    "rank": 15
   },
   {
     "team": "1 of 1's",
     "repo": "amazing-source/nuit-de-l-info",
-    "score": 88.57,
+    "score": 88.8,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
       "resilience": 0.0,
-      "heijunka": 8.57,
+      "heijunka": 8.8,
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:46:16.100983+00:00",
+    "timestamp": "2026-12-04T03:02:01.501110+00:00",
     "details": {
       "measures": {
-        "coverage": "82.6",
+        "coverage": "83.7",
         "code_smells": "1",
         "security_rating": "1.0",
         "sqale_debt_ratio": "0.0",
         "sqale_index": "5",
         "sqale_rating": "1.0"
       },
-      "commits": 47,
+      "commits": 49,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -811,128 +929,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 82.6,
+        "coverage_percent": 83.7,
         "technical_debt_minutes": 5.0,
         "technical_debt_ratio_percent": 0.0,
         "code_smells": 1.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 14
-  },
-  {
-    "team": "Les Cafards du Net",
-    "repo": "Rajirahoui/Nuit-de-l-info-2026",
-    "score": 87.38,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 18.0,
-      "resilience": 5.0,
-      "heijunka": 9.38,
-      "bonus_malus": -5.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T02:45:29.740444+00:00",
-    "details": {
-      "measures": {
-        "coverage": "92.9",
-        "code_smells": "4",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "47",
-        "sqale_rating": "1.0"
-      },
-      "commits": 329,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 2,
-      "identity": {
-        "ok": true,
-        "expected_hash": "c2ce8806b418a65e7cc9c2cb089b7ce1876d39745dd4e50165e1d55626b0aa54",
-        "repo_id": 1482475954,
-        "created_at": "2026-12-03T17:38:04Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/Nuit-de-l-info-2026/Nuit-de-l-info-2026)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 92.9,
-        "technical_debt_minutes": 47.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 4.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 15
-  },
-  {
-    "team": "Ctrl + C",
-    "repo": "JUC0AG0G0/CTRL-C-nuit-de-linfo-2026",
-    "score": 87.15,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 18.0,
-      "resilience": 0.0,
-      "heijunka": 9.15,
-      "bonus_malus": 0.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T02:43:42.931404+00:00",
-    "details": {
-      "measures": {
-        "coverage": "97.8",
-        "code_smells": "0",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "0",
-        "sqale_rating": "1.0"
-      },
-      "commits": 151,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
-      "identity": {
-        "ok": true,
-        "expected_hash": "e5084c51f16c99deda1df9cbcef8d4c80f08b8231f9d05fb593e6fc28f17dcd7",
-        "repo_id": 1477114613,
-        "created_at": "2026-11-29T22:23:22Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 2,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/CTRL-C-nuit-de-linfo-2026/CTRL-C-nuit-de-linfo-2026/frontend), Node (/__w/CTRL-C-nuit-de-linfo-2026/CTRL-C-nuit-de-linfo-2026/backend)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 97.8,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
         "supply_chain": 5,
         "total": 60
       },
@@ -955,7 +955,7 @@
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:48:48.021877+00:00",
+    "timestamp": "2026-12-04T03:05:33.131537+00:00",
     "details": {
       "measures": {
         "coverage": "98.3",
@@ -1003,65 +1003,6 @@
     "rank": 17
   },
   {
-    "team": "PROS",
-    "repo": "Ccestmoi/NuitInfo2026",
-    "score": 86.77,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 20,
-      "resilience": 2.5,
-      "heijunka": 9.27,
-      "bonus_malus": -5.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T02:44:46.719990+00:00",
-    "details": {
-      "measures": {
-        "coverage": "96.1",
-        "code_smells": "3",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "15",
-        "sqale_rating": "1.0"
-      },
-      "commits": 124,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 1,
-      "identity": {
-        "ok": true,
-        "expected_hash": "c6ba27e61094a74125ee92f527a97be7bb22e23b6cb7c361fc14d659c3f63dd5",
-        "repo_id": 1482385531,
-        "created_at": "2026-12-03T16:18:32Z"
-      },
-      "tests": {
-        "status": "not_found",
-        "detected": 0,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": ""
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 96.1,
-        "technical_debt_minutes": 15.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 3.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 18
-  },
-  {
     "team": "Claude خليها على",
     "repo": "ndi-2026-khaliha-ala-claude/ndi-2026",
     "score": 86.68,
@@ -1073,7 +1014,7 @@
       "bonus_malus": -5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:46:40.672870+00:00",
+    "timestamp": "2026-12-04T03:02:35.326944+00:00",
     "details": {
       "measures": {
         "coverage": "98.2",
@@ -1118,45 +1059,45 @@
         "high": 0
       }
     },
-    "rank": 19
+    "rank": 18
   },
   {
-    "team": "Friteuse à RAM",
-    "repo": "EweezOff/friteuse-a-ram-musee",
-    "score": 84.17,
+    "team": "Les Cafards du Net",
+    "repo": "Rajirahoui/Nuit-de-l-info-2026",
+    "score": 84.65,
     "breakdown": {
-      "qualite": 55,
-      "pente": 20,
-      "resilience": 0.0,
-      "heijunka": 9.17,
-      "bonus_malus": 0.0
+      "qualite": 60,
+      "pente": 18.0,
+      "resilience": 2.5,
+      "heijunka": 9.15,
+      "bonus_malus": -5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:48:24.243587+00:00",
+    "timestamp": "2026-12-04T03:01:04.322463+00:00",
     "details": {
       "measures": {
-        "coverage": "100.0",
-        "code_smells": "1",
+        "coverage": "93.0",
+        "code_smells": "4",
         "security_rating": "1.0",
         "sqale_debt_ratio": "0.0",
-        "sqale_index": "20",
+        "sqale_index": "47",
         "sqale_rating": "1.0"
       },
-      "commits": 58,
+      "commits": 350,
       "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
+      "recoveries": 1,
       "identity": {
         "ok": true,
-        "expected_hash": "fb364babe5141abfdef25baf4285ace0fc7fc5a496f1da6885209f4e6af3a0a4",
-        "repo_id": 1482637787,
-        "created_at": "2026-12-03T20:16:14Z"
+        "expected_hash": "c2ce8806b418a65e7cc9c2cb089b7ce1876d39745dd4e50165e1d55626b0aa54",
+        "repo_id": 1482475954,
+        "created_at": "2026-12-03T17:38:04Z"
       },
       "tests": {
         "status": "passed",
         "detected": 1,
         "failed": 0,
         "failed_tests": 0,
-        "frameworks": "Node (/__w/friteuse-a-ram-musee/friteuse-a-ram-musee)"
+        "frameworks": "Node (/__w/Nuit-de-l-info-2026/Nuit-de-l-info-2026)"
       },
       "quality_breakdown": {
         "gate": 20,
@@ -1165,19 +1106,19 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 100.0,
-        "technical_debt_minutes": 20.0,
+        "coverage_percent": 93.0,
+        "technical_debt_minutes": 47.0,
         "technical_debt_ratio_percent": 0.0,
-        "code_smells": 1.0,
-        "supply_chain": 0,
-        "total": 55
+        "code_smells": 4.0,
+        "supply_chain": 5,
+        "total": 60
       },
       "supply_chain": {
-        "critical": -1,
-        "high": -1
+        "critical": 0,
+        "high": 0
       }
     },
-    "rank": 20
+    "rank": 19
   },
   {
     "team": "Carrousel2",
@@ -1191,7 +1132,7 @@
       "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:45:52.298672+00:00",
+    "timestamp": "2026-12-04T03:01:30.957779+00:00",
     "details": {
       "measures": {
         "coverage": "90.1",
@@ -1236,6 +1177,65 @@
         "high": 0
       }
     },
+    "rank": 20
+  },
+  {
+    "team": "Friteuse à RAM",
+    "repo": "EweezOff/friteuse-a-ram-musee",
+    "score": 79.51,
+    "breakdown": {
+      "qualite": 55,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 9.51,
+      "bonus_malus": -5.0
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T03:05:03.544282+00:00",
+    "details": {
+      "measures": {
+        "coverage": "100.0",
+        "code_smells": "0",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "0",
+        "sqale_rating": "1.0"
+      },
+      "commits": 61,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "fb364babe5141abfdef25baf4285ace0fc7fc5a496f1da6885209f4e6af3a0a4",
+        "repo_id": 1482637787,
+        "created_at": "2026-12-03T20:16:14Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/friteuse-a-ram-musee/friteuse-a-ram-musee)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 100.0,
+        "technical_debt_minutes": 0.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 0.0,
+        "supply_chain": 0,
+        "total": 55
+      },
+      "supply_chain": {
+        "critical": -1,
+        "high": -1
+      }
+    },
     "rank": 21
   },
   {
@@ -1250,7 +1250,7 @@
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:47:51.879831+00:00",
+    "timestamp": "2026-12-04T03:04:20.368820+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -1260,7 +1260,7 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 50,
+      "commits": 54,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -1309,7 +1309,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:44:06.525598+00:00",
+    "timestamp": "2026-12-04T02:59:17.168673+00:00",
     "details": {
       "measures": {
         "coverage": "97.8",
@@ -1368,7 +1368,7 @@
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:44:37.167303+00:00",
+    "timestamp": "2026-12-04T02:59:54.968022+00:00",
     "details": {
       "measures": {
         "coverage": "96.2",
@@ -1416,18 +1416,77 @@
     "rank": 24
   },
   {
+    "team": "Clawdies",
+    "repo": "StebanSchrader/NDI2026-Clawdies",
+    "score": 72.55,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 4.67,
+      "resilience": 0.0,
+      "heijunka": 7.88,
+      "bonus_malus": 0.0
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T03:00:51.084609+00:00",
+    "details": {
+      "measures": {
+        "coverage": "96.1",
+        "code_smells": "0",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "0",
+        "sqale_rating": "1.0"
+      },
+      "commits": 300,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "f81f372b929e0c270e9119812801c73458853f049c4c20d4f10583cf749aad26",
+        "repo_id": 1482380530,
+        "created_at": "2026-12-03T16:14:12Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/NDI2026-Clawdies/NDI2026-Clawdies)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 96.1,
+        "technical_debt_minutes": 0.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 0.0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 25
+  },
+  {
     "team": "Kaizen Warriors",
     "repo": "touziachref08-dev/kaizen-museum",
-    "score": 72.85,
+    "score": 72.54,
     "breakdown": {
       "qualite": 43,
       "pente": 20,
       "resilience": 0.0,
-      "heijunka": 9.85,
+      "heijunka": 9.54,
       "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:44:57.253053+00:00",
+    "timestamp": "2026-12-04T03:00:20.997131+00:00",
     "details": {
       "measures": {
         "code_smells": "0",
@@ -1436,7 +1495,7 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 7,
+      "commits": 8,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -1471,7 +1530,7 @@
         "high": 0
       }
     },
-    "rank": 25
+    "rank": 26
   },
   {
     "team": "X-Mind",
@@ -1485,7 +1544,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:42:50.858193+00:00",
+    "timestamp": "2026-12-04T02:57:48.621144+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -1530,65 +1589,6 @@
         "high": 0
       }
     },
-    "rank": 26
-  },
-  {
-    "team": "Clawdies",
-    "repo": "StebanSchrader/NDI2026-Clawdies",
-    "score": 72.38,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 4.67,
-      "resilience": 0.0,
-      "heijunka": 7.71,
-      "bonus_malus": 0.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T02:45:19.376853+00:00",
-    "details": {
-      "measures": {
-        "coverage": "96.1",
-        "code_smells": "0",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "0",
-        "sqale_rating": "1.0"
-      },
-      "commits": 295,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
-      "identity": {
-        "ok": true,
-        "expected_hash": "f81f372b929e0c270e9119812801c73458853f049c4c20d4f10583cf749aad26",
-        "repo_id": 1482380530,
-        "created_at": "2026-12-03T16:14:12Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/NDI2026-Clawdies/NDI2026-Clawdies)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 96.1,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
     "rank": 27
   },
   {
@@ -1603,7 +1603,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:44:52.463668+00:00",
+    "timestamp": "2026-12-04T03:00:14.796668+00:00",
     "details": {
       "measures": {
         "coverage": "86.7",
@@ -1651,6 +1651,65 @@
     "rank": 28
   },
   {
+    "team": "Ca marchait en local",
+    "repo": "RomanMrls/Nuit-Info-2026-Surfrider",
+    "score": 70.47,
+    "breakdown": {
+      "qualite": 55,
+      "pente": 6.67,
+      "resilience": 0.0,
+      "heijunka": 8.8,
+      "bonus_malus": 0.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-04T03:01:25.541982+00:00",
+    "details": {
+      "measures": {
+        "coverage": "98.0",
+        "code_smells": "0",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "0",
+        "sqale_rating": "1.0"
+      },
+      "commits": 17,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "84ec538dae05bf70f2e4e4140e036c2c66f1107eaf5c09d2a1ff9b24b0b64660",
+        "repo_id": 1482389319,
+        "created_at": "2026-12-03T16:21:48Z"
+      },
+      "tests": {
+        "status": "unavailable",
+        "detected": 0,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": ""
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 98.0,
+        "technical_debt_minutes": 0.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 0.0,
+        "supply_chain": 0,
+        "total": 55
+      },
+      "supply_chain": {
+        "critical": -1,
+        "high": -1
+      }
+    },
+    "rank": 29
+  },
+  {
     "team": "Unzip Me",
     "repo": "CelestePihen/nuitinfo-2026",
     "score": 70.28,
@@ -1662,7 +1721,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:44:18.506370+00:00",
+    "timestamp": "2026-12-04T02:59:32.323687+00:00",
     "details": {
       "measures": {
         "coverage": "96.4",
@@ -1707,65 +1766,6 @@
         "high": 0
       }
     },
-    "rank": 29
-  },
-  {
-    "team": "NightShift",
-    "repo": "23043-web/toyota",
-    "score": 69.2,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 0.0,
-      "resilience": 0.0,
-      "heijunka": 9.2,
-      "bonus_malus": 0.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T02:42:58.927238+00:00",
-    "details": {
-      "measures": {
-        "coverage": "96.1",
-        "code_smells": "2",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "10",
-        "sqale_rating": "1.0"
-      },
-      "commits": 39,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
-      "identity": {
-        "ok": true,
-        "expected_hash": "87cd76a4551c579a8f32266358596192e7155ae56890891f89c200509ab49456",
-        "repo_id": 1482523723,
-        "created_at": "2026-12-03T18:22:20Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/toyota/toyota)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 96.1,
-        "technical_debt_minutes": 10.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 2.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
     "rank": 30
   },
   {
@@ -1780,7 +1780,7 @@
       "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:48:07.499011+00:00",
+    "timestamp": "2026-12-04T03:04:43.225674+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -1828,28 +1828,87 @@
     "rank": 31
   },
   {
+    "team": "NightShift",
+    "repo": "23043-web/toyota",
+    "score": 64.46,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.46,
+      "bonus_malus": -5.0
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T02:57:57.755970+00:00",
+    "details": {
+      "measures": {
+        "coverage": "96.1",
+        "code_smells": "2",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "10",
+        "sqale_rating": "1.0"
+      },
+      "commits": 41,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "87cd76a4551c579a8f32266358596192e7155ae56890891f89c200509ab49456",
+        "repo_id": 1482523723,
+        "created_at": "2026-12-03T18:22:20Z"
+      },
+      "tests": {
+        "status": "failed",
+        "detected": 1,
+        "failed": 1,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/toyota/toyota)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 96.1,
+        "technical_debt_minutes": 10.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 2.0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 32
+  },
+  {
     "team": "Friteuse a RAM",
     "repo": "EweezOff/friteuse-a-ram-musee",
-    "score": 63.97,
+    "score": 59.51,
     "breakdown": {
       "qualite": 55,
       "pente": 0.0,
       "resilience": 0.0,
-      "heijunka": 8.97,
-      "bonus_malus": 0.0
+      "heijunka": 9.51,
+      "bonus_malus": -5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-04T02:43:33.406019+00:00",
+    "timestamp": "2026-12-04T02:58:38.328056+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
-        "code_smells": "1",
+        "code_smells": "0",
         "security_rating": "1.0",
         "sqale_debt_ratio": "0.0",
-        "sqale_index": "20",
+        "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 57,
+      "commits": 61,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -1873,9 +1932,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 100.0,
-        "technical_debt_minutes": 20.0,
+        "technical_debt_minutes": 0.0,
         "technical_debt_ratio_percent": 0.0,
-        "code_smells": 1.0,
+        "code_smells": 0.0,
         "supply_chain": 0,
         "total": 55
       },
@@ -1884,45 +1943,45 @@
         "high": -1
       }
     },
-    "rank": 32
+    "rank": 33
   },
   {
-    "team": "EPI&CoAuthoredByClodeOpus5.5",
-    "repo": "LeClownBozo-set/Nuit-du-goon-2026",
-    "score": 48.23,
+    "team": "Le plus beau macon de France... et les autres",
+    "repo": "inspflof/nuit-de-l-info-2026",
+    "score": 52.01,
     "breakdown": {
       "qualite": 40,
-      "pente": 4.67,
-      "resilience": 0.0,
-      "heijunka": 8.56,
-      "bonus_malus": -5.0
+      "pente": 11.33,
+      "resilience": 2.5,
+      "heijunka": 8.18,
+      "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:48:03.052430+00:00",
+    "timestamp": "2026-12-04T03:01:10.269366+00:00",
     "details": {
       "measures": {
-        "coverage": "68.5",
+        "coverage": "71.9",
         "code_smells": "0",
         "security_rating": "1.0",
         "sqale_debt_ratio": "0.0",
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 131,
+      "commits": 26,
       "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
+      "recoveries": 1,
       "identity": {
         "ok": true,
-        "expected_hash": "1d8a7d6d94b91d27ecd282197155109b6ddae6d5c8b1dafdae73a0ddc1019ea2",
-        "repo_id": 1482369683,
-        "created_at": "2026-12-03T16:05:03Z"
+        "expected_hash": "754035a9184927e0a23a21b92855a04152ae989e977b5760b80439252dd56ad2",
+        "repo_id": 1482386100,
+        "created_at": "2026-12-03T16:19:02Z"
       },
       "tests": {
         "status": "passed",
         "detected": 1,
         "failed": 0,
         "failed_tests": 0,
-        "frameworks": "Node (/__w/Nuit-du-goon-2026/Nuit-du-goon-2026)"
+        "frameworks": "Node (/__w/nuit-de-l-info-2026/nuit-de-l-info-2026)"
       },
       "quality_breakdown": {
         "gate": 0,
@@ -1931,7 +1990,7 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 68.5,
+        "coverage_percent": 71.9,
         "technical_debt_minutes": 0.0,
         "technical_debt_ratio_percent": 0.0,
         "code_smells": 0.0,
@@ -1943,7 +2002,125 @@
         "high": 0
       }
     },
-    "rank": 33
+    "rank": 34
+  },
+  {
+    "team": "Le plus beau maçon de France... et les autres",
+    "repo": "inspflof/nuit-de-l-info-2026",
+    "score": 52.01,
+    "breakdown": {
+      "qualite": 40,
+      "pente": 11.33,
+      "resilience": 2.5,
+      "heijunka": 8.18,
+      "bonus_malus": -10.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-04T03:01:36.210433+00:00",
+    "details": {
+      "measures": {
+        "coverage": "71.9",
+        "code_smells": "0",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "0",
+        "sqale_rating": "1.0"
+      },
+      "commits": 26,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 1,
+      "identity": {
+        "ok": true,
+        "expected_hash": "a3709c8a4c76e19fb2f59a5ebe588109cb76ce37d77de3190c8a720051b31e8e",
+        "repo_id": 1482386100,
+        "created_at": "2026-12-03T16:19:02Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/nuit-de-l-info-2026/nuit-de-l-info-2026)"
+      },
+      "quality_breakdown": {
+        "gate": 0,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 71.9,
+        "technical_debt_minutes": 0.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 0.0,
+        "supply_chain": 5,
+        "total": 40
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 35
+  },
+  {
+    "team": "Les Spectres d'Hadès",
+    "repo": "Ulrichjack/ndi-2026-3il",
+    "score": 45.55,
+    "breakdown": {
+      "qualite": 32.42,
+      "pente": 11.61,
+      "resilience": 2.5,
+      "heijunka": 9.02,
+      "bonus_malus": -10.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-04T03:02:44.681013+00:00",
+    "details": {
+      "measures": {
+        "coverage": "56.5",
+        "code_smells": "79",
+        "security_rating": "3.0",
+        "sqale_debt_ratio": "0.2",
+        "sqale_index": "398",
+        "sqale_rating": "1.0"
+      },
+      "commits": 92,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 1,
+      "identity": {
+        "ok": true,
+        "expected_hash": "1c29429028102ef5a83db62f606591ecff0a868c86ac0991e4284561b39bbda5",
+        "repo_id": 1482460973,
+        "created_at": "2026-12-03T17:24:18Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Python (pytest /__w/ndi-2026-3il/ndi-2026-3il/back)"
+      },
+      "quality_breakdown": {
+        "gate": 0,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 3,
+        "security_rating": "C",
+        "coverage": 9.42,
+        "coverage_percent": 56.5,
+        "technical_debt_minutes": 398.0,
+        "technical_debt_ratio_percent": 0.2,
+        "code_smells": 79.0,
+        "supply_chain": 5,
+        "total": 32.42
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 36
   },
   {
     "team": "CAPELLO",
@@ -1957,7 +2134,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:48:41.824368+00:00",
+    "timestamp": "2026-12-04T03:05:25.489862+00:00",
     "details": {
       "measures": {
         "coverage": "96.9",
@@ -2002,125 +2179,7 @@
         "high": 0
       }
     },
-    "rank": 34
-  },
-  {
-    "team": "Root Access",
-    "repo": "youssef-ayari/NI2018",
-    "score": 44.78,
-    "breakdown": {
-      "qualite": 33,
-      "pente": 6.32,
-      "resilience": 7.5,
-      "heijunka": 7.96,
-      "bonus_malus": -10.0
-    },
-    "eligible": false,
-    "timestamp": "2026-12-04T02:48:30.304174+00:00",
-    "details": {
-      "measures": {
-        "coverage": "69.2",
-        "code_smells": "0",
-        "security_rating": "3.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "0",
-        "sqale_rating": "1.0"
-      },
-      "commits": 48,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 3,
-      "identity": {
-        "ok": true,
-        "expected_hash": "bcf867df001657f4ecfb5172ef3969c4bdcfc5e33c1b2271572e4fb1fea41fa6",
-        "repo_id": 1482445863,
-        "created_at": "2026-12-03T17:10:57Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 2,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/NI2018/NI2018/frontend), Node (/__w/NI2018/NI2018/backend)"
-      },
-      "quality_breakdown": {
-        "gate": 0,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 3,
-        "security_rating": "C",
-        "coverage": 10,
-        "coverage_percent": 69.2,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
-        "supply_chain": 5,
-        "total": 33
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 35
-  },
-  {
-    "team": "QuantiteQualite",
-    "repo": "AzizMejbri/QuantiteQualite",
-    "score": 44.32,
-    "breakdown": {
-      "qualite": 37.8,
-      "pente": 9.87,
-      "resilience": 2.5,
-      "heijunka": 9.15,
-      "bonus_malus": -15.0
-    },
-    "eligible": false,
-    "timestamp": "2026-12-04T02:45:08.861381+00:00",
-    "details": {
-      "measures": {
-        "coverage": "46.8",
-        "code_smells": "1",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "5",
-        "sqale_rating": "1.0"
-      },
-      "commits": 38,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 1,
-      "identity": {
-        "ok": true,
-        "expected_hash": "a8205996acd94942b689a129dad46716c9ef4c3ad762888a2a0e78ec257c2177",
-        "repo_id": 1482576797,
-        "created_at": "2026-12-03T19:14:15Z"
-      },
-      "tests": {
-        "status": "failed",
-        "detected": 1,
-        "failed": 1,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/QuantiteQualite/QuantiteQualite)"
-      },
-      "quality_breakdown": {
-        "gate": 0,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 7.8,
-        "coverage_percent": 46.8,
-        "technical_debt_minutes": 5.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 1.0,
-        "supply_chain": 5,
-        "total": 37.8
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 36
+    "rank": 37
   },
   {
     "team": "Les barbares",
@@ -2134,7 +2193,7 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:45:03.775286+00:00",
+    "timestamp": "2026-12-04T03:00:29.207024+00:00",
     "details": {
       "measures": {
         "coverage": "64.8",
@@ -2179,31 +2238,31 @@
         "high": 0
       }
     },
-    "rank": 37
+    "rank": 38
   },
   {
     "team": "lablabi lab",
     "repo": "lost4onin/4D-Museum",
-    "score": 41.99,
+    "score": 41.97,
     "breakdown": {
       "qualite": 33,
       "pente": 6.67,
       "resilience": 2.5,
-      "heijunka": 9.82,
+      "heijunka": 9.8,
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:46:02.145516+00:00",
+    "timestamp": "2026-12-04T03:01:42.634226+00:00",
     "details": {
       "measures": {
-        "coverage": "83.3",
+        "coverage": "92.0",
         "code_smells": "0",
         "security_rating": "3.0",
         "sqale_debt_ratio": "0.0",
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 70,
+      "commits": 86,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 1,
       "identity": {
@@ -2226,7 +2285,7 @@
         "security": 3,
         "security_rating": "C",
         "coverage": 10,
-        "coverage_percent": 83.3,
+        "coverage_percent": 92.0,
         "technical_debt_minutes": 0.0,
         "technical_debt_ratio_percent": 0.0,
         "code_smells": 0.0,
@@ -2238,31 +2297,31 @@
         "high": 0
       }
     },
-    "rank": 38
+    "rank": 39
   },
   {
     "team": "Git Push n Pray",
     "repo": "GIT-PUSH-n-PRAY/nuit-de-linfo-2026",
-    "score": 41.49,
+    "score": 36.49,
     "breakdown": {
-      "qualite": 36,
-      "pente": 3.53,
+      "qualite": 33,
+      "pente": 1.53,
       "resilience": 2.5,
       "heijunka": 9.46,
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:48:16.094495+00:00",
+    "timestamp": "2026-12-04T03:04:54.245361+00:00",
     "details": {
       "measures": {
-        "coverage": "61.4",
+        "coverage": "61.5",
         "code_smells": "15",
-        "security_rating": "2.0",
+        "security_rating": "3.0",
         "sqale_debt_ratio": "0.0",
         "sqale_index": "144",
         "sqale_rating": "1.0"
       },
-      "commits": 88,
+      "commits": 90,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 1,
       "identity": {
@@ -2282,74 +2341,15 @@
         "gate": 0,
         "maintainability": 15,
         "maintainability_rating": "A",
-        "security": 6,
-        "security_rating": "B",
+        "security": 3,
+        "security_rating": "C",
         "coverage": 10,
-        "coverage_percent": 61.4,
+        "coverage_percent": 61.5,
         "technical_debt_minutes": 144.0,
         "technical_debt_ratio_percent": 0.0,
         "code_smells": 15.0,
         "supply_chain": 5,
-        "total": 36
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 39
-  },
-  {
-    "team": "Les Spectres d'Hadès",
-    "repo": "Ulrichjack/ndi-2026-3il",
-    "score": 41.28,
-    "breakdown": {
-      "qualite": 29.8,
-      "pente": 9.87,
-      "resilience": 2.5,
-      "heijunka": 9.11,
-      "bonus_malus": -10.0
-    },
-    "eligible": false,
-    "timestamp": "2026-12-04T02:46:47.534721+00:00",
-    "details": {
-      "measures": {
-        "coverage": "58.8",
-        "code_smells": "68",
-        "security_rating": "5.0",
-        "sqale_debt_ratio": "0.2",
-        "sqale_index": "343",
-        "sqale_rating": "1.0"
-      },
-      "commits": 87,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 1,
-      "identity": {
-        "ok": true,
-        "expected_hash": "1c29429028102ef5a83db62f606591ecff0a868c86ac0991e4284561b39bbda5",
-        "repo_id": 1482460973,
-        "created_at": "2026-12-03T17:24:18Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Python (pytest /__w/ndi-2026-3il/ndi-2026-3il/back)"
-      },
-      "quality_breakdown": {
-        "gate": 0,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 0,
-        "security_rating": "E",
-        "coverage": 9.8,
-        "coverage_percent": 58.8,
-        "technical_debt_minutes": 343.0,
-        "technical_debt_ratio_percent": 0.2,
-        "code_smells": 68.0,
-        "supply_chain": 5,
-        "total": 29.8
+        "total": 33
       },
       "supply_chain": {
         "critical": 0,
@@ -2361,26 +2361,26 @@
   {
     "team": "Cherche Alternance/Stage",
     "repo": "Ninqo/Musee-de-etrange",
-    "score": 36.11,
+    "score": 36.03,
     "breakdown": {
-      "qualite": 33,
-      "pente": 0.0,
+      "qualite": 31.55,
+      "pente": 0,
       "resilience": 0.0,
-      "heijunka": 8.11,
+      "heijunka": 9.48,
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:47:24.972911+00:00",
+    "timestamp": "2026-12-04T03:03:37.149328+00:00",
     "details": {
       "measures": {
-        "coverage": "75.0",
+        "coverage": "51.3",
         "code_smells": "0",
         "security_rating": "3.0",
         "sqale_debt_ratio": "0.0",
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 4,
+      "commits": 10,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -2402,13 +2402,13 @@
         "maintainability_rating": "A",
         "security": 3,
         "security_rating": "C",
-        "coverage": 10,
-        "coverage_percent": 75.0,
+        "coverage": 8.55,
+        "coverage_percent": 51.3,
         "technical_debt_minutes": 0.0,
         "technical_debt_ratio_percent": 0.0,
         "code_smells": 0.0,
         "supply_chain": 5,
-        "total": 33
+        "total": 31.55
       },
       "supply_chain": {
         "critical": 0,
@@ -2418,28 +2418,87 @@
     "rank": 41
   },
   {
+    "team": "Les Spectres d'Hades",
+    "repo": "Ulrichjack/ndi-2026-3il",
+    "score": 35.69,
+    "breakdown": {
+      "qualite": 32.42,
+      "pente": 1.75,
+      "resilience": 2.5,
+      "heijunka": 9.02,
+      "bonus_malus": -10.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-04T03:03:46.163302+00:00",
+    "details": {
+      "measures": {
+        "coverage": "56.5",
+        "code_smells": "79",
+        "security_rating": "3.0",
+        "sqale_debt_ratio": "0.2",
+        "sqale_index": "398",
+        "sqale_rating": "1.0"
+      },
+      "commits": 92,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 1,
+      "identity": {
+        "ok": true,
+        "expected_hash": "9f4b9dcd58d6313b3417d2e4d8fba688f4a2c81dcc81d058452570c86a343aef",
+        "repo_id": 1482460973,
+        "created_at": "2026-12-03T17:24:18Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Python (pytest /__w/ndi-2026-3il/ndi-2026-3il/back)"
+      },
+      "quality_breakdown": {
+        "gate": 0,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 3,
+        "security_rating": "C",
+        "coverage": 9.42,
+        "coverage_percent": 56.5,
+        "technical_debt_minutes": 398.0,
+        "technical_debt_ratio_percent": 0.2,
+        "code_smells": 79.0,
+        "supply_chain": 5,
+        "total": 32.42
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 42
+  },
+  {
     "team": "Bringjensenback(update he is back)",
     "repo": "Boj4ckk/projet_nuit_info",
-    "score": 35.22,
+    "score": 35.35,
     "breakdown": {
       "qualite": 33,
       "pente": 0.0,
       "resilience": 2.5,
-      "heijunka": 9.72,
+      "heijunka": 9.85,
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:46:21.891928+00:00",
+    "timestamp": "2026-12-04T03:02:08.967491+00:00",
     "details": {
       "measures": {
         "coverage": "69.3",
-        "code_smells": "60",
+        "code_smells": "43",
         "security_rating": "3.0",
         "sqale_debt_ratio": "0.1",
-        "sqale_index": "317",
+        "sqale_index": "214",
         "sqale_rating": "1.0"
       },
-      "commits": 91,
+      "commits": 95,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 1,
       "identity": {
@@ -2463,9 +2522,9 @@
         "security_rating": "C",
         "coverage": 10,
         "coverage_percent": 69.3,
-        "technical_debt_minutes": 317.0,
+        "technical_debt_minutes": 214.0,
         "technical_debt_ratio_percent": 0.1,
-        "code_smells": 60.0,
+        "code_smells": 43.0,
         "supply_chain": 5,
         "total": 33
       },
@@ -2474,125 +2533,7 @@
         "high": 0
       }
     },
-    "rank": 42
-  },
-  {
-    "team": "Les Spectres d'Hades",
-    "repo": "Ulrichjack/ndi-2026-3il",
-    "score": 31.41,
-    "breakdown": {
-      "qualite": 29.8,
-      "pente": 0.0,
-      "resilience": 2.5,
-      "heijunka": 9.11,
-      "bonus_malus": -10.0
-    },
-    "eligible": false,
-    "timestamp": "2026-12-04T02:47:31.893981+00:00",
-    "details": {
-      "measures": {
-        "coverage": "58.8",
-        "code_smells": "68",
-        "security_rating": "5.0",
-        "sqale_debt_ratio": "0.2",
-        "sqale_index": "343",
-        "sqale_rating": "1.0"
-      },
-      "commits": 87,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 1,
-      "identity": {
-        "ok": true,
-        "expected_hash": "9f4b9dcd58d6313b3417d2e4d8fba688f4a2c81dcc81d058452570c86a343aef",
-        "repo_id": 1482460973,
-        "created_at": "2026-12-03T17:24:18Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Python (pytest /__w/ndi-2026-3il/ndi-2026-3il/back)"
-      },
-      "quality_breakdown": {
-        "gate": 0,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 0,
-        "security_rating": "E",
-        "coverage": 9.8,
-        "coverage_percent": 58.8,
-        "technical_debt_minutes": 343.0,
-        "technical_debt_ratio_percent": 0.2,
-        "code_smells": 68.0,
-        "supply_chain": 5,
-        "total": 29.8
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
     "rank": 43
-  },
-  {
-    "team": "Ca marchait en local",
-    "repo": "RomanMrls/Nuit-Info-2026-Surfrider",
-    "score": 28.77,
-    "breakdown": {
-      "qualite": 24.47,
-      "pente": 0,
-      "resilience": 0.0,
-      "heijunka": 9.3,
-      "bonus_malus": -5.0
-    },
-    "eligible": false,
-    "timestamp": "2026-12-04T02:45:47.754565+00:00",
-    "details": {
-      "measures": {
-        "coverage": "38.8",
-        "code_smells": "0",
-        "security_rating": "3.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "0",
-        "sqale_rating": "1.0"
-      },
-      "commits": 14,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
-      "identity": {
-        "ok": true,
-        "expected_hash": "84ec538dae05bf70f2e4e4140e036c2c66f1107eaf5c09d2a1ff9b24b0b64660",
-        "repo_id": 1482389319,
-        "created_at": "2026-12-03T16:21:48Z"
-      },
-      "tests": {
-        "status": "unavailable",
-        "detected": 0,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": ""
-      },
-      "quality_breakdown": {
-        "gate": 0,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 3,
-        "security_rating": "C",
-        "coverage": 6.47,
-        "coverage_percent": 38.8,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
-        "supply_chain": 0,
-        "total": 24.47
-      },
-      "supply_chain": {
-        "critical": -1,
-        "high": -1
-      }
-    },
-    "rank": 44
   },
   {
     "team": "Et puis thonpy",
@@ -2606,7 +2547,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:47:43.154034+00:00",
+    "timestamp": "2026-12-04T03:04:04.457504+00:00",
     "details": {
       "measures": {
         "coverage": "0.0",
@@ -2651,21 +2592,21 @@
         "high": -1
       }
     },
-    "rank": 45
+    "rank": 44
   },
   {
     "team": "VNStack",
     "repo": "hkhanh28/vnstack-n2i",
-    "score": 22.86,
+    "score": 22.11,
     "breakdown": {
       "qualite": 23,
       "pente": 0.0,
       "resilience": 0.0,
-      "heijunka": 9.86,
+      "heijunka": 9.11,
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:43:25.519486+00:00",
+    "timestamp": "2026-12-04T02:58:29.290174+00:00",
     "details": {
       "measures": {
         "code_smells": "5",
@@ -2674,7 +2615,7 @@
         "sqale_index": "40",
         "sqale_rating": "1.0"
       },
-      "commits": 43,
+      "commits": 111,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -2709,30 +2650,30 @@
         "high": 0
       }
     },
-    "rank": 46
+    "rank": 45
   },
   {
     "team": "La Team en Mobilité",
     "repo": "LePetit45/NDI-2026",
-    "score": 21.19,
+    "score": 21.81,
     "breakdown": {
       "qualite": 23,
       "pente": 0.0,
       "resilience": 0.0,
-      "heijunka": 8.19,
+      "heijunka": 8.81,
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:45:44.774312+00:00",
+    "timestamp": "2026-12-04T03:01:22.704566+00:00",
     "details": {
       "measures": {
-        "code_smells": "0",
+        "code_smells": "3",
         "security_rating": "3.0",
         "sqale_debt_ratio": "0.0",
-        "sqale_index": "0",
+        "sqale_index": "14",
         "sqale_rating": "1.0"
       },
-      "commits": 8,
+      "commits": 76,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -2742,11 +2683,11 @@
         "created_at": "2026-12-03T20:16:20Z"
       },
       "tests": {
-        "status": "not_found",
-        "detected": 0,
+        "status": "passed",
+        "detected": 1,
         "failed": 0,
         "failed_tests": 0,
-        "frameworks": ""
+        "frameworks": "Node (/__w/NDI-2026/NDI-2026)"
       },
       "quality_breakdown": {
         "gate": 0,
@@ -2756,9 +2697,9 @@
         "security_rating": "C",
         "coverage": 0,
         "coverage_percent": null,
-        "technical_debt_minutes": 0.0,
+        "technical_debt_minutes": 14.0,
         "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "code_smells": 3.0,
         "supply_chain": 5,
         "total": 23
       },
@@ -2767,66 +2708,7 @@
         "high": 0
       }
     },
-    "rank": 47
-  },
-  {
-    "team": "erreur⁸",
-    "repo": "NVTeyKozZ/Nuit_Info",
-    "score": 20.56,
-    "breakdown": {
-      "qualite": 26.55,
-      "pente": 1.03,
-      "resilience": 0.0,
-      "heijunka": 7.98,
-      "bonus_malus": -15.0
-    },
-    "eligible": false,
-    "timestamp": "2026-12-04T02:43:02.607604+00:00",
-    "details": {
-      "measures": {
-        "coverage": "51.3",
-        "code_smells": "1",
-        "security_rating": "3.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "20",
-        "sqale_rating": "1.0"
-      },
-      "commits": 65,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
-      "identity": {
-        "ok": true,
-        "expected_hash": "188047ef4fb5f5ce420425db10a8a8b571eeaafa5b214cb79edd3d1181950343",
-        "repo_id": 1482814127,
-        "created_at": "2026-12-03T23:55:42Z"
-      },
-      "tests": {
-        "status": "failed",
-        "detected": 2,
-        "failed": 1,
-        "failed_tests": 0,
-        "frameworks": "Python (pytest /__w/Nuit_Info/Nuit_Info), Node (/__w/Nuit_Info/Nuit_Info)"
-      },
-      "quality_breakdown": {
-        "gate": 0,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 3,
-        "security_rating": "C",
-        "coverage": 8.55,
-        "coverage_percent": 51.3,
-        "technical_debt_minutes": 20.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 1.0,
-        "supply_chain": 0,
-        "total": 26.55
-      },
-      "supply_chain": {
-        "critical": -1,
-        "high": -1
-      }
-    },
-    "rank": 48
+    "rank": 46
   },
   {
     "team": "ANTRE",
@@ -2840,7 +2722,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:43:20.244716+00:00",
+    "timestamp": "2026-12-04T02:58:22.687754+00:00",
     "details": {
       "measures": {
         "coverage": "14.6",
@@ -2885,21 +2767,21 @@
         "high": 5
       }
     },
-    "rank": 49
+    "rank": 47
   },
   {
     "team": "Monster Hunter",
     "repo": "Compote2Fraises/Monster-Hunter",
-    "score": 17.34,
+    "score": 16.91,
     "breakdown": {
       "qualite": 23,
       "pente": 0.0,
       "resilience": 0.0,
-      "heijunka": 9.34,
+      "heijunka": 8.91,
       "bonus_malus": -15.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:47:20.689905+00:00",
+    "timestamp": "2026-12-04T03:03:32.075017+00:00",
     "details": {
       "measures": {
         "code_smells": "0",
@@ -2908,7 +2790,7 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 25,
+      "commits": 34,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -2943,7 +2825,65 @@
         "high": 0
       }
     },
-    "rank": 50
+    "rank": 48
+  },
+  {
+    "team": "erreur⁸",
+    "repo": "NVTeyKozZ/Nuit_Info",
+    "score": 16.68,
+    "breakdown": {
+      "qualite": 23,
+      "pente": 0,
+      "resilience": 0.0,
+      "heijunka": 8.68,
+      "bonus_malus": -15.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-04T02:58:03.025811+00:00",
+    "details": {
+      "measures": {
+        "code_smells": "1",
+        "security_rating": "3.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "20",
+        "sqale_rating": "1.0"
+      },
+      "commits": 96,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "188047ef4fb5f5ce420425db10a8a8b571eeaafa5b214cb79edd3d1181950343",
+        "repo_id": 1482814127,
+        "created_at": "2026-12-03T23:55:42Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 2,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Python (pytest /__w/Nuit_Info/Nuit_Info), Node (/__w/Nuit_Info/Nuit_Info)"
+      },
+      "quality_breakdown": {
+        "gate": 0,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 3,
+        "security_rating": "C",
+        "coverage": 0,
+        "coverage_percent": null,
+        "technical_debt_minutes": 20.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 1.0,
+        "supply_chain": 5,
+        "total": 23
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 49
   },
   {
     "team": "4bits-castres",
@@ -2957,7 +2897,7 @@
       "bonus_malus": -15.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:46:06.927605+00:00",
+    "timestamp": "2026-12-04T03:01:48.113719+00:00",
     "details": {
       "measures": {
         "coverage": "0.0",
@@ -3002,6 +2942,58 @@
         "high": -1
       }
     },
+    "rank": 50
+  },
+  {
+    "team": "EPI&CoAuthoredByClodeOpus5.5",
+    "repo": "LeClownBozo-set/Nuit-du-goon-2026",
+    "score": 8.62,
+    "breakdown": {
+      "qualite": 5,
+      "pente": 0,
+      "resilience": 0.0,
+      "heijunka": 8.62,
+      "bonus_malus": -5.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-04T03:04:36.913607+00:00",
+    "details": {
+      "measures": {},
+      "commits": 149,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "1d8a7d6d94b91d27ecd282197155109b6ddae6d5c8b1dafdae73a0ddc1019ea2",
+        "repo_id": 1482369683,
+        "created_at": "2026-12-03T16:05:03Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/Nuit-de-l-info-2026/Nuit-de-l-info-2026)"
+      },
+      "quality_breakdown": {
+        "gate": 0,
+        "maintainability": 0,
+        "maintainability_rating": null,
+        "security": 0,
+        "security_rating": null,
+        "coverage": 0,
+        "coverage_percent": null,
+        "technical_debt_minutes": null,
+        "technical_debt_ratio_percent": null,
+        "code_smells": null,
+        "supply_chain": 5,
+        "total": 5
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
     "rank": 51
   },
   {
@@ -3016,7 +3008,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:44:29.713326+00:00",
+    "timestamp": "2026-12-04T02:59:45.521293+00:00",
     "details": {
       "measures": {
         "code_smells": "0",
@@ -3063,6 +3055,58 @@
     "rank": 52
   },
   {
+    "team": "Les Noctambules",
+    "repo": "fotso001/namib-cockpit",
+    "score": 4.05,
+    "breakdown": {
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.05,
+      "bonus_malus": -5.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-04T03:02:11.677645+00:00",
+    "details": {
+      "measures": {},
+      "commits": 39,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "265eacb5ead770cc3a6e50d88e05cfa2f51b7e22629c901846d3cdcb0e41e258",
+        "repo_id": 1482932895,
+        "created_at": "2026-12-04T02:39:09Z"
+      },
+      "tests": {
+        "status": "unavailable",
+        "detected": 0,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": ""
+      },
+      "quality_breakdown": {
+        "gate": 0,
+        "maintainability": 0,
+        "maintainability_rating": null,
+        "security": 0,
+        "security_rating": null,
+        "coverage": 0,
+        "coverage_percent": null,
+        "technical_debt_minutes": null,
+        "technical_debt_ratio_percent": null,
+        "code_smells": null,
+        "supply_chain": 0,
+        "total": 0
+      },
+      "supply_chain": {
+        "critical": -1,
+        "high": -1
+      }
+    },
+    "rank": 53
+  },
+  {
     "team": "Gemba",
     "repo": "25038-ux/memoria-2046",
     "score": 2.56,
@@ -3074,7 +3118,7 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:47:33.929593+00:00",
+    "timestamp": "2026-12-04T03:03:51.106735+00:00",
     "details": {
       "measures": {},
       "commits": 16,
@@ -3112,7 +3156,7 @@
         "high": -1
       }
     },
-    "rank": 53
+    "rank": 54
   },
   {
     "team": "Claude is geminiing",
@@ -3126,7 +3170,7 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:48:10.292113+00:00",
+    "timestamp": "2026-12-04T03:04:46.313701+00:00",
     "details": {
       "measures": {},
       "commits": 13,
@@ -3164,7 +3208,7 @@
         "high": -1
       }
     },
-    "rank": 54
+    "rank": 55
   },
   {
     "team": "4bits",
@@ -3178,7 +3222,7 @@
       "bonus_malus": -15.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:46:53.249713+00:00",
+    "timestamp": "2026-12-04T03:02:52.570795+00:00",
     "details": {
       "measures": {},
       "commits": 15,
@@ -3216,7 +3260,7 @@
         "high": -1
       }
     },
-    "rank": 55
+    "rank": 56
   },
   {
     "team": "ENI4C 1202",
@@ -3230,7 +3274,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-04T02:45:38.175655+00:00",
+    "timestamp": "2026-12-04T03:01:14.637346+00:00",
     "details": {
       "measures": {},
       "commits": 61,
@@ -3268,6 +3312,6 @@
         "high": -1
       }
     },
-    "rank": 56
+    "rank": 57
   }
 ]
