@@ -1,0 +1,26 @@
+# Équipe : SUNNY
+# Repo   : namib-guard-team/namib-guard
+team-name: "SUNNY"
+repo: "namib-guard-team/namib-guard"
+identity-hash: "8c97ac53daf2c8512ae741fd4b60e13b0d969eafc6bda0613404b974373d6651"
+sonar-org: "namib-guard-team"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "SUNNY"
+      identity-hash: "8c97ac53daf2c8512ae741fd4b60e13b0d969eafc6bda0613404b974373d6651"
+      sonar-org: "namib-guard-team"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
