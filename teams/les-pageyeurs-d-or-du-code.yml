@@ -1,0 +1,26 @@
+# Équipe : les pageyeurs d'or du code
+# Repo   : raphaelgery2505-blip/Les-pageyeurs-d-or-du-code
+team-name: "les pageyeurs d'or du code"
+repo: "raphaelgery2505-blip/Les-pageyeurs-d-or-du-code"
+identity-hash: "531d7ae5928cd47e539d6b9593dae7142ce81fdb6861e71db710a668d387286f"
+sonar-org: "raphaelgery2505-blip"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "les pageyeurs d'or du code"
+      identity-hash: "531d7ae5928cd47e539d6b9593dae7142ce81fdb6861e71db710a668d387286f"
+      sonar-org: "raphaelgery2505-blip"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
