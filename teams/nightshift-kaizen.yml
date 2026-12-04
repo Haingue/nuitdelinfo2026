@@ -1,0 +1,26 @@
+# Équipe : NightShift Kaizen
+# Repo   : 23043-web/toyota
+team-name: "NightShift Kaizen"
+repo: "23043-web/toyota"
+identity-hash: "bf3beb660ceedea12f80f0040af5c2244d302eef0ef65a2b6647fb52d2fd0acf"
+sonar-org: "23043-web"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "NightShift Kaizen"
+      identity-hash: "bf3beb660ceedea12f80f0040af5c2244d302eef0ef65a2b6647fb52d2fd0acf"
+      sonar-org: "23043-web"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
