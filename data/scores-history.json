@@ -12612,27 +12612,5 @@
       "heijunka": 9.18,
       "bonus_malus": 0.0
     }
-  ],
-  "NightShift Kaizen": [
-    {
-      "ts": "2026-12-04T05:55:15.901510+00:00",
-      "scoring_version": 2,
-      "total": 39.86,
-      "qualite": 30,
-      "pente": 0.0,
-      "resilience": 10,
-      "heijunka": 9.86,
-      "bonus_malus": -10.0
-    },
-    {
-      "ts": "2026-12-04T06:09:36.332779+00:00",
-      "scoring_version": 2,
-      "total": 100.0,
-      "qualite": 60,
-      "pente": 20.0,
-      "resilience": 10,
-      "heijunka": 10.0,
-      "bonus_malus": 0.0
-    }
   ]
 }
