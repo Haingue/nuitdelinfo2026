@@ -1,9 +1,9 @@
 name: TPS Challenge — Leaderboard
 
 on:
-  schedule:
-    - cron: '*/15 * * * *' # toutes les 15 minutes
-      timezone: Europe/Paris
+  # schedule:
+  # - cron: '*/15 * * * *' # toutes les 15 minutes
+  #   timezone: Europe/Paris
   workflow_dispatch: # déclenchement manuel pour les tests
 
 # Un seul batch à la fois : les runs suivants attendent (ou sont annulés)
