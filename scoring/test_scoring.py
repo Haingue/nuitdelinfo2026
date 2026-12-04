@@ -216,6 +216,7 @@ class TestSuiteResultsTests(unittest.TestCase):
                 'technical_debt_minutes': 120.0,
                 'technical_debt_ratio_percent': 2.3,
                 'code_smells': 7.0,
+                'lines_of_code': None,
                 'supply_chain': 5,
                 'total': 51,
             })
@@ -258,8 +259,124 @@ class TestSuiteResultsTests(unittest.TestCase):
         metric_keys = get.call_args.kwargs['metricKeys'].split(',')
         self.assertEqual(set(metric_keys), {
             'security_rating', 'sqale_rating', 'coverage', 'sqale_index',
-            'sqale_debt_ratio', 'code_smells',
+            'sqale_debt_ratio', 'code_smells', 'ncloc',
         })
+
+
+class PenteScoreTests(unittest.TestCase):
+    def setUp(self):
+        self.team = scoring.Team('Test', 'owner/repo', 'org', 0)
+
+    REFERENCE = {'qualite': 30, 'couverture': 10, 'dette': 100,
+                 'code_smells': 20, 'lignes': 200, 'sonar_ok': True}
+
+    def test_zero_until_a_real_sonar_scan_is_archived(self):
+        archive = [
+            {'qualite': 0, 'sonar_ok': False},   # inscription, aucun scan Sonar
+            {'qualite': 0, 'sonar_ok': False},
+        ]
+        current = {'qualite': 45, 'couverture': 50, 'dette': 0,
+                   'code_smells': 0, 'lignes': 900}
+        self.assertEqual(scoring.pente_score(archive, current), 0.0)
+
+    def test_reference_is_the_first_snapshot_with_real_measures(self):
+        archive = [
+            {'qualite': 0, 'sonar_ok': False},    # inscription, ignorée
+            dict(self.REFERENCE),                 # premier vrai scan
+            {'qualite': 45, 'sonar_ok': True},
+        ]
+        current = {'qualite': 45, 'couverture': 10, 'dette': 100,
+                   'code_smells': 20, 'lignes': 200}
+        # seule la qualite a progressé : (45-30)/30 * 8 = 4
+        self.assertEqual(scoring.pente_score(archive, current), 4.0)
+
+    def test_all_criteria_contribute_with_their_weight(self):
+        archive = [dict(self.REFERENCE)]
+        current = {'qualite': 60, 'couverture': 40, 'dette': 50,
+                   'code_smells': 10, 'lignes': 700}
+        # qualite (60-30)/30*8=8 | couv (40-10)/60*4=2 | dette (100-50)/100*3=1.5
+        # smells (20-10)/20*3=1.5 | lignes (700-200)/1000*2=1  -> 14
+        self.assertEqual(scoring.pente_score(archive, current), 14.0)
+
+    def test_total_is_capped_at_20(self):
+        archive = [dict(self.REFERENCE)]
+        current = {'qualite': 90, 'couverture': 80, 'dette': 0,
+                   'code_smells': 0, 'lignes': 5000}
+        self.assertEqual(scoring.pente_score(archive, current), 20.0)
+
+    def test_regression_on_every_criterion_scores_zero(self):
+        archive = [dict(self.REFERENCE)]
+        current = {'qualite': 10, 'couverture': 5, 'dette': 300,
+                   'code_smells': 40, 'lignes': 100}
+        self.assertEqual(scoring.pente_score(archive, current), 0.0)
+
+    def test_missing_criterion_contributes_zero(self):
+        archive = [dict(self.REFERENCE)]
+        current = {'qualite': 60, 'couverture': None, 'dette': None,
+                   'code_smells': None, 'lignes': None}
+        # seule la qualite : 8 pts
+        self.assertEqual(scoring.pente_score(archive, current), 8.0)
+
+    def test_zero_reference_debt_cannot_score(self):
+        archive = [{'qualite': 30, 'dette': 0, 'sonar_ok': True}]
+        current = {'qualite': 30, 'dette': 0}
+        self.assertEqual(scoring.pente_score(archive, current), 0.0)
+
+    def test_score_team_ignores_registration_snapshot_without_scan(self):
+        cfg = Namespace(gh_token='token', sonar_token='token', salt='salt',
+                        window_start=datetime.now(timezone.utc),
+                        history_archive={'Test': [
+                            {'scoring_version': scoring.SCORING_VERSION,
+                             'qualite': 0, 'total': 0, 'sonar_ok': False},
+                            {'scoring_version': scoring.SCORING_VERSION,
+                             'qualite': 21, 'total': 21, 'sonar_ok': True,
+                             'couverture': 60.0, 'dette': 0.0,
+                             'code_smells': 0.0, 'lignes': 500.0},
+                        ]})
+        measures = {'sqale_rating': '1.0', 'security_rating': '1.0',
+                    'coverage': '60.0', 'sqale_index': '0',
+                    'code_smells': '0', 'ncloc': '2000'}
+        with patch.multiple(
+                scoring,
+                check_identity=Mock(return_value={'ok': True}),
+                fetch_quality_measures=Mock(return_value=measures),
+                fetch_gate_current=Mock(return_value=True),
+                fetch_test_result=Mock(return_value={'status': 'passed'}),
+                fetch_dependency_vulns=Mock(return_value=(0, 0)),
+                fetch_workflow_runs=Mock(return_value=[]),
+                fetch_commits=Mock(return_value=[])):
+            score, details = scoring.score_team(self.team, cfg)
+        # qualite = 20+15+10+10+5 = 60
+        self.assertEqual(score.quality, 60)
+        # qualite (60-21)/30*8=8 (cap) | lignes (2000-500)/1000*2=2 | reste 0
+        self.assertEqual(score.pente, 10.0)
+        self.assertTrue(details['sonar_ok'])
+        self.assertEqual(details['progression'], {
+            'qualite': 60, 'couverture': 60.0, 'dette': 0.0,
+            'code_smells': 0.0, 'lignes': 2000.0,
+        })
+
+    def test_score_team_has_no_pente_before_any_real_scan(self):
+        cfg = Namespace(gh_token='token', sonar_token='token', salt='salt',
+                        window_start=datetime.now(timezone.utc),
+                        history_archive={'Test': [
+                            {'scoring_version': scoring.SCORING_VERSION,
+                             'qualite': 0, 'total': 0, 'sonar_ok': False},
+                        ]})
+        measures = {'sqale_rating': '1.0', 'security_rating': '1.0',
+                    'coverage': '60.0'}
+        with patch.multiple(
+                scoring,
+                check_identity=Mock(return_value={'ok': True}),
+                fetch_quality_measures=Mock(return_value=measures),
+                fetch_gate_current=Mock(return_value=True),
+                fetch_test_result=Mock(return_value={'status': 'passed'}),
+                fetch_dependency_vulns=Mock(return_value=(0, 0)),
+                fetch_workflow_runs=Mock(return_value=[]),
+                fetch_commits=Mock(return_value=[])):
+            score, details = scoring.score_team(self.team, cfg)
+        self.assertEqual(score.quality, 60)
+        self.assertEqual(score.pente, 0.0)
 
 
 if __name__ == '__main__':
