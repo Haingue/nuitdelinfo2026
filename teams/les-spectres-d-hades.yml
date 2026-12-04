@@ -1,0 +1,26 @@
+# Équipe : Les Spectres d'Hades
+# Repo   : Ulrichjack/ndi-2026-3il
+team-name: "Les Spectres d'Hades"
+repo: "Ulrichjack/ndi-2026-3il"
+identity-hash: "9f4b9dcd58d6313b3417d2e4d8fba688f4a2c81dcc81d058452570c86a343aef"
+sonar-org: "ulrichjack"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "Les Spectres d'Hades"
+      identity-hash: "9f4b9dcd58d6313b3417d2e4d8fba688f4a2c81dcc81d058452570c86a343aef"
+      sonar-org: "ulrichjack"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
