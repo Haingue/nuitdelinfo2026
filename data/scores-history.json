@@ -149,6 +149,16 @@
       "resilience": 2.5,
       "heijunka": 9.97,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:42:50.858180+00:00",
+      "scoring_version": 2,
+      "total": 72.47,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.97,
+      "bonus_malus": 0.0
     }
   ],
   "hardCoded": [
@@ -294,6 +304,16 @@
     },
     {
       "ts": "2026-12-04T02:28:57.643163+00:00",
+      "scoring_version": 2,
+      "total": 8.0,
+      "qualite": 18,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 0.0,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:44:29.713319+00:00",
       "scoring_version": 2,
       "total": 8.0,
       "qualite": 18,
@@ -453,6 +473,16 @@
       "resilience": 2.5,
       "heijunka": 8.52,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:44:06.525588+00:00",
+      "scoring_version": 2,
+      "total": 75.69,
+      "qualite": 60,
+      "pente": 4.67,
+      "resilience": 2.5,
+      "heijunka": 8.52,
+      "bonus_malus": 0.0
     }
   ],
   "LUCIA CAMINOS": [
@@ -605,6 +635,16 @@
       "resilience": 0.0,
       "heijunka": 9.5,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:47:05.923093+00:00",
+      "scoring_version": 2,
+      "total": 94.57,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 9.57,
+      "bonus_malus": 5.0
     }
   ],
   "1 of 1’s": [
@@ -727,6 +767,16 @@
       "resilience": 0.0,
       "heijunka": 8.57,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:42:44.358328+00:00",
+      "scoring_version": 2,
+      "total": 88.57,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 8.57,
+      "bonus_malus": 0.0
     }
   ],
   "NightShift": [
@@ -849,6 +899,16 @@
       "resilience": 0.0,
       "heijunka": 9.2,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:42:58.927229+00:00",
+      "scoring_version": 2,
+      "total": 69.2,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.2,
+      "bonus_malus": 0.0
     }
   ],
   "ANTRE": [
@@ -964,6 +1024,16 @@
     },
     {
       "ts": "2026-12-04T02:28:02.873074+00:00",
+      "scoring_version": 2,
+      "total": 20.35,
+      "qualite": 17.43,
+      "pente": 1.62,
+      "resilience": 2.5,
+      "heijunka": 8.8,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:43:20.244707+00:00",
       "scoring_version": 2,
       "total": 20.35,
       "qualite": 17.43,
@@ -1093,6 +1163,16 @@
       "resilience": 0.0,
       "heijunka": 9.86,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:43:25.519476+00:00",
+      "scoring_version": 2,
+      "total": 22.86,
+      "qualite": 23,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.86,
+      "bonus_malus": -10.0
     }
   ],
   "Ctrl + C": [
@@ -1215,6 +1295,16 @@
       "resilience": 0.0,
       "heijunka": 9.14,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:43:42.931391+00:00",
+      "scoring_version": 2,
+      "total": 87.15,
+      "qualite": 60,
+      "pente": 18.0,
+      "resilience": 0.0,
+      "heijunka": 9.15,
+      "bonus_malus": 0.0
     }
   ],
   "Capybariste X Carre VIP": [
@@ -1330,6 +1420,16 @@
     },
     {
       "ts": "2026-12-04T02:28:34.837486+00:00",
+      "scoring_version": 2,
+      "total": 92.2,
+      "qualite": 60,
+      "pente": 18.0,
+      "resilience": 0.0,
+      "heijunka": 9.2,
+      "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:44:00.345190+00:00",
       "scoring_version": 2,
       "total": 92.2,
       "qualite": 60,
@@ -1459,6 +1559,16 @@
       "resilience": 2.5,
       "heijunka": 9.27,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-04T02:44:46.719981+00:00",
+      "scoring_version": 2,
+      "total": 86.77,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 2.5,
+      "heijunka": 9.27,
+      "bonus_malus": -5.0
     }
   ],
   "Le plus beau macon de France... et les autres": [
@@ -1581,6 +1691,16 @@
       "resilience": 2.5,
       "heijunka": 7.67,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-04T02:45:34.448225+00:00",
+      "scoring_version": 2,
+      "total": 90.44,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 2.5,
+      "heijunka": 7.94,
+      "bonus_malus": 0.0
     }
   ],
   "Le plus beau maçon de France... et les autres": [
@@ -1703,6 +1823,16 @@
       "resilience": 2.5,
       "heijunka": 7.67,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-04T02:45:56.796103+00:00",
+      "scoring_version": 2,
+      "total": 90.44,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 2.5,
+      "heijunka": 7.94,
+      "bonus_malus": 0.0
     }
   ],
   "1 of 1's": [
@@ -1825,6 +1955,16 @@
       "resilience": 0.0,
       "heijunka": 8.57,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:46:16.100974+00:00",
+      "scoring_version": 2,
+      "total": 88.57,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 8.57,
+      "bonus_malus": 0.0
     }
   ],
   "Claude خليها على": [
@@ -1947,6 +2087,16 @@
       "resilience": 2.5,
       "heijunka": 9.18,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:46:40.672853+00:00",
+      "scoring_version": 2,
+      "total": 86.68,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 2.5,
+      "heijunka": 9.18,
+      "bonus_malus": -5.0
     }
   ],
   "Et puis thonpy": [
@@ -2062,6 +2212,16 @@
     },
     {
       "ts": "2026-12-04T02:31:26.978901+00:00",
+      "scoring_version": 2,
+      "total": 22.98,
+      "qualite": 15.0,
+      "pente": 10.0,
+      "resilience": 0.0,
+      "heijunka": 7.98,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:47:43.154023+00:00",
       "scoring_version": 2,
       "total": 22.98,
       "qualite": 15.0,
@@ -2191,6 +2351,16 @@
       "resilience": 0.0,
       "heijunka": 8.37,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:47:51.879815+00:00",
+      "scoring_version": 2,
+      "total": 76.89,
+      "qualite": 60,
+      "pente": 3.33,
+      "resilience": 0.0,
+      "heijunka": 8.56,
+      "bonus_malus": 5.0
     }
   ],
   "MM Restaurant": [
@@ -2293,6 +2463,16 @@
       "resilience": 0.0,
       "heijunka": 9.77,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:44:25.956494+00:00",
+      "scoring_version": 2,
+      "total": 94.79,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 9.79,
+      "bonus_malus": 5.0
     }
   ],
   "(CLUBBIZARRE × AWAVE × AKIIRRAN.MP3)²": [
@@ -2378,6 +2558,16 @@
     },
     {
       "ts": "2026-12-04T02:28:44.050893+00:00",
+      "scoring_version": 2,
+      "total": 91.85,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 5.0,
+      "heijunka": 6.85,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:44:12.647954+00:00",
       "scoring_version": 2,
       "total": 91.85,
       "qualite": 60,
@@ -2477,6 +2667,16 @@
       "resilience": 2.5,
       "heijunka": 9.16,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:45:29.740435+00:00",
+      "scoring_version": 2,
+      "total": 87.38,
+      "qualite": 60,
+      "pente": 18.0,
+      "resilience": 5.0,
+      "heijunka": 9.38,
+      "bonus_malus": -5.0
     }
   ],
   "Unzip Me": [
@@ -2562,6 +2762,16 @@
     },
     {
       "ts": "2026-12-04T02:28:49.184108+00:00",
+      "scoring_version": 2,
+      "total": 70.28,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 7.78,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:44:18.506360+00:00",
       "scoring_version": 2,
       "total": 70.28,
       "qualite": 60,
@@ -2661,6 +2871,16 @@
       "resilience": 2.5,
       "heijunka": 9.86,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:46:53.249702+00:00",
+      "scoring_version": 2,
+      "total": -2.64,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.86,
+      "bonus_malus": -15.0
     }
   ],
   "Carrousel2": [
@@ -2746,6 +2966,16 @@
     },
     {
       "ts": "2026-12-04T02:30:01.245053+00:00",
+      "scoring_version": 2,
+      "total": 83.33,
+      "qualite": 53,
+      "pente": 20,
+      "resilience": 2.5,
+      "heijunka": 7.83,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:45:52.298658+00:00",
       "scoring_version": 2,
       "total": 83.33,
       "qualite": 53,
@@ -2845,6 +3075,16 @@
       "resilience": 0.0,
       "heijunka": 8.3,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:46:30.939675+00:00",
+      "scoring_version": 2,
+      "total": 93.33,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 8.33,
+      "bonus_malus": 5.0
     }
   ],
   "QuantiteQualite": [
@@ -2936,6 +3176,16 @@
       "pente": 9.87,
       "resilience": 2.5,
       "heijunka": 8.78,
+      "bonus_malus": -15.0
+    },
+    {
+      "ts": "2026-12-04T02:45:08.861371+00:00",
+      "scoring_version": 2,
+      "total": 44.32,
+      "qualite": 37.8,
+      "pente": 9.87,
+      "resilience": 2.5,
+      "heijunka": 9.15,
       "bonus_malus": -15.0
     }
   ],
@@ -3029,6 +3279,16 @@
       "resilience": 0.0,
       "heijunka": 9.37,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:47:20.689897+00:00",
+      "scoring_version": 2,
+      "total": 17.34,
+      "qualite": 23,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.34,
+      "bonus_malus": -15.0
     }
   ],
   "Friteuse à RAM": [
@@ -3121,6 +3381,16 @@
       "resilience": 0.0,
       "heijunka": 9.61,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:48:24.243578+00:00",
+      "scoring_version": 2,
+      "total": 84.17,
+      "qualite": 55,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 9.17,
+      "bonus_malus": 0.0
     }
   ],
   "Andiamo": [
@@ -3206,6 +3476,16 @@
     },
     {
       "ts": "2026-12-04T02:31:23.524288+00:00",
+      "scoring_version": 2,
+      "total": 91.07,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 2.5,
+      "heijunka": 8.57,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:47:39.059892+00:00",
       "scoring_version": 2,
       "total": 91.07,
       "qualite": 60,
@@ -3305,6 +3585,16 @@
       "resilience": 0.0,
       "heijunka": 7.71,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:45:19.376844+00:00",
+      "scoring_version": 2,
+      "total": 72.38,
+      "qualite": 60,
+      "pente": 4.67,
+      "resilience": 0.0,
+      "heijunka": 7.71,
+      "bonus_malus": 0.0
     }
   ],
   "RedRum": [
@@ -3386,6 +3676,16 @@
       "pente": 20,
       "resilience": 0.0,
       "heijunka": 9.66,
+      "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:43:11.042876+00:00",
+      "scoring_version": 2,
+      "total": 94.72,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 9.72,
       "bonus_malus": 5.0
     }
   ],
@@ -3469,6 +3769,16 @@
       "resilience": 0.0,
       "heijunka": 9.61,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:43:33.406007+00:00",
+      "scoring_version": 2,
+      "total": 63.97,
+      "qualite": 55,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 8.97,
+      "bonus_malus": 0.0
     }
   ],
   "Ca marchait en local": [
@@ -3551,6 +3861,16 @@
       "resilience": 0.0,
       "heijunka": 9.16,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:45:47.754554+00:00",
+      "scoring_version": 2,
+      "total": 28.77,
+      "qualite": 24.47,
+      "pente": 0,
+      "resilience": 0.0,
+      "heijunka": 9.3,
+      "bonus_malus": -5.0
     }
   ],
   "4bits-castres": [
@@ -3633,6 +3953,16 @@
       "resilience": 2.5,
       "heijunka": 9.86,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:46:06.927594+00:00",
+      "scoring_version": 2,
+      "total": 15.36,
+      "qualite": 18.0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.86,
+      "bonus_malus": -15.0
     }
   ],
   "spyder edn": [
@@ -3715,6 +4045,16 @@
       "resilience": 7.5,
       "heijunka": 8.37,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:47:16.287243+00:00",
+      "scoring_version": 2,
+      "total": 96.02,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 7.5,
+      "heijunka": 8.52,
+      "bonus_malus": 0.0
     }
   ],
   "Chuck Norris forever": [
@@ -3780,6 +4120,16 @@
     },
     {
       "ts": "2026-12-04T02:28:25.260932+00:00",
+      "scoring_version": 2,
+      "total": 92.66,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 7.66,
+      "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:43:48.917379+00:00",
       "scoring_version": 2,
       "total": 92.66,
       "qualite": 60,
@@ -3859,6 +4209,16 @@
       "resilience": 0.0,
       "heijunka": 9.2,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:44:37.167293+00:00",
+      "scoring_version": 2,
+      "total": 74.46,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.46,
+      "bonus_malus": 5.0
     }
   ],
   "EPI_Leaders": [
@@ -3924,6 +4284,16 @@
     },
     {
       "ts": "2026-12-04T02:29:16.285733+00:00",
+      "scoring_version": 2,
+      "total": 70.99,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 8.49,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:44:52.463659+00:00",
       "scoring_version": 2,
       "total": 70.99,
       "qualite": 60,
@@ -4003,6 +4373,16 @@
       "resilience": 0.0,
       "heijunka": 9.18,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:45:03.775275+00:00",
+      "scoring_version": 2,
+      "total": 44.18,
+      "qualite": 40,
+      "pente": 0,
+      "resilience": 0.0,
+      "heijunka": 9.18,
+      "bonus_malus": -5.0
     }
   ],
   "La Team en Mobilité": [
@@ -4068,6 +4448,16 @@
     },
     {
       "ts": "2026-12-04T02:29:56.190978+00:00",
+      "scoring_version": 2,
+      "total": 21.19,
+      "qualite": 23,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 8.19,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:45:44.774301+00:00",
       "scoring_version": 2,
       "total": 21.19,
       "qualite": 23,
@@ -4147,6 +4537,16 @@
       "resilience": 2.5,
       "heijunka": 9.45,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:46:02.145508+00:00",
+      "scoring_version": 2,
+      "total": 41.99,
+      "qualite": 33,
+      "pente": 6.67,
+      "resilience": 2.5,
+      "heijunka": 9.82,
+      "bonus_malus": -10.0
     }
   ],
   "Cherche Alternance/Stage": [
@@ -4212,6 +4612,16 @@
     },
     {
       "ts": "2026-12-04T02:31:17.639918+00:00",
+      "scoring_version": 2,
+      "total": 36.11,
+      "qualite": 33,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 8.11,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-04T02:47:24.972903+00:00",
       "scoring_version": 2,
       "total": 36.11,
       "qualite": 33,
@@ -4291,6 +4701,16 @@
       "resilience": 0.0,
       "heijunka": 7.56,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-04T02:47:33.929586+00:00",
+      "scoring_version": 2,
+      "total": 2.56,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 7.56,
+      "bonus_malus": -5.0
     }
   ],
   "La nuit du VibeCode": [
@@ -4356,6 +4776,16 @@
     },
     {
       "ts": "2026-12-04T02:31:47.433720+00:00",
+      "scoring_version": 2,
+      "total": 67.94,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 5.44,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:48:07.499001+00:00",
       "scoring_version": 2,
       "total": 67.94,
       "qualite": 60,
@@ -4435,6 +4865,16 @@
       "resilience": 0.0,
       "heijunka": 6.19,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-04T02:48:10.292107+00:00",
+      "scoring_version": 2,
+      "total": 1.19,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 6.19,
+      "bonus_malus": -5.0
     }
   ],
   "Git Push n Pray": [
@@ -4507,6 +4947,16 @@
       "resilience": 2.5,
       "heijunka": 9.42,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:48:16.094486+00:00",
+      "scoring_version": 2,
+      "total": 41.49,
+      "qualite": 36,
+      "pente": 3.53,
+      "resilience": 2.5,
+      "heijunka": 9.46,
+      "bonus_malus": -10.0
     }
   ],
   "Les K-Lopards": [
@@ -4569,6 +5019,16 @@
       "resilience": 0.0,
       "heijunka": 8.66,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:48:48.021867+00:00",
+      "scoring_version": 2,
+      "total": 86.99,
+      "qualite": 60,
+      "pente": 13.33,
+      "resilience": 0.0,
+      "heijunka": 8.66,
+      "bonus_malus": 5.0
     }
   ],
   "ENI4C 1202": [
@@ -4621,6 +5081,16 @@
       "resilience": 0.0,
       "heijunka": 6.36,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:45:38.175645+00:00",
+      "scoring_version": 2,
+      "total": -3.64,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 6.36,
+      "bonus_malus": -10.0
     }
   ],
   "Kaizen Warriors": [
@@ -4663,6 +5133,16 @@
       "resilience": 0.0,
       "heijunka": 9.85,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-04T02:44:57.253043+00:00",
+      "scoring_version": 2,
+      "total": 72.85,
+      "qualite": 43,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 9.85,
+      "bonus_malus": 0.0
     }
   ],
   "Kernel Zombies": [
@@ -4688,6 +5168,16 @@
     },
     {
       "ts": "2026-12-04T02:32:10.974705+00:00",
+      "scoring_version": 2,
+      "total": 93.81,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 8.81,
+      "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-04T02:48:37.716116+00:00",
       "scoring_version": 2,
       "total": 93.81,
       "qualite": 60,
@@ -4727,6 +5217,16 @@
       "resilience": 0.0,
       "heijunka": 7.98,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:43:02.607590+00:00",
+      "scoring_version": 2,
+      "total": 20.56,
+      "qualite": 26.55,
+      "pente": 1.03,
+      "resilience": 0.0,
+      "heijunka": 7.98,
+      "bonus_malus": -15.0
     }
   ],
   "EPI&CoAuthoredByClodeOpus5.5": [
@@ -4742,6 +5242,16 @@
     },
     {
       "ts": "2026-12-04T02:31:43.800467+00:00",
+      "scoring_version": 2,
+      "total": 48.23,
+      "qualite": 40,
+      "pente": 4.67,
+      "resilience": 0.0,
+      "heijunka": 8.56,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-04T02:48:03.052421+00:00",
       "scoring_version": 2,
       "total": 48.23,
       "qualite": 40,
@@ -4771,6 +5281,16 @@
       "resilience": 7.5,
       "heijunka": 7.71,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:48:30.304164+00:00",
+      "scoring_version": 2,
+      "total": 44.78,
+      "qualite": 33,
+      "pente": 6.32,
+      "resilience": 7.5,
+      "heijunka": 7.96,
+      "bonus_malus": -10.0
     }
   ],
   "Bringjensenback(update he is back)": [
@@ -4782,6 +5302,16 @@
       "pente": 0.0,
       "resilience": 2.5,
       "heijunka": 9.68,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:46:21.891913+00:00",
+      "scoring_version": 2,
+      "total": 35.22,
+      "qualite": 33,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.72,
       "bonus_malus": -10.0
     }
   ],
@@ -4795,6 +5325,16 @@
       "resilience": 0.0,
       "heijunka": 9.06,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-04T02:46:47.534711+00:00",
+      "scoring_version": 2,
+      "total": 41.28,
+      "qualite": 29.8,
+      "pente": 9.87,
+      "resilience": 2.5,
+      "heijunka": 9.11,
+      "bonus_malus": -10.0
     }
   ],
   "CAPELLO": [
@@ -4807,6 +5347,28 @@
       "resilience": 0.0,
       "heijunka": -0.0,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-04T02:48:41.824359+00:00",
+      "scoring_version": 2,
+      "total": 45.5,
+      "qualite": 33,
+      "pente": 10.0,
+      "resilience": 2.5,
+      "heijunka": 10.0,
+      "bonus_malus": -10.0
+    }
+  ],
+  "Les Spectres d'Hades": [
+    {
+      "ts": "2026-12-04T02:47:31.893969+00:00",
+      "scoring_version": 2,
+      "total": 31.41,
+      "qualite": 29.8,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.11,
+      "bonus_malus": -10.0
     }
   ]
 }
