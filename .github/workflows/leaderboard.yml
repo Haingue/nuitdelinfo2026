@@ -5,6 +5,10 @@ on:
   # - cron: '*/15 * * * *' # toutes les 15 minutes
   #   timezone: Europe/Paris
   workflow_dispatch: # déclenchement manuel pour les tests
+    inputs:
+      update_score:
+        type: boolean
+        default: false
 
 # Un seul batch à la fois : les runs suivants attendent (ou sont annulés)
 concurrency:
@@ -20,6 +24,7 @@ permissions:
 
 jobs:
   batch:
+    if: update_score
     name: 'Batch — calcul des scores'
     runs-on: ubuntu-latest
     timeout-minutes: 12 # garde-fou : laisse passer le créneau suivant
