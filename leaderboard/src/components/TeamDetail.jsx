@@ -72,8 +72,8 @@ export default function TeamDetail({ team, history, onClose }) {
           </div>
         </div>
         <div className={`flex items-start justify-between`}>
-          <RepositoryLink className={`${team?.repo ? '' : 'hidden'}`} repository_name={team.repo} />
-          <ProjectLink className={`${team?.demo_url ? '' : 'hidden'}`} project_url={team.demo_url} />
+          { team.repo?.length > 0 && <RepositoryLink repository_name={team.repo} /> }
+          { team.demo_url?.length > 0 && <ProjectLink project_url={team.demo_url} /> }
         </div>
 
         <div className="mt-6">
