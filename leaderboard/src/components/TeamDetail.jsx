@@ -2,6 +2,8 @@ import { useEffect } from 'react'
 import BreakdownChart from './BreakdownChart.jsx'
 import HistoryChart from './HistoryChart.jsx'
 import MascotCrossing from './MascotCrossing.jsx'
+import RepositoryLink from './RepositoryLink.jsx'
+import ProjectLink from './ProjectLink.jsx'
 
 export default function TeamDetail({ team, history, onClose }) {
   useEffect(() => {
@@ -68,6 +70,10 @@ export default function TeamDetail({ team, history, onClose }) {
               points · #{team.rank}
             </div>
           </div>
+        </div>
+        <div className={`flex items-start justify-between`}>
+          <RepositoryLink className={`${team?.repo ? '' : 'hidden'}`} repository_name={team.repo} />
+          <ProjectLink className={`${team?.demo_url ? '' : 'hidden'}`} project_url={team.demo_url} />
         </div>
 
         <div className="mt-6">

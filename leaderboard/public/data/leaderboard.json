@@ -1,6 +1,8 @@
 [
   {
     "team": "Equipe Test 12",
+    "repo": "Test12/project12",
+    "demo_url": "http://localhost:5173/test12/",
     "rank": 1,
     "score": 53.5,
     "eligible": true,
