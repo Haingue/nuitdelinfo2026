@@ -17,7 +17,8 @@ Variables d'environnement :
   GITHUB_TOKEN   : PAT avec accès public_repo (lecture issues + repos)
   SONAR_TOKEN    : token SonarCloud lecture
   IDENTITY_SALT  : sel secret de l'empreinte d'identité
-  WINDOW_START   : ISO datetime d'ouverture de la nuit (optionnel)
+  WINDOW_START   : ISO datetime d'ouverture de la nuit (obligatoire)
+  WINDOW_END     : ISO datetime de clôture de la nuit (optionnel, borne haute)
   SCORING_LOG_LEVEL : INFO par défaut, DEBUG pour les détails techniques
 """
 
@@ -183,11 +184,14 @@ def fetch_quality_measures(team: Team, token: str) -> dict:
 # ----------------------------------------------------------------------
 # Données rythme : GitHub (commits + runs CI)
 # ----------------------------------------------------------------------
-def fetch_commits(team: Team, token: str, since: datetime) -> list[dict]:
+def fetch_commits(team: Team, token: str, since: datetime,
+                  until: Optional[datetime] = None) -> list[dict]:
     commits, page = [], 1
     while True:
-        r = gh_get(f"{GITHUB_API}/repos/{team.repo_full}/commits", token,
-                   since=since.isoformat(), per_page=100, page=page)
+        params = {"since": since.isoformat(), "per_page": 100, "page": page}
+        if until is not None:
+            params["until"] = until.isoformat()
+        r = gh_get(f"{GITHUB_API}/repos/{team.repo_full}/commits", token, **params)
         if r.status_code != 200 or not r.json():
             break
         commits.extend(r.json())
@@ -207,6 +211,16 @@ def parse_window_start(value: Optional[str]) -> datetime:
     if window_start.tzinfo is None:
         raise ValueError("WINDOW_START doit inclure un fuseau horaire ISO 8601.")
     return window_start
+
+
+def parse_window_end(value: Optional[str]) -> Optional[datetime]:
+    """WINDOW_END est optionnel : None = aucune borne de fin."""
+    if not value:
+        return None
+    window_end = datetime.fromisoformat(value)
+    if window_end.tzinfo is None:
+        raise ValueError("WINDOW_END doit inclure un fuseau horaire ISO 8601.")
+    return window_end
 
 
 def fetch_workflow_runs(team: Team, token: str) -> list[dict]:
@@ -350,10 +364,16 @@ def score_team(team: Team, cfg) -> tuple[Score, dict]:
     s.resilience = min(recoveries * 2.5, 10)
 
     # Heijunka (10)
-    commits = fetch_commits(team, cfg.gh_token, cfg.window_start)
-    logger.debug("[%s] Depuis %s : %s commits | %s runs CI examines | %s redressements | %s snapshots archives",
-                team.repo_full, cfg.window_start.isoformat(), len(commits),
-                len(runs), recoveries, len(archive))
+    window_end = getattr(cfg, "window_end", None)
+    commits = fetch_commits(team, cfg.gh_token, cfg.window_start, until=window_end)
+    if window_end is not None:
+        # borne locale de secours : l'API filtre sur `until`, on re-vérifie ici
+        commits = [c for c in commits
+                   if datetime.fromisoformat(c["commit"]["author"]["date"].replace("Z", "+00:00")) <= window_end]
+    logger.debug("[%s] Depuis %s%s : %s commits | %s runs CI examines | %s redressements | %s snapshots archives",
+                team.repo_full, cfg.window_start.isoformat(),
+                f" jusqu'a {window_end.isoformat()}" if window_end else "",
+                len(commits), len(runs), recoveries, len(archive))
     times = [datetime.fromisoformat(c["commit"]["author"]["date"].replace("Z", "+00:00"))
              for c in commits]
     s.heijunka = heijunka_score(times)
@@ -491,6 +511,7 @@ def main() -> None:
     p.add_argument("--org", required=True)
     p.add_argument("--repo", required=True)
     p.add_argument("--window-start", default=os.environ.get("WINDOW_START"))
+    p.add_argument("--window-end", default=os.environ.get("WINDOW_END"))
     args = p.parse_args()
     logger.info("Batch demarre | depot du defi=https://github.com/%s/%s | cwd=%s",
                 args.org, args.repo, os.getcwd())
@@ -499,6 +520,7 @@ def main() -> None:
         sonar_token=os.environ["SONAR_TOKEN"],
         salt=os.environ["IDENTITY_SALT"],
         window_start=parse_window_start(args.window_start),
+        window_end=parse_window_end(args.window_end),
         history_archive={},
     )
     logger.info("Debut de la fenetre de scoring : %s", cfg.window_start.isoformat())
