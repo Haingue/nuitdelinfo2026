@@ -13,10 +13,10 @@ on:
         required: false
         type: string
       slot-minutes:
-        description: "Taille de la grille de sélection des commits (minutes)"
+        description: 'Taille de la grille de sélection des commits (minutes)'
         required: false
         type: string
-        default: "15"
+        default: '15'
 
 concurrency:
   group: rescan-historique
@@ -40,8 +40,7 @@ jobs:
           cache: pip
 
       - name: Installer les dépendances
-        run: pip install -r scoring/requirements.txt # requests + pyyaml
-
+        run: 'pip install --require-hashes --only-binary=:all: -r scoring/requirements.txt'
       - name: Exécuter le rescan
         env:
           GITHUB_TOKEN: ${{ secrets.GH_PAT }} # PAT lecture publique (rate limit + élevé)

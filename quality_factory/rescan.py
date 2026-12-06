@@ -118,7 +118,19 @@ class Team:
         return f"{owner}_{name}"
 
 
+def resolve_inside_repo(path: str, label: str) -> str:
+    """Résout un chemin fourni en argument CLI et refuse toute cible hors
+    du dépôt (path traversal) : le chemin résolu doit rester strictement
+    sous la racine du dépôt (cwd)."""
+    root = os.path.realpath(os.getcwd())
+    resolved = os.path.realpath(os.path.join(root, path))
+    if resolved != root and not resolved.startswith(root + os.sep):
+        raise ValueError(f"{label} doit rester dans le dépôt du défi : {path!r}")
+    return resolved
+
+
 def load_teams(teams_dir: str) -> list[Team]:
+    teams_dir = resolve_inside_repo(teams_dir, "--teams-dir")
     teams = []
     for path in sorted(glob.glob(f"{teams_dir}/*.yml")):
         with open(path, encoding="utf-8") as f:
@@ -456,6 +468,9 @@ def main() -> None:
     )
     if cfg.window_end <= cfg.window_start:
         raise ValueError("WINDOW_END doit être postérieur à WINDOW_START.")
+    # chemins fournis en CLI : jamais hors du dépôt (path traversal)
+    args.teams_dir = resolve_inside_repo(args.teams_dir, "--teams-dir")
+    args.output_dir = resolve_inside_repo(args.output_dir, "--output-dir")
     logger.info("Rescan | fenêtre %s -> %s | grille %s min | dépôt du défi=%s/%s",
                 cfg.window_start.isoformat(), cfg.window_end.isoformat(),
                 cfg.slot_minutes, args.org, args.repo)
