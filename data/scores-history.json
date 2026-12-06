@@ -4910,7 +4910,8 @@
       "pente": 3.33,
       "resilience": 0.0,
       "heijunka": 9.06,
-      "bonus_malus": 5.0
+      "bonus_malus": 5.0,
+      "manual_adjustment": 3.0
     }
   ],
   "MM Restaurant": [

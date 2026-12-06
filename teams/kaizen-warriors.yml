@@ -1,9 +1,9 @@
 # Équipe : Kaizen Warriors
 # Repo   : touziachref08-dev/kaizen-museum
-team-name: "Kaizen Warriors"
-repo: "touziachref08-dev/kaizen-museum"
-identity-hash: "7a2305095770df052d59048f484a92fcdce331bdecfba46291dc1631ca7646ea"
-sonar-org: "123456"
+team-name: 'Kaizen Warriors'
+repo: 'touziachref08-dev/kaizen-museum'
+identity-hash: '7a2305095770df052d59048f484a92fcdce331bdecfba46291dc1631ca7646ea'
+sonar-org: '123456'
 
 # === FICHIER D'APPEL — ne pas modifier ===
 name: "TPS Challenge — Appel de l'usine qualité"
@@ -18,9 +18,9 @@ jobs:
   tps-challenge:
     uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
     with:
-      team-name: "Kaizen Warriors"
-      identity-hash: "7a2305095770df052d59048f484a92fcdce331bdecfba46291dc1631ca7646ea"
-      sonar-org: "123456"
+      team-name: 'Kaizen Warriors'
+      identity-hash: '7a2305095770df052d59048f484a92fcdce331bdecfba46291dc1631ca7646ea'
+      sonar-org: '123456'
     secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 # === FIN DU FICHIER D'APPEL ===

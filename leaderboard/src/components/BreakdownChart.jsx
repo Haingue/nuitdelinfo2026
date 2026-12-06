@@ -30,6 +30,7 @@ const SCALE = 108 // total max affichable (100 + bonus)
 export default function BreakdownChart({ breakdown }) {
   if (!breakdown) return null
   const bonus = breakdown.bonus_malus || 0
+  const manual = breakdown.manual_adjustment || 0
 
   return (
     <div className="w-full">
@@ -47,9 +48,16 @@ export default function BreakdownChart({ breakdown }) {
         })}
         {bonus > 0 && (
           <div
-            title={`Malus : ${bonus} pts`}
+            title={`Bonus auto : ${bonus} pts`}
             className="bg-[var(--color-foreground-success-default)] transition-all duration-700"
             style={{ width: `${(Math.abs(bonus) / SCALE) * 100}%` }}
+          />
+        )}
+        {manual !== 0 && (
+          <div
+            title={`Ajustement manuel : ${manual} pts`}
+            className={`${manual > 0 ? 'bg-[var(--color-foreground-success-subtle)]' : 'bg-[var(--color-foreground-error-subtle)]'} transition-all duration-700`}
+            style={{ width: `${(Math.abs(manual) / SCALE) * 100}%` }}
           />
         )}
       </div>
@@ -68,6 +76,13 @@ export default function BreakdownChart({ breakdown }) {
             className={`flex items-center gap-1 ${bonus > 0 ? 'text-[var(--color-foreground-success-default)]' : 'text-[var(--color-foreground-error-default)]'}`}
           >
             {bonus > 0 ? 'Bonus' : 'Malus'} <span>{bonus}</span>
+          </span>
+        )}
+        {manual !== 0 && (
+          <span
+            className={`flex items-center gap-1 ${manual > 0 ? 'text-[var(--color-foreground-success-subtle)]' : 'text-[var(--color-foreground-error-subtle)]'}`}
+          >
+            ⚖️ Manuel <span>{manual > 0 ? '+' : ''}{manual}</span>
           </span>
         )}
       </div>

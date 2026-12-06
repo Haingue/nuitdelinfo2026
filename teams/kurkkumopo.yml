@@ -1,9 +1,14 @@
 # Équipe : kurkkumopo
 # Repo   : Kurkkumopo-NDI-2026/ndi-2026-kurkkumopo-namib
-team-name: "kurkkumopo"
-repo: "Kurkkumopo-NDI-2026/ndi-2026-kurkkumopo-namib"
-identity-hash: "ba950c9a226bc6ee0fae9eae2502106a350113720ed57151de42e11c6d1830c1"
-sonar-org: "kurkkumopo-ndi-2026"
+team-name: 'kurkkumopo'
+repo: 'Kurkkumopo-NDI-2026/ndi-2026-kurkkumopo-namib'
+identity-hash: 'ba950c9a226bc6ee0fae9eae2502106a350113720ed57151de42e11c6d1830c1'
+sonar-org: 'kurkkumopo-ndi-2026'
+manual-adjustments:
+  bonus:
+    - value: 3.0
+      reason: 'Bonne remarque sur le sujet en début de nuit (issues/82)'
+  penalty: []
 
 # === FICHIER D'APPEL — ne pas modifier ===
 name: "TPS Challenge — Appel de l'usine qualité"
@@ -18,9 +23,9 @@ jobs:
   tps-challenge:
     uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
     with:
-      team-name: "kurkkumopo"
-      identity-hash: "ba950c9a226bc6ee0fae9eae2502106a350113720ed57151de42e11c6d1830c1"
-      sonar-org: "kurkkumopo-ndi-2026"
+      team-name: 'kurkkumopo'
+      identity-hash: 'ba950c9a226bc6ee0fae9eae2502106a350113720ed57151de42e11c6d1830c1'
+      sonar-org: 'kurkkumopo-ndi-2026'
     secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 # === FIN DU FICHIER D'APPEL ===

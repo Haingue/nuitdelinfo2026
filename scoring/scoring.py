@@ -95,6 +95,7 @@ class Team:
     repo_full: str            # "owner/repo"
     sonar_org: str           # clé SonarCloud déclarée à l'inscription
     issue_number: int
+    manual_adjustments: dict = field(default_factory=dict)  # bonus/penalty saisis à la main
 
     @property
     def project_key(self) -> str:
@@ -122,9 +123,11 @@ def load_teams(teams_dir: str = "teams") -> list[Team]:
             print(f"[warn] {path} invalide, ignoré", file=sys.stderr)
             continue
         teams.append(Team(data["team-name"], data["repo"],
-                          data.get("sonar-org", ""), issue_number=0))
-        logger.debug("Equipe chargee : %s | https://github.com/%s | Sonar org=%s | fichier=%s",
-                    teams[-1].name, teams[-1].repo_full, teams[-1].sonar_org, path)
+                          data.get("sonar-org", ""), issue_number=0,
+                          manual_adjustments=data.get("manual-adjustments", {})))
+        logger.debug("Equipe chargee : %s | https://github.com/%s | Sonar org=%s | ajustements manuels=%s | fichier=%s",
+                    teams[-1].name, teams[-1].repo_full, teams[-1].sonar_org,
+                    teams[-1].manual_adjustments, path)
     logger.info("%s equipe(s) chargee(s)", len(teams))
     if not teams:
         logger.warning("Aucune equipe trouvee : verifier le dossier teams et le repertoire courant")
@@ -386,17 +389,36 @@ def score_team(team: Team, cfg) -> tuple[Score, dict]:
     if not gate_current:
         s.bonus -= 10   # gate rouge à la livraison
 
-    s.total = round(s.quality + s.pente + s.resilience + s.heijunka + s.bonus, 2)
+    # --- C2. Ajustements manuels (depuis teams/<equipe>.yml) ---------
+    manual = team.manual_adjustments or {}
+    manual_bonus = manual.get("bonus", []) or []
+    manual_penalty = manual.get("penalty", []) or []
+    manual_total = round(
+        sum(float(b.get("value", 0)) for b in manual_bonus)
+        + sum(float(p.get("value", 0)) for p in manual_penalty),
+        2,
+    )
+    if manual_total:
+        logger.info("[%s] Ajustements manuels : %s (bonus=%s, malus=%s)",
+                    team.repo_full, manual_total,
+                    manual_bonus, manual_penalty)
+
+    s.total = round(s.quality + s.pente + s.resilience + s.heijunka + s.bonus + manual_total, 2)
     s.eligible = len(commits) >= MIN_COMMITS and gate_current
-    logger.info("[%s] Score final %s : total=%s | qualité=%s pente=%s résilience=%s heijunka=%s bonus=%s | eligible=%s (commits=%s/%s, gate=%s)",
+    logger.info("[%s] Score final %s : total=%s | qualité=%s pente=%s résilience=%s heijunka=%s bonus=%s manuel=%s | eligible=%s (commits=%s/%s, gate=%s)",
                 team.repo_full, team.name, s.total, s.quality, s.pente, s.resilience,
-                s.heijunka, s.bonus, s.eligible, len(commits), MIN_COMMITS, gate_current)
+                s.heijunka, s.bonus, manual_total, s.eligible, len(commits), MIN_COMMITS, gate_current)
 
     return s, {"measures": measures, "commits": len(commits),
                "window_start": cfg.window_start.isoformat(),
                "recoveries": recoveries, "identity": ident,
                "tests": tests, "quality_breakdown": quality,
-               "supply_chain": {"critical": crit, "high": high}}
+               "supply_chain": {"critical": crit, "high": high},
+               "manual_adjustments": {
+                   "bonus": manual_bonus,
+                   "penalty": manual_penalty,
+                   "total": manual_total,
+               }}
 
 
 def fetch_test_result(team: Team, token: str) -> dict:
@@ -539,6 +561,7 @@ def main() -> None:
         try:
             score, details = score_team(team, cfg)
             # archive la trajectoire pour la pente + le suivi détaillé par équipe
+            manual_total = details.get("manual_adjustments", {}).get("total", 0) if "error" not in details else 0
             if "error" not in details:
                 snapshot = {
                     "ts": datetime.now(timezone.utc).isoformat(),
@@ -549,6 +572,7 @@ def main() -> None:
                     "resilience": score.resilience,
                     "heijunka": score.heijunka,
                     "bonus_malus": score.bonus,
+                    "manual_adjustment": manual_total,
                 }
                 cfg.history_archive.setdefault(team.name, []).append(snapshot)
             leaderboard.append({
@@ -561,7 +585,9 @@ def main() -> None:
                     "resilience": score.resilience,
                     "heijunka": score.heijunka,
                     "bonus_malus": score.bonus,
+                    "manual_adjustment": manual_total,
                 },
+                "manual_adjustments": details.get("manual_adjustments", {"bonus": [], "penalty": [], "total": 0}) if "error" not in details else {"bonus": [], "penalty": [], "total": 0},
                 "eligible": score.eligible,
                 "timestamp": datetime.now(timezone.utc).isoformat(),
                 "details": details,

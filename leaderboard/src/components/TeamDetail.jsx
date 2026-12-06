@@ -136,6 +136,47 @@ export default function TeamDetail({ team, history, onClose }) {
           )}
         </div>
 
+        {(() => {
+          const adj = team.manual_adjustments
+          const hasAdj = adj && (adj.bonus?.length > 0 || adj.penalty?.length > 0)
+          if (!hasAdj) return null
+          return (
+            <div className="mt-6">
+              <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide text-[var(--color-foreground-secondary)]">
+                ⚖️ Ajustements manuels
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {adj.bonus?.map((b, i) => (
+                  <span
+                    key={`bonus-${i}`}
+                    title={b.reason || 'Bonus manuel'}
+                    className="inline-flex cursor-help items-center gap-1 rounded-full border border-[var(--color-border-success-default)] bg-[var(--color-fill-success-subtle)] px-3 py-1 text-xs font-semibold text-[var(--color-foreground-success-default)]"
+                  >
+                    +{b.value} pts
+                  </span>
+                ))}
+                {adj.penalty?.map((p, i) => (
+                  <span
+                    key={`penalty-${i}`}
+                    title={p.reason || 'Malus manuel'}
+                    className="inline-flex cursor-help items-center gap-1 rounded-full border border-[var(--color-border-error-default)] bg-[var(--color-fill-error-subtle)] px-3 py-1 text-xs font-semibold text-[var(--color-foreground-error-default)]"
+                  >
+                    {p.value} pts
+                  </span>
+                ))}
+              </div>
+              {adj.total !== 0 && (
+                <p className="mt-2 text-xs text-[var(--color-foreground-secondary)]">
+                  Total des ajustements :{' '}
+                  <span className={adj.total > 0 ? 'font-semibold text-[var(--color-foreground-success-default)]' : 'font-semibold text-[var(--color-foreground-error-default)]'}>
+                    {adj.total > 0 ? '+' : ''}{adj.total} pts
+                  </span>
+                </p>
+              )}
+            </div>
+          )
+        })()}
+
         <button
           onClick={onClose}
           className="mt-6 w-full rounded-lg border border-[var(--color-border-default)] py-2 text-sm

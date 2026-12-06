@@ -6,7 +6,7 @@ const SAMPLE_LEADERBOARD = [
     team: 'Kaizen Warriors',
     repo: 'kaizen-warriors/nuit-de-linfo',
     rank: 1,
-    score: 92.5,
+    score: 97.5,
     eligible: true,
     breakdown: {
       qualite: 55.0,
@@ -14,6 +14,12 @@ const SAMPLE_LEADERBOARD = [
       resilience: 7.5,
       heijunka: 8.2,
       bonus_malus: 3,
+      manual_adjustment: 5.0,
+    },
+    manual_adjustments: {
+      bonus: [{ value: 5.0, reason: 'Bonne remarque sur le sujet en début de nuit' }],
+      penalty: [],
+      total: 5.0,
     },
     details: {
       tests: {
@@ -42,7 +48,7 @@ const SAMPLE_LEADERBOARD = [
     team: 'Jidoka Squad',
     repo: 'jidoka-squad/nuit-de-linfo',
     rank: 2,
-    score: 84.0,
+    score: 81.0,
     eligible: true,
     breakdown: {
       qualite: 50.0,
@@ -50,6 +56,12 @@ const SAMPLE_LEADERBOARD = [
       resilience: 10.0,
       heijunka: 6.0,
       bonus_malus: 3,
+      manual_adjustment: -3.0,
+    },
+    manual_adjustments: {
+      bonus: [],
+      penalty: [{ value: -3.0, reason: 'Mauvais comportement sur le chat Discord' }],
+      total: -3.0,
     },
     details: {
       tests: {
