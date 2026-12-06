@@ -1,0 +1,70 @@
+name: TPS Challenge — Rescan historique
+
+# Rejoue le scoring à des commits précis de la fenêtre du défi (un commit
+# par créneau de 15 min par défaut) pour reconstituer des trajectoires
+# réalistes. Déclenchement manuel uniquement (organisation).
+# Rapport écrit dans data/rescan-<timestamp>.json et commité.
+
+on:
+  workflow_dispatch:
+    inputs:
+      team:
+        description: "Nom exact de l'équipe à rescanner (vide = toutes les équipes)"
+        required: false
+        type: string
+      slot-minutes:
+        description: 'Taille de la grille de sélection des commits (minutes)'
+        required: false
+        type: string
+        default: '15'
+
+concurrency:
+  group: rescan-historique
+  cancel-in-progress: false
+
+permissions:
+  contents: write # commit du rapport data/rescan-*.json
+
+jobs:
+  rescan:
+    name: 'Rescan historique (grille 15 min)'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Installer les dépendances
+        run: 'pip install --require-hashes --only-binary=:all: -r scoring/requirements.txt'
+      - name: Exécuter le rescan
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT }} # PAT lecture publique (rate limit + élevé)
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }} # token SonarCloud lecture
+          WINDOW_START: ${{ vars.WINDOW_START }} # ouverture du défi (variable repo)
+          WINDOW_END: ${{ vars.WINDOW_END }} # clôture du défi (variable repo)
+          SCORING_LOG_LEVEL: ${{ vars.SCORING_LOG_LEVEL || 'INFO' }} # INFO ou DEBUG
+          TEAM_INPUT: ${{ inputs.team }}
+          SLOT_MINUTES: ${{ inputs.slot-minutes }}
+        run: |
+          python quality_factory/rescan.py \
+            --org Haingue --repo nuitdelinfo2026 \
+            --slot-minutes "$SLOT_MINUTES" \
+            ${TEAM_INPUT:+--team "$TEAM_INPUT"}
+
+      - name: Committer le rapport de rescan
+        run: |
+          git config user.name "tpsc-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/rescan-*.json
+          if git diff --cached --quiet; then
+            echo "Aucun rapport de rescan produit — pas de commit."
+          else
+            git commit -m "chore(rescan): rapport historique $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
