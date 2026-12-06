@@ -354,65 +354,6 @@
     "rank": 6
   },
   {
-    "team": "1 of 1’s",
-    "repo": "amazing-source/nuit-de-l-info",
-    "score": 94.22,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 20,
-      "resilience": 0,
-      "heijunka": 9.22,
-      "bonus_malus": 5
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T07:00:34.674818+00:00",
-    "details": {
-      "measures": {
-        "coverage": "90.9",
-        "code_smells": "4",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "35",
-        "sqale_rating": "1.0"
-      },
-      "commits": 69,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
-      "identity": {
-        "ok": true,
-        "expected_hash": "97e45073004f076546e6e72c8e016a859c34957d1ecb7d70e48fe90a8a7c12aa",
-        "repo_id": 1481963615,
-        "created_at": "2026-12-03T10:11:30Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/nuit-de-l-info/nuit-de-l-info)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 90.9,
-        "technical_debt_minutes": 35,
-        "technical_debt_ratio_percent": 0,
-        "code_smells": 4,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 7
-  },
-  {
     "team": "1 of 1's",
     "repo": "amazing-source/nuit-de-l-info",
     "score": 94.22,
@@ -469,7 +410,7 @@
         "high": 0
       }
     },
-    "rank": 8
+    "rank": 7
   },
   {
     "team": "esione",
@@ -528,7 +469,7 @@
         "high": 0
       }
     },
-    "rank": 9
+    "rank": 8
   },
   {
     "team": "Chuck Norris forever",
@@ -587,7 +528,7 @@
         "high": 0
       }
     },
-    "rank": 10
+    "rank": 9
   },
   {
     "team": "Les Cafards du Net",
@@ -646,7 +587,7 @@
         "high": 0
       }
     },
-    "rank": 11
+    "rank": 10
   },
   {
     "team": "lablabi lab",
@@ -705,7 +646,7 @@
         "high": 0
       }
     },
-    "rank": 12
+    "rank": 11
   },
   {
     "team": "Ctrl + C",
@@ -764,7 +705,7 @@
         "high": 0
       }
     },
-    "rank": 13
+    "rank": 12
   },
   {
     "team": "PROS",
@@ -823,7 +764,7 @@
         "high": 0
       }
     },
-    "rank": 14
+    "rank": 13
   },
   {
     "team": "(CLUBBIZARRE × AWAVE × AKIIRRAN.MP3)²",
@@ -882,7 +823,7 @@
         "high": 0
       }
     },
-    "rank": 15
+    "rank": 14
   },
   {
     "team": "Friteuse à RAM",
@@ -941,7 +882,7 @@
         "high": 0
       }
     },
-    "rank": 16
+    "rank": 15
   },
   {
     "team": "Le plus beau macon de France... et les autres",
@@ -1000,7 +941,7 @@
         "high": 0
       }
     },
-    "rank": 17
+    "rank": 16
   },
   {
     "team": "Le plus beau maçon de France... et les autres",
@@ -1059,7 +1000,7 @@
         "high": 0
       }
     },
-    "rank": 18
+    "rank": 17
   },
   {
     "team": "Claude is geminiing",
@@ -1118,7 +1059,7 @@
         "high": 0
       }
     },
-    "rank": 19
+    "rank": 18
   },
   {
     "team": "Andiamo",
@@ -1177,7 +1118,7 @@
         "high": 0
       }
     },
-    "rank": 20
+    "rank": 19
   },
   {
     "team": "Git Push n Pray",
@@ -1236,7 +1177,7 @@
         "high": 0
       }
     },
-    "rank": 21
+    "rank": 20
   },
   {
     "team": "erreur⁸",
@@ -1295,7 +1236,7 @@
         "high": 0
       }
     },
-    "rank": 22
+    "rank": 21
   },
   {
     "team": "RedRum",
@@ -1354,7 +1295,7 @@
         "high": 0
       }
     },
-    "rank": 23
+    "rank": 22
   },
   {
     "team": "Les K-Lopards",
@@ -1413,7 +1354,7 @@
         "high": 0
       }
     },
-    "rank": 24
+    "rank": 23
   },
   {
     "team": "Ca marchait en local",
@@ -1472,7 +1413,7 @@
         "high": 0
       }
     },
-    "rank": 25
+    "rank": 24
   },
   {
     "team": "kurkkumopo",
@@ -1541,7 +1482,7 @@
         "high": 0
       }
     },
-    "rank": 26
+    "rank": 25
   },
   {
     "team": "Clawdies",
@@ -1600,7 +1541,7 @@
         "high": 0
       }
     },
-    "rank": 27
+    "rank": 26
   },
   {
     "team": "Capybariste X Carre VIP",
@@ -1669,7 +1610,7 @@
         "high": 0
       }
     },
-    "rank": 28
+    "rank": 27
   },
   {
     "team": "les pageyeurs d'or du code",
@@ -1728,7 +1669,7 @@
         "high": -1
       }
     },
-    "rank": 29
+    "rank": 28
   },
   {
     "team": "Les barbares",
@@ -1787,7 +1728,7 @@
         "high": 0
       }
     },
-    "rank": 30
+    "rank": 29
   },
   {
     "team": "Friteuse a RAM",
@@ -1846,7 +1787,7 @@
         "high": 0
       }
     },
-    "rank": 31
+    "rank": 30
   },
   {
     "team": "Itherys",
@@ -1905,7 +1846,7 @@
         "high": 0
       }
     },
-    "rank": 32
+    "rank": 31
   },
   {
     "team": "Kaizen Warriors",
@@ -1963,7 +1904,7 @@
         "high": 0
       }
     },
-    "rank": 33
+    "rank": 32
   },
   {
     "team": "X-Mind",
@@ -2022,7 +1963,7 @@
         "high": 0
       }
     },
-    "rank": 34
+    "rank": 33
   },
   {
     "team": "La nuit du VibeCode",
@@ -2081,7 +2022,7 @@
         "high": 0
       }
     },
-    "rank": 35
+    "rank": 34
   },
   {
     "team": "EPI_Leaders",
@@ -2140,7 +2081,7 @@
         "high": 0
       }
     },
-    "rank": 36
+    "rank": 35
   },
   {
     "team": "Amadeus",
@@ -2199,7 +2140,7 @@
         "high": 0
       }
     },
-    "rank": 37
+    "rank": 36
   },
   {
     "team": "Unzip Me",
@@ -2258,7 +2199,7 @@
         "high": 0
       }
     },
-    "rank": 38
+    "rank": 37
   },
   {
     "team": "NightShift",
@@ -2327,7 +2268,7 @@
         "high": 0
       }
     },
-    "rank": 39
+    "rank": 38
   },
   {
     "team": "QuantiteQualite",
@@ -2386,7 +2327,7 @@
         "high": 0
       }
     },
-    "rank": 40
+    "rank": 39
   },
   {
     "team": "Equipe 7",
@@ -2445,7 +2386,7 @@
         "high": 0
       }
     },
-    "rank": 41
+    "rank": 40
   },
   {
     "team": "da builders",
@@ -2504,7 +2445,7 @@
         "high": 0
       }
     },
-    "rank": 42
+    "rank": 41
   },
   {
     "team": "SUNNY",
@@ -2563,7 +2504,7 @@
         "high": 0
       }
     },
-    "rank": 43
+    "rank": 42
   },
   {
     "team": "Carrousel2",
@@ -2622,7 +2563,7 @@
         "high": 0
       }
     },
-    "rank": 44
+    "rank": 43
   },
   {
     "team": "Les Spectres d'Hadès",
@@ -2681,7 +2622,7 @@
         "high": 0
       }
     },
-    "rank": 45
+    "rank": 44
   },
   {
     "team": "VNStack",
@@ -2740,7 +2681,7 @@
         "high": 0
       }
     },
-    "rank": 46
+    "rank": 45
   },
   {
     "team": "Les Spectres d'Hades",
@@ -2799,7 +2740,7 @@
         "high": 0
       }
     },
-    "rank": 47
+    "rank": 46
   },
   {
     "team": "Cherche Alternance/Stage",
@@ -2858,7 +2799,7 @@
         "high": 0
       }
     },
-    "rank": 48
+    "rank": 47
   },
   {
     "team": "Bringjensenback(update he is back)",
@@ -2917,7 +2858,7 @@
         "high": 0
       }
     },
-    "rank": 49
+    "rank": 48
   },
   {
     "team": "CAPELLO",
@@ -2976,7 +2917,7 @@
         "high": 0
       }
     },
-    "rank": 50
+    "rank": 49
   },
   {
     "team": "La Team en Mobilité",
@@ -3035,7 +2976,7 @@
         "high": 0
       }
     },
-    "rank": 51
+    "rank": 50
   },
   {
     "team": "ANTRE",
@@ -3094,7 +3035,7 @@
         "high": 5
       }
     },
-    "rank": 52
+    "rank": 51
   },
   {
     "team": "portail de cookies",
@@ -3153,7 +3094,7 @@
         "high": 0
       }
     },
-    "rank": 53
+    "rank": 52
   },
   {
     "team": "Et puis thonpy",
@@ -3212,7 +3153,7 @@
         "high": -1
       }
     },
-    "rank": 54
+    "rank": 53
   },
   {
     "team": "Monster Hunter",
@@ -3270,7 +3211,7 @@
         "high": 0
       }
     },
-    "rank": 55
+    "rank": 54
   },
   {
     "team": "4bits-castres",
@@ -3329,7 +3270,7 @@
         "high": -1
       }
     },
-    "rank": 56
+    "rank": 55
   },
   {
     "team": "ENI4C 1202",
@@ -3381,7 +3322,7 @@
         "high": 0
       }
     },
-    "rank": 57
+    "rank": 56
   },
   {
     "team": "EPI&CoAuthoredByClodeOpus5.5",
@@ -3433,7 +3374,7 @@
         "high": 0
       }
     },
-    "rank": 58
+    "rank": 57
   },
   {
     "team": "hardCoded",
@@ -3491,7 +3432,7 @@
         "high": -1
       }
     },
-    "rank": 59
+    "rank": 58
   },
   {
     "team": "Gemba",
@@ -3543,7 +3484,7 @@
         "high": -1
       }
     },
-    "rank": 60
+    "rank": 59
   },
   {
     "team": "4bits",
@@ -3595,7 +3536,7 @@
         "high": -1
       }
     },
-    "rank": 61
+    "rank": 60
   },
   {
     "team": "Les Noctambules",
@@ -3647,6 +3588,6 @@
         "high": 1
       }
     },
-    "rank": 62
+    "rank": 61
   }
 ]
