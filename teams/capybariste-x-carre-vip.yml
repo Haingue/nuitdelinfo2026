@@ -1,9 +1,13 @@
 # Équipe : Capybariste X Carre VIP
 # Repo   : CapyNDI2025/NDI2026
-team-name: "Capybariste X Carre VIP"
-repo: "CapyNDI2025/NDI2026"
-identity-hash: "c479a3a8a9397a9acf4ed403b6aa0674ad07b24c9875e3ea794cd6a4e54cf3f7"
-sonar-org: "capyndi2025"
+team-name: 'Capybariste X Carre VIP'
+repo: 'CapyNDI2025/NDI2026'
+identity-hash: 'c479a3a8a9397a9acf4ed403b6aa0674ad07b24c9875e3ea794cd6a4e54cf3f7'
+sonar-org: 'capyndi2025'
+manual-adjustments:
+  penality:
+    - value: -20.0
+      reason: "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"
 
 # === FICHIER D'APPEL — ne pas modifier ===
 name: "TPS Challenge — Appel de l'usine qualité"
@@ -18,9 +22,9 @@ jobs:
   tps-challenge:
     uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
     with:
-      team-name: "Capybariste X Carre VIP"
-      identity-hash: "c479a3a8a9397a9acf4ed403b6aa0674ad07b24c9875e3ea794cd6a4e54cf3f7"
-      sonar-org: "capyndi2025"
+      team-name: 'Capybariste X Carre VIP'
+      identity-hash: 'c479a3a8a9397a9acf4ed403b6aa0674ad07b24c9875e3ea794cd6a4e54cf3f7'
+      sonar-org: 'capyndi2025'
     secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 # === FIN DU FICHIER D'APPEL ===

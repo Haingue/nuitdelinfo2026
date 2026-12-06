@@ -8,7 +8,6 @@ manual-adjustments:
   bonus:
     - value: 3.0
       reason: 'Bonne remarque sur le sujet en début de nuit (issues/82)'
-  penalty: []
 
 # === FICHIER D'APPEL — ne pas modifier ===
 name: "TPS Challenge — Appel de l'usine qualité"
