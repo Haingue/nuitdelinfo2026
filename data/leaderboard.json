@@ -244,7 +244,17 @@
       "pente": 18.0,
       "resilience": 10,
       "heijunka": 9.54,
-      "bonus_malus": 0.0
+      "bonus_malus": 0.0,
+      "manual_adjustment": -20.0
+    },
+    "manual_adjustments": {
+      "penality": [
+        {
+          "value": -20.0,
+          "reason": "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"
+        }
+      ],
+      "total": -20.0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:02:16.093447+00:00",
@@ -1542,7 +1552,17 @@
       "pente": 0.0,
       "resilience": 10,
       "heijunka": 10.0,
-      "bonus_malus": 0.0
+      "bonus_malus": 0.0,
+      "manual_adjustment": -20.0
+    },
+    "manual_adjustments": {
+      "penality": [
+        {
+          "value": -20.0,
+          "reason": "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"
+        }
+      ],
+      "total": -20.0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:00:53.372765+00:00",
@@ -1670,7 +1690,7 @@
           "reason": "Bonne remarque sur le sujet en début de nuit"
         }
       ],
-      "total": 5.0
+      "total": 3.0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:08:05.963029+00:00",

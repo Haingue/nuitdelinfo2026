@@ -6,7 +6,7 @@ identity-hash: '87cd76a4551c579a8f32266358596192e7155ae56890891f89c200509ab49456
 sonar-org: '23043-web'
 manual-adjustments:
   penality:
-    - value: -50.0
+    - value: -20.0
       reason: "L'équipe ont trichés à la fin de la nuit (détails: issues/152)"
 
 # === FICHIER D'APPEL — ne pas modifier ===
