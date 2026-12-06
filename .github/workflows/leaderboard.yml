@@ -70,6 +70,7 @@ jobs:
           path: data/
 
   pages:
+    if: ${{ !cancelled() && !failure() }}
     name: 'Build & déploiement SPA'
     needs: batch
     runs-on: ubuntu-latest
@@ -92,11 +93,19 @@ jobs:
           cache: pnpm
           cache-dependency-path: leaderboard/pnpm-lock.yaml
 
-      - name: Récupérer les données fraîches
+      - name: Récupérer les données fraîches (artefact)
+        if: ${{ inputs.update_score }}
         uses: actions/download-artifact@v4
         with:
           name: leaderboard-data
           path: leaderboard/public/data/
+
+      - name: Récupérer les données du repo (sans batch)
+        if: ${{ !inputs.update_score }}
+        run: |
+          mkdir -p leaderboard/public/data
+          cp -r data/. leaderboard/public/data/
+          echo "Données utilisées depuis le repo (data/)."
 
       - name: Build de la SPA React
         working-directory: leaderboard
