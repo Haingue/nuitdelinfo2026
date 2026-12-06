@@ -4,9 +4,10 @@ on:
   # schedule:
   # - cron: '*/15 * * * *' # toutes les 15 minutes
   #   timezone: Europe/Paris
-  workflow_dispatch: # déclenchement manuel pour les tests
+  workflow_dispatch:
     inputs:
       update_score:
+        required: false
         type: boolean
         default: false
 
@@ -24,7 +25,7 @@ permissions:
 
 jobs:
   batch:
-    if: update_score
+    if: ${{ inputs.update_score }}
     name: 'Batch — calcul des scores'
     runs-on: ubuntu-latest
     timeout-minutes: 12 # garde-fou : laisse passer le créneau suivant
