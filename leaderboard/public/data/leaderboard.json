@@ -34,7 +34,17 @@
       "pente": 5,
       "resilience": 7.5,
       "heijunka": 8,
-      "bonus_malus": 10
+      "bonus_malus": 10,
+      "manual_adjustment": 3.0
+    },
+    "manual_adjustments": {
+      "bonus": [
+        {
+          "value": 3.0,
+          "reason": "Bonne remarque sur le sujet en début de nuit"
+        }
+      ],
+      "total": 5.0
     }
   },
   {
@@ -70,7 +80,17 @@
       "pente": 5,
       "resilience": 7.5,
       "heijunka": 7.5,
-      "bonus_malus": -10
+      "bonus_malus": -10,
+      "manual_adjustment": -3.0
+    },
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -3.0,
+          "reason": "Mauvaise paroles"
+        }
+      ],
+      "total": -3.0
     }
   },
   {
@@ -210,7 +230,23 @@
       "pente": 5,
       "resilience": 7.5,
       "heijunka": 5,
-      "bonus_malus": 0
+      "bonus_malus": 0,
+      "manual_adjustment": 5.0
+    },
+    "manual_adjustments": {
+      "bonus": [
+        {
+          "value": 6.0,
+          "reason": "Entraide"
+        }
+      ],
+      "penalty": [
+        {
+          "value": -1.0,
+          "reason": "Mauvaise paroles"
+        }
+      ],
+      "total": 5.0
     }
   },
   {
