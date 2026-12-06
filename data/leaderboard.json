@@ -1615,7 +1615,7 @@
       "manual_adjustment": -20
     },
     "manual_adjustments": {
-      "penality": [
+      "penalty": [
         {
           "value": -20,
           "reason": "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"
@@ -2273,7 +2273,7 @@
       "manual_adjustment": -20
     },
     "manual_adjustments": {
-      "penality": [
+      "penalty": [
         {
           "value": -20,
           "reason": "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"

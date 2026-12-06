@@ -5,7 +5,7 @@ repo: 'CapyNDI2025/NDI2026'
 identity-hash: 'c479a3a8a9397a9acf4ed403b6aa0674ad07b24c9875e3ea794cd6a4e54cf3f7'
 sonar-org: 'capyndi2025'
 manual-adjustments:
-  penality:
+  penalty:
     - value: -20.0
       reason: "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"
 
