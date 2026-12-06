@@ -6,9 +6,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 10.0,
+      "resilience": 10,
       "heijunka": 9.88,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:02:53.489035+00:00",
@@ -44,10 +44,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 98.0,
-        "technical_debt_minutes": 260.0,
+        "coverage_percent": 98,
+        "technical_debt_minutes": 260,
         "technical_debt_ratio_percent": 0.1,
-        "code_smells": 52.0,
+        "code_smells": 52,
         "supply_chain": 5,
         "total": 60
       },
@@ -65,9 +65,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 10.0,
+      "resilience": 10,
       "heijunka": 9.74,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:06:05.392182+00:00",
@@ -104,9 +104,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 96.5,
-        "technical_debt_minutes": 5.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 1.0,
+        "technical_debt_minutes": 5,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 1,
         "supply_chain": 5,
         "total": 60
       },
@@ -124,9 +124,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 10.0,
+      "resilience": 10,
       "heijunka": 9.32,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:09:18.806791+00:00",
@@ -162,10 +162,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 79.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 79,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -183,9 +183,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 10.0,
+      "resilience": 10,
       "heijunka": 7.95,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:09:09.525766+00:00",
@@ -222,9 +222,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 69.2,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -236,75 +236,6 @@
     "rank": 4
   },
   {
-    "team": "Capybariste X Carre VIP",
-    "repo": "CapyNDI2025/NDI2026",
-    "score": 77.54,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 18.0,
-      "resilience": 10,
-      "heijunka": 9.54,
-      "bonus_malus": 0.0,
-      "manual_adjustment": -20.0
-    },
-    "manual_adjustments": {
-      "penality": [
-        {
-          "value": -20.0,
-          "reason": "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"
-        }
-      ],
-      "total": -20.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T07:02:16.093447+00:00",
-    "details": {
-      "measures": {
-        "coverage": "99.5",
-        "code_smells": "5",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "55",
-        "sqale_rating": "1.0"
-      },
-      "commits": 938,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 5,
-      "identity": {
-        "ok": true,
-        "expected_hash": "c479a3a8a9397a9acf4ed403b6aa0674ad07b24c9875e3ea794cd6a4e54cf3f7",
-        "repo_id": 1476438674,
-        "created_at": "2026-11-29T09:06:59Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/NDI2026/NDI2026)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 99.5,
-        "technical_debt_minutes": 55.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 5.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 5
-  },
-  {
     "team": "spyder edn",
     "repo": "SamiIlyas-Nouicer/Woovy",
     "score": 96.66,
@@ -313,7 +244,7 @@
       "pente": 20,
       "resilience": 7.5,
       "heijunka": 9.16,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:07:06.517691+00:00",
@@ -349,10 +280,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 100.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 100,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -361,7 +292,7 @@
         "high": 0
       }
     },
-    "rank": 6
+    "rank": 5
   },
   {
     "team": "LUCIA CAMINOS",
@@ -370,9 +301,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.73,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:06:53.882690+00:00",
@@ -409,9 +340,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 97.2,
-        "technical_debt_minutes": 219.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 21.0,
+        "technical_debt_minutes": 219,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 21,
         "supply_chain": 5,
         "total": 60
       },
@@ -420,7 +351,7 @@
         "high": 0
       }
     },
-    "rank": 7
+    "rank": 6
   },
   {
     "team": "1 of 1’s",
@@ -429,9 +360,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.22,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:00:34.674818+00:00",
@@ -468,9 +399,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 90.9,
-        "technical_debt_minutes": 35.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 4.0,
+        "technical_debt_minutes": 35,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 4,
         "supply_chain": 5,
         "total": 60
       },
@@ -479,7 +410,7 @@
         "high": 0
       }
     },
-    "rank": 8
+    "rank": 7
   },
   {
     "team": "1 of 1's",
@@ -488,9 +419,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.22,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:05:26.676154+00:00",
@@ -527,9 +458,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 90.9,
-        "technical_debt_minutes": 35.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 4.0,
+        "technical_debt_minutes": 35,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 4,
         "supply_chain": 5,
         "total": 60
       },
@@ -538,18 +469,18 @@
         "high": 0
       }
     },
-    "rank": 9
+    "rank": 8
   },
   {
     "team": "esione",
     "repo": "Estcool9/nuit-de-l-info-2026",
-    "score": 93.0,
+    "score": 93,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 0.0,
-      "heijunka": 8.0,
-      "bonus_malus": 5.0
+      "resilience": 0,
+      "heijunka": 8,
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:05:52.510130+00:00",
@@ -586,9 +517,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 98.5,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -597,7 +528,7 @@
         "high": 0
       }
     },
-    "rank": 10
+    "rank": 9
   },
   {
     "team": "Chuck Norris forever",
@@ -606,9 +537,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 7.66,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:01:59.530738+00:00",
@@ -645,9 +576,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 97.4,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -656,7 +587,7 @@
         "high": 0
       }
     },
-    "rank": 11
+    "rank": 10
   },
   {
     "team": "Les Cafards du Net",
@@ -664,10 +595,10 @@
     "score": 92.36,
     "breakdown": {
       "qualite": 60,
-      "pente": 18.0,
-      "resilience": 0.0,
+      "pente": 18,
+      "resilience": 0,
       "heijunka": 9.36,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:04:16.204612+00:00",
@@ -704,9 +635,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 97.6,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -715,7 +646,7 @@
         "high": 0
       }
     },
-    "rank": 12
+    "rank": 11
   },
   {
     "team": "lablabi lab",
@@ -726,7 +657,7 @@
       "pente": 20,
       "resilience": 2.5,
       "heijunka": 9.6,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:05:10.209685+00:00",
@@ -763,9 +694,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 95.8,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -774,7 +705,7 @@
         "high": 0
       }
     },
-    "rank": 13
+    "rank": 12
   },
   {
     "team": "Ctrl + C",
@@ -782,10 +713,10 @@
     "score": 92.02,
     "breakdown": {
       "qualite": 60,
-      "pente": 18.0,
-      "resilience": 0.0,
+      "pente": 18,
+      "resilience": 0,
       "heijunka": 9.02,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:01:52.488956+00:00",
@@ -822,9 +753,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 98.2,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -833,7 +764,7 @@
         "high": 0
       }
     },
-    "rank": 14
+    "rank": 13
   },
   {
     "team": "PROS",
@@ -844,7 +775,7 @@
       "pente": 20,
       "resilience": 2.5,
       "heijunka": 9.48,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:03:20.690837+00:00",
@@ -881,9 +812,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 96.1,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -892,7 +823,7 @@
         "high": 0
       }
     },
-    "rank": 15
+    "rank": 14
   },
   {
     "team": "(CLUBBIZARRE × AWAVE × AKIIRRAN.MP3)²",
@@ -901,9 +832,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 5.0,
+      "resilience": 5,
       "heijunka": 6.85,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:02:33.518142+00:00",
@@ -939,10 +870,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 99.0,
-        "technical_debt_minutes": 10.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 2.0,
+        "coverage_percent": 99,
+        "technical_debt_minutes": 10,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 2,
         "supply_chain": 5,
         "total": 60
       },
@@ -951,7 +882,7 @@
         "high": 0
       }
     },
-    "rank": 16
+    "rank": 15
   },
   {
     "team": "Friteuse à RAM",
@@ -962,7 +893,7 @@
       "pente": 20,
       "resilience": 2.5,
       "heijunka": 9.28,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:09:01.848077+00:00",
@@ -998,10 +929,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 100.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 100,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -1010,7 +941,7 @@
         "high": 0
       }
     },
-    "rank": 17
+    "rank": 16
   },
   {
     "team": "Le plus beau macon de France... et les autres",
@@ -1021,7 +952,7 @@
       "pente": 20,
       "resilience": 2.5,
       "heijunka": 8.8,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:04:22.467896+00:00",
@@ -1058,9 +989,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 94.2,
-        "technical_debt_minutes": 2.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 1.0,
+        "technical_debt_minutes": 2,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 1,
         "supply_chain": 5,
         "total": 60
       },
@@ -1069,7 +1000,7 @@
         "high": 0
       }
     },
-    "rank": 18
+    "rank": 17
   },
   {
     "team": "Le plus beau maçon de France... et les autres",
@@ -1080,7 +1011,7 @@
       "pente": 20,
       "resilience": 2.5,
       "heijunka": 8.8,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:05:02.764309+00:00",
@@ -1117,9 +1048,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 94.2,
-        "technical_debt_minutes": 2.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 1.0,
+        "technical_debt_minutes": 2,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 1,
         "supply_chain": 5,
         "total": 60
       },
@@ -1128,7 +1059,7 @@
         "high": 0
       }
     },
-    "rank": 19
+    "rank": 18
   },
   {
     "team": "Claude is geminiing",
@@ -1139,7 +1070,7 @@
       "pente": 20,
       "resilience": 2.5,
       "heijunka": 8.7,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:08:34.137965+00:00",
@@ -1176,9 +1107,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 99.8,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -1187,7 +1118,7 @@
         "high": 0
       }
     },
-    "rank": 20
+    "rank": 19
   },
   {
     "team": "Andiamo",
@@ -1198,7 +1129,7 @@
       "pente": 20,
       "resilience": 2.5,
       "heijunka": 8.57,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:07:49.011523+00:00",
@@ -1235,9 +1166,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 93.7,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -1246,7 +1177,7 @@
         "high": 0
       }
     },
-    "rank": 21
+    "rank": 20
   },
   {
     "team": "Git Push n Pray",
@@ -1257,7 +1188,7 @@
       "pente": 19.53,
       "resilience": 7.5,
       "heijunka": 8.5,
-      "bonus_malus": -5.0
+      "bonus_malus": -5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:08:52.710086+00:00",
@@ -1294,9 +1225,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 72.4,
-        "technical_debt_minutes": 154.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 17.0,
+        "technical_debt_minutes": 154,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 17,
         "supply_chain": 5,
         "total": 60
       },
@@ -1305,7 +1236,7 @@
         "high": 0
       }
     },
-    "rank": 22
+    "rank": 21
   },
   {
     "team": "erreur⁸",
@@ -1316,7 +1247,7 @@
       "pente": 20,
       "resilience": 2.5,
       "heijunka": 7.99,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:01:01.545095+00:00",
@@ -1352,10 +1283,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 100.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 100,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -1364,7 +1295,7 @@
         "high": 0
       }
     },
-    "rank": 23
+    "rank": 22
   },
   {
     "team": "RedRum",
@@ -1373,9 +1304,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 20,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.21,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:01:12.249888+00:00",
@@ -1412,9 +1343,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 95.7,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -1423,7 +1354,7 @@
         "high": 0
       }
     },
-    "rank": 24
+    "rank": 23
   },
   {
     "team": "Les K-Lopards",
@@ -1432,9 +1363,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 13.33,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 8.96,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:09:36.516144+00:00",
@@ -1471,9 +1402,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 98.4,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -1482,7 +1413,7 @@
         "high": 0
       }
     },
-    "rank": 25
+    "rank": 24
   },
   {
     "team": "Ca marchait en local",
@@ -1490,10 +1421,10 @@
     "score": 80.88,
     "breakdown": {
       "qualite": 60,
-      "pente": 10.0,
+      "pente": 10,
       "resilience": 2.5,
       "heijunka": 8.38,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:04:45.310679+00:00",
@@ -1530,9 +1461,78 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 85.9,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 25
+  },
+  {
+    "team": "kurkkumopo",
+    "repo": "Kurkkumopo-NDI-2026/ndi-2026-kurkkumopo-namib",
+    "score": 80.53,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 3.33,
+      "resilience": 0,
+      "heijunka": 9.06,
+      "bonus_malus": 5,
+      "manual_adjustment": 3
+    },
+    "manual_adjustments": {
+      "bonus": [
+        {
+          "value": 3,
+          "reason": "Bonne remarque sur le sujet en début de nuit"
+        }
+      ],
+      "total": 3
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T07:08:05.963029+00:00",
+    "details": {
+      "measures": {
+        "coverage": "100.0",
+        "code_smells": "2",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "25",
+        "sqale_rating": "1.0"
+      },
+      "commits": 121,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "ba950c9a226bc6ee0fae9eae2502106a350113720ed57151de42e11c6d1830c1",
+        "repo_id": 1482512810,
+        "created_at": "2026-12-03T18:11:47Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 2,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/ndi-2026-kurkkumopo-namib/ndi-2026-kurkkumopo-namib/frontend), Node (/__w/ndi-2026-kurkkumopo-namib/ndi-2026-kurkkumopo-namib/backend)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 100,
+        "technical_debt_minutes": 25,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 2,
         "supply_chain": 5,
         "total": 60
       },
@@ -1544,84 +1544,15 @@
     "rank": 26
   },
   {
-    "team": "NightShift",
-    "repo": "23043-web/toyota",
-    "score": 60.0,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 0.0,
-      "resilience": 10,
-      "heijunka": 10.0,
-      "bonus_malus": 0.0,
-      "manual_adjustment": -20.0
-    },
-    "manual_adjustments": {
-      "penality": [
-        {
-          "value": -20.0,
-          "reason": "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"
-        }
-      ],
-      "total": -20.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T07:00:53.372765+00:00",
-    "details": {
-      "measures": {
-        "coverage": "96.0",
-        "code_smells": "0",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "0",
-        "sqale_rating": "1.0"
-      },
-      "commits": 121,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 5,
-      "identity": {
-        "ok": true,
-        "expected_hash": "87cd76a4551c579a8f32266358596192e7155ae56890891f89c200509ab49456",
-        "repo_id": 1482523723,
-        "created_at": "2026-12-03T18:22:20Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 1,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/toyota/toyota)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 96.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 27
-  },
-  {
     "team": "Clawdies",
     "repo": "StebanSchrader/NDI2026-Clawdies",
     "score": 77.81,
     "breakdown": {
       "qualite": 60,
       "pente": 4.67,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 8.14,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:04:02.873077+00:00",
@@ -1658,9 +1589,78 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 94.4,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 27
+  },
+  {
+    "team": "Capybariste X Carre VIP",
+    "repo": "CapyNDI2025/NDI2026",
+    "score": 77.54,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 18,
+      "resilience": 10,
+      "heijunka": 9.54,
+      "bonus_malus": 0,
+      "manual_adjustment": -20
+    },
+    "manual_adjustments": {
+      "penality": [
+        {
+          "value": -20,
+          "reason": "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"
+        }
+      ],
+      "total": -20
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T07:02:16.093447+00:00",
+    "details": {
+      "measures": {
+        "coverage": "99.5",
+        "code_smells": "5",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "55",
+        "sqale_rating": "1.0"
+      },
+      "commits": 938,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 5,
+      "identity": {
+        "ok": true,
+        "expected_hash": "c479a3a8a9397a9acf4ed403b6aa0674ad07b24c9875e3ea794cd6a4e54cf3f7",
+        "repo_id": 1476438674,
+        "created_at": "2026-11-29T09:06:59Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/NDI2026/NDI2026)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 99.5,
+        "technical_debt_minutes": 55,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 5,
         "supply_chain": 5,
         "total": 60
       },
@@ -1672,84 +1672,15 @@
     "rank": 28
   },
   {
-    "team": "kurkkumopo",
-    "repo": "Kurkkumopo-NDI-2026/ndi-2026-kurkkumopo-namib",
-    "score": 80.53,
-    "breakdown": {
-      "qualite": 60,
-      "pente": 3.33,
-      "resilience": 0.0,
-      "heijunka": 9.06,
-      "bonus_malus": 5.0,
-      "manual_adjustment": 3.0
-    },
-    "manual_adjustments": {
-      "bonus": [
-        {
-          "value": 3.0,
-          "reason": "Bonne remarque sur le sujet en début de nuit"
-        }
-      ],
-      "total": 3.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-04T07:08:05.963029+00:00",
-    "details": {
-      "measures": {
-        "coverage": "100.0",
-        "code_smells": "2",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "25",
-        "sqale_rating": "1.0"
-      },
-      "commits": 121,
-      "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
-      "identity": {
-        "ok": true,
-        "expected_hash": "ba950c9a226bc6ee0fae9eae2502106a350113720ed57151de42e11c6d1830c1",
-        "repo_id": 1482512810,
-        "created_at": "2026-12-03T18:11:47Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 2,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Node (/__w/ndi-2026-kurkkumopo-namib/ndi-2026-kurkkumopo-namib/frontend), Node (/__w/ndi-2026-kurkkumopo-namib/ndi-2026-kurkkumopo-namib/backend)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 100.0,
-        "technical_debt_minutes": 25.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 2.0,
-        "supply_chain": 5,
-        "total": 60
-      },
-      "supply_chain": {
-        "critical": 0,
-        "high": 0
-      }
-    },
-    "rank": 29
-  },
-  {
     "team": "les pageyeurs d'or du code",
     "repo": "raphaelgery2505-blip/Les-pageyeurs-d-or-du-code",
     "score": 77.18,
     "breakdown": {
       "qualite": 48,
       "pente": 20,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.18,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:07:28.322124+00:00",
@@ -1785,10 +1716,10 @@
         "security": 3,
         "security_rating": "C",
         "coverage": 10,
-        "coverage_percent": 100.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 100,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 0,
         "total": 48
       },
@@ -1797,7 +1728,7 @@
         "high": -1
       }
     },
-    "rank": 30
+    "rank": 29
   },
   {
     "team": "Les barbares",
@@ -1806,9 +1737,9 @@
     "breakdown": {
       "qualite": 60,
       "pente": 1.83,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.42,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:03:42.389333+00:00",
@@ -1844,10 +1775,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 94.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 94,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -1856,7 +1787,7 @@
         "high": 0
       }
     },
-    "rank": 31
+    "rank": 30
   },
   {
     "team": "Friteuse a RAM",
@@ -1867,7 +1798,7 @@
       "pente": 3.33,
       "resilience": 2.5,
       "heijunka": 9.28,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:01:40.947805+00:00",
@@ -1903,10 +1834,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 100.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 100,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -1915,7 +1846,7 @@
         "high": 0
       }
     },
-    "rank": 32
+    "rank": 31
   },
   {
     "team": "Itherys",
@@ -1923,10 +1854,10 @@
     "score": 74.08,
     "breakdown": {
       "qualite": 60,
-      "pente": 0.0,
-      "resilience": 0.0,
+      "pente": 0,
+      "resilience": 0,
       "heijunka": 9.08,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:03:09.150872+00:00",
@@ -1963,9 +1894,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 96.4,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -1974,7 +1905,7 @@
         "high": 0
       }
     },
-    "rank": 33
+    "rank": 32
   },
   {
     "team": "Kaizen Warriors",
@@ -1983,9 +1914,9 @@
     "breakdown": {
       "qualite": 43,
       "pente": 20,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.54,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:03:33.570684+00:00",
@@ -2021,9 +1952,9 @@
         "security_rating": "C",
         "coverage": 0,
         "coverage_percent": null,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 43
       },
@@ -2032,7 +1963,7 @@
         "high": 0
       }
     },
-    "rank": 34
+    "rank": 33
   },
   {
     "team": "X-Mind",
@@ -2040,10 +1971,10 @@
     "score": 72.47,
     "breakdown": {
       "qualite": 60,
-      "pente": 0.0,
+      "pente": 0,
       "resilience": 2.5,
       "heijunka": 9.97,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:00:42.164512+00:00",
@@ -2079,10 +2010,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 100.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 100,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -2091,7 +2022,7 @@
         "high": 0
       }
     },
-    "rank": 35
+    "rank": 34
   },
   {
     "team": "La nuit du VibeCode",
@@ -2099,10 +2030,10 @@
     "score": 71.74,
     "breakdown": {
       "qualite": 60,
-      "pente": 0.0,
+      "pente": 0,
       "resilience": 2.5,
       "heijunka": 9.24,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:08:26.582726+00:00",
@@ -2138,10 +2069,10 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 100.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 100,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -2150,7 +2081,7 @@
         "high": 0
       }
     },
-    "rank": 36
+    "rank": 35
   },
   {
     "team": "EPI_Leaders",
@@ -2158,10 +2089,10 @@
     "score": 70.99,
     "breakdown": {
       "qualite": 60,
-      "pente": 0.0,
+      "pente": 0,
       "resilience": 2.5,
       "heijunka": 8.49,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:03:27.786772+00:00",
@@ -2198,9 +2129,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 86.7,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -2209,7 +2140,7 @@
         "high": 0
       }
     },
-    "rank": 37
+    "rank": 36
   },
   {
     "team": "Amadeus",
@@ -2220,7 +2151,7 @@
       "pente": 4.67,
       "resilience": 2.5,
       "heijunka": 8.79,
-      "bonus_malus": -5.0
+      "bonus_malus": -5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:02:26.171489+00:00",
@@ -2257,9 +2188,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 97.3,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -2268,7 +2199,7 @@
         "high": 0
       }
     },
-    "rank": 38
+    "rank": 37
   },
   {
     "team": "Unzip Me",
@@ -2276,10 +2207,10 @@
     "score": 70.95,
     "breakdown": {
       "qualite": 60,
-      "pente": 0.0,
+      "pente": 0,
       "resilience": 2.5,
       "heijunka": 8.45,
-      "bonus_malus": 0.0
+      "bonus_malus": 0
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:02:43.077147+00:00",
@@ -2315,10 +2246,79 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 97.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage_percent": 97,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
+        "supply_chain": 5,
+        "total": 60
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 38
+  },
+  {
+    "team": "NightShift",
+    "repo": "23043-web/toyota",
+    "score": 60,
+    "breakdown": {
+      "qualite": 60,
+      "pente": 0,
+      "resilience": 10,
+      "heijunka": 10,
+      "bonus_malus": 0,
+      "manual_adjustment": -20
+    },
+    "manual_adjustments": {
+      "penality": [
+        {
+          "value": -20,
+          "reason": "L'un des membres de l'équipe a impacté la progression d'autre Équipe (issues/152)"
+        }
+      ],
+      "total": -20
+    },
+    "eligible": true,
+    "timestamp": "2026-12-04T07:00:53.372765+00:00",
+    "details": {
+      "measures": {
+        "coverage": "96.0",
+        "code_smells": "0",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "0",
+        "sqale_rating": "1.0"
+      },
+      "commits": 121,
+      "window_start": "2026-12-03T12:00:00+01:00",
+      "recoveries": 5,
+      "identity": {
+        "ok": true,
+        "expected_hash": "87cd76a4551c579a8f32266358596192e7155ae56890891f89c200509ab49456",
+        "repo_id": 1482523723,
+        "created_at": "2026-12-03T18:22:20Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/toyota/toyota)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 96,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 60
       },
@@ -2338,7 +2338,7 @@
       "pente": 11.33,
       "resilience": 7.5,
       "heijunka": 9.34,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:03:50.113135+00:00",
@@ -2375,9 +2375,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 73.5,
-        "technical_debt_minutes": 35.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 4.0,
+        "technical_debt_minutes": 35,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 4,
         "supply_chain": 5,
         "total": 40
       },
@@ -2394,10 +2394,10 @@
     "score": 57.68,
     "breakdown": {
       "qualite": 50.67,
-      "pente": 0.0,
-      "resilience": 0.0,
+      "pente": 0,
+      "resilience": 0,
       "heijunka": 2.01,
-      "bonus_malus": 5.0
+      "bonus_malus": 5
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:04:56.329083+00:00",
@@ -2433,10 +2433,10 @@
         "security": 3,
         "security_rating": "C",
         "coverage": 7.67,
-        "coverage_percent": 46.0,
-        "technical_debt_minutes": 80.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 4.0,
+        "coverage_percent": 46,
+        "technical_debt_minutes": 80,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 4,
         "supply_chain": 5,
         "total": 50.67
       },
@@ -2452,11 +2452,11 @@
     "repo": "achour2003/nuitdelinfo2026",
     "score": 55.47,
     "breakdown": {
-      "qualite": 38.0,
+      "qualite": 38,
       "pente": 13.33,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.14,
-      "bonus_malus": -5.0
+      "bonus_malus": -5
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:06:35.882892+00:00",
@@ -2491,13 +2491,13 @@
         "maintainability_rating": "A",
         "security": 10,
         "security_rating": "A",
-        "coverage": 8.0,
-        "coverage_percent": 48.0,
-        "technical_debt_minutes": 176.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 33.0,
+        "coverage": 8,
+        "coverage_percent": 48,
+        "technical_debt_minutes": 176,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 33,
         "supply_chain": 5,
-        "total": 38.0
+        "total": 38
       },
       "supply_chain": {
         "critical": 0,
@@ -2509,13 +2509,13 @@
   {
     "team": "SUNNY",
     "repo": "namib-guard-team/namib-guard",
-    "score": 55.0,
+    "score": 55,
     "breakdown": {
       "qualite": 40,
       "pente": 14.67,
       "resilience": 2.5,
       "heijunka": 7.83,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:08:42.967885+00:00",
@@ -2552,9 +2552,9 @@
         "security_rating": "A",
         "coverage": 10,
         "coverage_percent": 94.3,
-        "technical_debt_minutes": 10.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 2.0,
+        "technical_debt_minutes": 10,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 2,
         "supply_chain": 5,
         "total": 40
       },
@@ -2574,7 +2574,7 @@
       "pente": 20,
       "resilience": 2.5,
       "heijunka": 8.79,
-      "bonus_malus": -15.0
+      "bonus_malus": -15
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:04:50.825407+00:00",
@@ -2611,9 +2611,9 @@
         "security_rating": "C",
         "coverage": 10,
         "coverage_percent": 76.2,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 33
       },
@@ -2630,10 +2630,10 @@
     "score": 46.87,
     "breakdown": {
       "qualite": 33,
-      "pente": 12.0,
+      "pente": 12,
       "resilience": 2.5,
       "heijunka": 9.37,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:06:18.574582+00:00",
@@ -2670,9 +2670,9 @@
         "security_rating": "C",
         "coverage": 10,
         "coverage_percent": 67.2,
-        "technical_debt_minutes": 430.0,
+        "technical_debt_minutes": 430,
         "technical_debt_ratio_percent": 0.2,
-        "code_smells": 85.0,
+        "code_smells": 85,
         "supply_chain": 5,
         "total": 33
       },
@@ -2692,7 +2692,7 @@
       "pente": 6.67,
       "resilience": 2.5,
       "heijunka": 9.24,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:01:30.959553+00:00",
@@ -2729,9 +2729,9 @@
         "security_rating": "C",
         "coverage": 10,
         "coverage_percent": 90.3,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 33
       },
@@ -2745,13 +2745,13 @@
   {
     "team": "Les Spectres d'Hades",
     "repo": "Ulrichjack/ndi-2026-3il",
-    "score": 37.0,
+    "score": 37,
     "breakdown": {
       "qualite": 33,
       "pente": 2.13,
       "resilience": 2.5,
       "heijunka": 9.37,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:07:40.530627+00:00",
@@ -2788,9 +2788,9 @@
         "security_rating": "C",
         "coverage": 10,
         "coverage_percent": 67.2,
-        "technical_debt_minutes": 430.0,
+        "technical_debt_minutes": 430,
         "technical_debt_ratio_percent": 0.2,
-        "code_smells": 85.0,
+        "code_smells": 85,
         "supply_chain": 5,
         "total": 33
       },
@@ -2808,9 +2808,9 @@
     "breakdown": {
       "qualite": 30.25,
       "pente": 0,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.51,
-      "bonus_malus": -5.0
+      "bonus_malus": -5
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:07:18.399710+00:00",
@@ -2847,9 +2847,9 @@
         "security_rating": "C",
         "coverage": 7.25,
         "coverage_percent": 43.5,
-        "technical_debt_minutes": 34.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 5.0,
+        "technical_debt_minutes": 34,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 5,
         "supply_chain": 5,
         "total": 30.25
       },
@@ -2866,10 +2866,10 @@
     "score": 34.03,
     "breakdown": {
       "qualite": 33,
-      "pente": 0.0,
+      "pente": 0,
       "resilience": 2.5,
       "heijunka": 8.53,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:05:34.775776+00:00",
@@ -2906,9 +2906,9 @@
         "security_rating": "C",
         "coverage": 10,
         "coverage_percent": 70.9,
-        "technical_debt_minutes": 19.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 7.0,
+        "technical_debt_minutes": 19,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 7,
         "supply_chain": 5,
         "total": 33
       },
@@ -2925,10 +2925,10 @@
     "score": 33.54,
     "breakdown": {
       "qualite": 33,
-      "pente": 10.0,
+      "pente": 10,
       "resilience": 2.5,
       "heijunka": 3.04,
-      "bonus_malus": -15.0
+      "bonus_malus": -15
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:09:27.709685+00:00",
@@ -2965,9 +2965,9 @@
         "security_rating": "C",
         "coverage": 10,
         "coverage_percent": 99.2,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 33
       },
@@ -2987,7 +2987,7 @@
       "pente": 2.15,
       "resilience": 2.5,
       "heijunka": 9.22,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:04:39.254483+00:00",
@@ -3024,9 +3024,9 @@
         "security_rating": "C",
         "coverage": 3.22,
         "coverage_percent": 19.3,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 26.22
       },
@@ -3044,9 +3044,9 @@
     "breakdown": {
       "qualite": 20.25,
       "pente": 3.5,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 9.05,
-      "bonus_malus": -5.0
+      "bonus_malus": -5
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:01:22.544061+00:00",
@@ -3083,9 +3083,9 @@
         "security_rating": "D",
         "coverage": 5.25,
         "coverage_percent": 31.5,
-        "technical_debt_minutes": 45.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 3.0,
+        "technical_debt_minutes": 45,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 3,
         "supply_chain": 0,
         "total": 20.25
       },
@@ -3101,11 +3101,11 @@
     "repo": "Amaxi76/nuitdelinfo",
     "score": 23.6,
     "breakdown": {
-      "qualite": 23.0,
+      "qualite": 23,
       "pente": 0,
       "resilience": 2.5,
       "heijunka": 8.1,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:07:24.203607+00:00",
@@ -3140,13 +3140,13 @@
         "maintainability_rating": "A",
         "security": 3,
         "security_rating": "C",
-        "coverage": 0.0,
-        "coverage_percent": 0.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage": 0,
+        "coverage_percent": 0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
-        "total": 23.0
+        "total": 23
       },
       "supply_chain": {
         "critical": 0,
@@ -3160,11 +3160,11 @@
     "repo": "Nathan-Fourn/nuit_de_l_info_etpuisthonpy",
     "score": 22.98,
     "breakdown": {
-      "qualite": 15.0,
-      "pente": 10.0,
-      "resilience": 0.0,
+      "qualite": 15,
+      "pente": 10,
+      "resilience": 0,
       "heijunka": 7.98,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:07:54.745047+00:00",
@@ -3199,13 +3199,13 @@
         "maintainability_rating": "A",
         "security": 0,
         "security_rating": "E",
-        "coverage": 0.0,
-        "coverage_percent": 0.0,
-        "technical_debt_minutes": 50.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 4.0,
+        "coverage": 0,
+        "coverage_percent": 0,
+        "technical_debt_minutes": 50,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 4,
         "supply_chain": 0,
-        "total": 15.0
+        "total": 15
       },
       "supply_chain": {
         "critical": -1,
@@ -3220,10 +3220,10 @@
     "score": 22.38,
     "breakdown": {
       "qualite": 23,
-      "pente": 0.0,
-      "resilience": 0.0,
+      "pente": 0,
+      "resilience": 0,
       "heijunka": 9.38,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:07:13.132459+00:00",
@@ -3259,9 +3259,9 @@
         "security_rating": "C",
         "coverage": 0,
         "coverage_percent": null,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 5,
         "total": 23
       },
@@ -3277,11 +3277,11 @@
     "repo": "4bits-castres/nuit-de-info-2026",
     "score": 20.36,
     "breakdown": {
-      "qualite": 18.0,
-      "pente": 0.0,
+      "qualite": 18,
+      "pente": 0,
       "resilience": 2.5,
       "heijunka": 9.86,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:05:15.688965+00:00",
@@ -3316,13 +3316,13 @@
         "maintainability_rating": "A",
         "security": 3,
         "security_rating": "C",
-        "coverage": 0.0,
-        "coverage_percent": 0.0,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "coverage": 0,
+        "coverage_percent": 0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 0,
-        "total": 18.0
+        "total": 18
       },
       "supply_chain": {
         "critical": -1,
@@ -3340,7 +3340,7 @@
       "pente": 3.33,
       "resilience": 2.5,
       "heijunka": 8.42,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:04:28.840806+00:00",
@@ -3390,9 +3390,9 @@
     "breakdown": {
       "qualite": 5,
       "pente": 0,
-      "resilience": 0.0,
+      "resilience": 0,
       "heijunka": 8.62,
-      "bonus_malus": -5.0
+      "bonus_malus": -5
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:08:19.533137+00:00",
@@ -3438,13 +3438,13 @@
   {
     "team": "hardCoded",
     "repo": "hamdi-glissa/TOYOTA-project",
-    "score": 8.0,
+    "score": 8,
     "breakdown": {
       "qualite": 18,
-      "pente": 0.0,
-      "resilience": 0.0,
-      "heijunka": 0.0,
-      "bonus_malus": -10.0
+      "pente": 0,
+      "resilience": 0,
+      "heijunka": 0,
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:02:58.300929+00:00",
@@ -3480,9 +3480,9 @@
         "security_rating": "C",
         "coverage": 0,
         "coverage_percent": null,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
+        "technical_debt_minutes": 0,
+        "technical_debt_ratio_percent": 0,
+        "code_smells": 0,
         "supply_chain": 0,
         "total": 18
       },
@@ -3499,10 +3499,10 @@
     "score": 2.56,
     "breakdown": {
       "qualite": 0,
-      "pente": 0.0,
-      "resilience": 0.0,
+      "pente": 0,
+      "resilience": 0,
       "heijunka": 7.56,
-      "bonus_malus": -5.0
+      "bonus_malus": -5
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:07:42.947037+00:00",
@@ -3551,10 +3551,10 @@
     "score": 2.36,
     "breakdown": {
       "qualite": 0,
-      "pente": 0.0,
+      "pente": 0,
       "resilience": 2.5,
       "heijunka": 9.86,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:06:25.903261+00:00",
@@ -3603,10 +3603,10 @@
     "score": -0.7,
     "breakdown": {
       "qualite": 0,
-      "pente": 0.0,
-      "resilience": 0.0,
+      "pente": 0,
+      "resilience": 0,
       "heijunka": 9.3,
-      "bonus_malus": -10.0
+      "bonus_malus": -10
     },
     "eligible": false,
     "timestamp": "2026-12-04T07:05:39.717840+00:00",
