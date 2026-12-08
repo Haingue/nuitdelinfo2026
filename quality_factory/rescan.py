@@ -68,9 +68,9 @@ DEFAULT_SLOT_MINUTES = 15
 MAINTENABILITY_POINTS = {"A": 15, "B": 10, "C": 5, "D": 0, "E": 0}
 SECURITY_POINTS = {"A": 10, "B": 6, "C": 3, "D": 0, "E": 0}
 
-# Métriques SonarCloud consultées dans l'historique des mesures
-SONAR_HISTORY_METRICS = ("coverage", "code_smells", "sqale_index",
-                         "sqale_rating", "sqale_debt_ratio", "security_rating")
+# Métriques SonarCloud consultées pour chaque commit (par revision=sha)
+SONAR_METRICS = ("coverage", "code_smells", "sqale_index",
+                 "sqale_rating", "sqale_debt_ratio", "security_rating", "ncloc")
 
 logger = logging.getLogger(__name__)
 
@@ -316,57 +316,124 @@ def resilience_upto(runs: list[dict], when: datetime) -> dict:
 class QualityAtTime:
     measures: Optional[dict]
     gate: Optional[bool]
-    source: str            # "sonar_history" | "none" (phase 2 -> "rescan")
+    source: str            # "sonar_commit" | "sonar_fallback" | "none"
     reason: str = ""
+    analysis_sha: str = ""  # SHA de l'analyse SonarCloud effectivement utilisée
 
 
-def fetch_quality_at(team: Team, token: str, when: datetime) -> QualityAtTime:
-    """Meilleures mesures SonarCloud connues à la date `when`.
-
-    api/measures/search_history renvoie l'historique des métriques du
-    projet ; on prend, pour chaque métrique, la valeur la plus récente
-    antérieure à `when`. Si le projet n'existe pas ou n'a aucun historique
-    avant `when` (équipe n'ayant pas utilisé SonarCloud dès le début), on
-    retourne source="none" : le snapshot du rescan portera qualite=null.
-    """
-    r = sonar_get("/measures/search_history", token,
+def _fetch_measures_at_revision(team: Team, token: str, revision: str) -> Optional[dict]:
+    """Métriques SonarCloud pour une revision donnée, ou None si absentes."""
+    r = sonar_get("/measures/component", token,
                   component=team.project_key,
-                  metrics=",".join(SONAR_HISTORY_METRICS), ps=500)
-    if r.status_code == 404:
-        return QualityAtTime(None, None, "none",
-                             "projet SonarCloud introuvable")
+                  organization=team.sonar_org,
+                  revision=revision,
+                  metricKeys=",".join(SONAR_METRICS))
     if r.status_code != 200:
-        logger.warning("[%s] Historique SonarCloud indisponible à %s : HTTP %s",
-                       team.repo_full, when.isoformat(), r.status_code)
+        return None
+    measures = {m["metric"]: m.get("value")
+                for m in r.json().get("component", {}).get("measures", [])}
+    return measures or None
+
+
+def _gate_from_analysis(analysis: dict) -> Optional[bool]:
+    """Extrait le statut du quality gate depuis les events d'une analyse."""
+    for event in analysis.get("events", []):
+        if event.get("category") == "QUALITY_GATE":
+            return event.get("qualityGate", {}).get("status") == "OK"
+    return None
+
+
+def _list_analyses(team: Team, token: str) -> list[dict]:
+    """Toutes les analyses SonarCloud du projet (paginated, ps=500)."""
+    analyses, page = [], 1
+    while True:
+        r = sonar_get("/project_analyses/search", token,
+                      project=team.project_key,
+                      organization=team.sonar_org,
+                      ps=500, p=page)
+        if r.status_code != 200:
+            logger.warning("[%s] project_analyses/search HTTP %s (page %s)",
+                           team.repo_full, r.status_code, page)
+            break
+        batch = r.json().get("analyses", [])
+        analyses.extend(batch)
+        paging = r.json().get("paging", {})
+        if page >= paging.get("pages", page):
+            break
+        page += 1
+    return analyses
+
+
+def fetch_quality_at(team: Team, token: str, sha: str,
+                     when: datetime) -> QualityAtTime:
+    """Mesures SonarCloud pour le créneau à l'instant `when`, commit `sha`.
+
+    Stratégie en deux temps :
+    1. Commit exact : api/measures/component?revision=<sha> + quality gate
+       via project_analyses/search?sha=<sha> → source="sonar_commit".
+    2. Repli : si le commit n'a pas été analysé (workflow non déclenché),
+       on cherche la dernière analyse SonarCloud dont la date <= `when`
+       et on récupère ses métriques par revision=<sha_analyse> →
+       source="sonar_fallback".
+    Si aucune analyse n'est trouvée : source="none", qualite=null.
+    """
+    # --- 1. Commit exact ---
+    measures = _fetch_measures_at_revision(team, token, sha)
+    if measures is not None:
+        gate: Optional[bool] = None
+        ra = sonar_get("/project_analyses/search", token,
+                       project=team.project_key,
+                       organization=team.sonar_org,
+                       sha=sha, ps=10)
+        if ra.status_code == 200:
+            for analysis in ra.json().get("analyses", []):
+                gate = _gate_from_analysis(analysis)
+                if gate is not None:
+                    break
+        return QualityAtTime(measures, gate, "sonar_commit", analysis_sha=sha)
+
+    # --- 2. Repli : dernière analyse antérieure au créneau ---
+    logger.debug("[%s] Pas d'analyse SonarCloud pour sha=%s, repli sur analyse antérieure à %s",
+                 team.repo_full, sha[:8], when.isoformat())
+    analyses = _list_analyses(team, token)
+    if not analyses:
         return QualityAtTime(None, None, "none",
-                             f"historique indisponible (HTTP {r.status_code})")
-    measures: dict = {}
-    payload = r.json()
-    for metric in payload.get("measures", []):
-        key = metric.get("metric")
-        history = [h for h in metric.get("history", [])
-                   if datetime.fromisoformat(
-                       h["date"].replace("Z", "+00:00")) <= when]
-        if history:
-            latest = max(history, key=lambda h: h["date"])
-            measures[key] = latest.get("value")
-    if not measures:
+                             f"aucune analyse SonarCloud pour le projet avant {when.isoformat()}")
+    prior = [a for a in analyses
+             if datetime.fromisoformat(a["date"].replace("Z", "+00:00")) <= when]
+    if not prior:
         return QualityAtTime(None, None, "none",
-                             f"aucune mesure SonarCloud avant {when.isoformat()}")
-    return QualityAtTime(measures, None, "sonar_history")
+                             f"aucune analyse SonarCloud avant {when.isoformat()}")
+    latest = max(prior, key=lambda a: a["date"])
+    fallback_sha = latest.get("sha", "")
+    if not fallback_sha:
+        return QualityAtTime(None, None, "none",
+                             f"analyse du {latest['date']} sans SHA exploitable")
+    measures = _fetch_measures_at_revision(team, token, fallback_sha)
+    if measures is None:
+        return QualityAtTime(None, None, "none",
+                             f"mesures indisponibles pour l'analyse du {latest['date']} (sha={fallback_sha[:8]})")
+    gate = _gate_from_analysis(latest)
+    logger.info("[%s] Repli sha=%s → analyse du %s (sha=%s)",
+                team.repo_full, sha[:8], latest["date"], fallback_sha[:8])
+    return QualityAtTime(measures, gate, "sonar_fallback",
+                         reason=f"analyse du {latest['date']}",
+                         analysis_sha=fallback_sha)
 
 
 def quality_from_measures(measures: dict, gate: Optional[bool]) -> dict:
-    """Composante qualité (60) à partir de mesures historiques.
+    """Composante qualité (60) à partir des mesures SonarCloud du commit.
 
-    Seules les briques disponibles dans l'historique Sonar sont valorisées :
-    gate 20, maintenabilité 15, sécurité 10, couverture 10. La supply
-    chain (5) n'a pas d'historique Sonar : elle vaut 0 ici et sera
-    reconstituée en phase 2 (re-scan du code au commit).
+    Mêmes briques que scoring/scoring.py : gate 20, maintenabilité 15,
+    sécurité 10, couverture 10, supply chain 5 (toujours 0 en rescan car
+    pas d'historique Sonar pour Trivy). Les métriques brutes (dette,
+    code smells, lignes) sont aussi exposées pour la pente.
     """
     sqale = sonar_rating_letter(measures.get("sqale_rating"))
     security = sonar_rating_letter(measures.get("security_rating"))
     coverage = numeric_measure(measures.get("coverage"))
+    coverage_points = (round(min(max(coverage / COVERAGE_TARGET, 0), 1) * 10, 2)
+                       if coverage is not None else 0)
     breakdown = {
         "gate": 20 if gate else 0,
         "gate_known": gate is not None,
@@ -374,9 +441,12 @@ def quality_from_measures(measures: dict, gate: Optional[bool]) -> dict:
         "maintainability_rating": sqale,
         "security": SECURITY_POINTS.get(security, 0) if security else 0,
         "security_rating": security,
-        "coverage": round(min(coverage / COVERAGE_TARGET, 1.0) * 10, 2)
-                    if coverage is not None else 0,
+        "coverage": coverage_points,
         "coverage_percent": coverage,
+        "technical_debt_minutes": numeric_measure(measures.get("sqale_index")),
+        "technical_debt_ratio_percent": numeric_measure(measures.get("sqale_debt_ratio")),
+        "code_smells": numeric_measure(measures.get("code_smells")),
+        "lines_of_code": numeric_measure(measures.get("ncloc")),
         "supply_chain": 0,   # pas d'historique Sonar : reconstitué en phase 2
         "supply_chain_known": False,
     }
@@ -403,8 +473,8 @@ def rescan_team(team: Team, cfg) -> dict:
         t = commit_time(commit)
         times_upto = [commit_time(c) for c in commits if commit_time(c) <= t]
         res = resilience_upto(runs, t)
-        quality_at = fetch_quality_at(team, cfg.sonar_token, t)
-        if quality_at.source == "sonar_history":
+        quality_at = fetch_quality_at(team, cfg.sonar_token, commit["sha"], slot)
+        if quality_at.source in ("sonar_commit", "sonar_fallback"):
             breakdown = quality_from_measures(quality_at.measures, quality_at.gate)
             qualite = breakdown["total"]
         else:
@@ -424,6 +494,7 @@ def rescan_team(team: Team, cfg) -> dict:
             "qualite": qualite,
             "qualite_source": quality_at.source,
             "qualite_reason": quality_at.reason,
+            "analysis_sha": quality_at.analysis_sha or None,
             "quality_breakdown": breakdown,
             "eligible": len(times_upto) >= MIN_COMMITS and quality_at.gate is True,
         })
