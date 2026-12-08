@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Redirection…</title>
+  <script>
+    // GitHub Pages sert ce 404.html pour toute route inconnue (SPA).
+    // On stocke le path demandé et on redirige vers la racine de l'app :
+    // main.jsx lira sessionStorage pour restaurer la route TanStack Router.
+    (function () {
+      var target = location.pathname + location.search + location.hash;
+      try { sessionStorage.setItem('spa-redirect', target); } catch (e) {}
+      location.replace('/nuitdelinfo2026/');
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirection vers le leaderboard…</p>
+</body>
+</html>
