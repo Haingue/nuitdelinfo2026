@@ -1,18 +1,17 @@
 import { useEffect, useState } from 'react'
-import LeaderboardHeader from './components/LeaderboardHeader.jsx'
-import ScoreComparison from './components/ScoreComparison.jsx'
-import TeamDetail from './components/TeamDetail.jsx'
-import TeamPodium from './components/TeamPodium.jsx'
-import TeamRow from './components/TeamRow.jsx'
-import { loadLeaderboard, loadHistory } from './lib/data.js'
+import LeaderboardHeader from '../components/LeaderboardHeader.jsx'
+import ScoreComparison from '../components/ScoreComparison.jsx'
+import TeamDetail from '../components/TeamDetail.jsx'
+import TeamPodium from '../components/TeamPodium.jsx'
+import TeamRow from '../components/TeamRow.jsx'
+import { loadLeaderboard, loadHistory } from '../lib/data.js'
 
 const REFRESH_MS = 60_000 // rafraîchissement toutes les 60 s en local
 
-export default function App() {
+export default function LeaderboardPage() {
   const [teams, setTeams] = useState([])
   const [history, setHistory] = useState({})
   const [prevRanks, setPrevRanks] = useState(null)
-  const [lastUpdate, setLastUpdate] = useState(null)
   const [selected, setSelected] = useState(null)
 
   useEffect(() => {
@@ -24,7 +23,7 @@ export default function App() {
       setPrevRanks(Object.fromEntries(teams.map((t) => [t.team, t.rank])))
       setTeams(lb)
       setHistory(h)
-      setLastUpdate(new Date())
+      // TODO: setLastUpdate(new Date())
     }
 
     refresh()
@@ -40,9 +39,7 @@ export default function App() {
   const rest = teams.slice(3)
 
   return (
-    <div className="min-h-screen bg-[var(--color-page-background)] text-[var(--color-foreground-primary)]">
-      <LeaderboardHeader lastUpdate={lastUpdate} />
-
+    <>
       {/* Podium */}
       {podium.length > 0 && (
         <TeamPodium teams={podium} onSelect={setSelected} />
@@ -77,6 +74,6 @@ export default function App() {
           onClose={() => setSelected(null)}
         />
       )}
-    </div>
+    </>
   )
 }

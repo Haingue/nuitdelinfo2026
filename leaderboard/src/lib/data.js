@@ -279,6 +279,14 @@ export async function loadHistory() {
   }
 }
 
+// Rapport Top 20 (data/rapport-top20.json) — en l'absence de fichier, une erreur est levée
+// pour que la page rapport affiche un état d'erreur explicite.
+export async function loadRapportTop20() {
+  const res = await fetch('./data/rapport-top20.json', { cache: 'no-store' })
+  if (!res.ok) throw new Error(String(res.status))
+  return await res.json()
+}
+
 // Normalise une série d'historique : nombres simples (ancien format) ou snapshots.
 export function toSeries(historyEntry = []) {
   return historyEntry.map((s) =>

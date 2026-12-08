@@ -1,10 +1,16 @@
 import { useState } from 'react'
 import KartGame from './kart-game/KartRacer'
 
-export default function LeaderboardHeader ({ lastUpdate }) {
+/*
+          <NavLink to="/">Leaderboard</NavLink>
+          <NavLink to="/rapport-top20">Rapport Top 20</NavLink>
+ */
+
+const LeaderboardHeader = () => {
   const [isOpen, setIsOpen] = useState(false)
   const [toyoyoLoaded, setToyoyoLoaded] = useState(false)
   const [toyayaLoaded, setToyayaLoaded] = useState(false)
+  const [lastUpdate, setLastUpdate] = useState(new Date())
 
   return (
     <header className="app-header">
@@ -73,3 +79,4 @@ export default function LeaderboardHeader ({ lastUpdate }) {
     </header>
   )
 }
+export default LeaderboardHeader

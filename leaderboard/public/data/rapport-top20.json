@@ -1,0 +1,1008 @@
+{
+  "report": "Top 20 des équipes — Nuit de l’Info 2026 (défi Toyota)",
+  "source_leaderboard": "data/leaderboard.json",
+  "window": {
+    "start": "2026-12-03T12:00:00+01:00",
+    "end": "2026-12-04T08:00:00+01:00",
+    "end_note": "WINDOW_END non publié dans le dépôt ; borne haute déduite du dernier snapshot (2026-12-04T08:00:00+01:00)"
+  },
+  "notes": [
+    "Rangs 8/9 et 18/19 correspondent au même repo (doublons de saisie d'équipe).",
+    "Contributeurs = auteurs de commits Git distincts (dédupliqués, bots exclus) entre WINDOW_START et WINDOW_END.",
+    "demo_url = 'local' si aucune URL de démo publique trouvée dans le README."
+  ],
+  "teams": [
+    {
+      "rank": 1,
+      "team": "MM Restaurant",
+      "repo": "Funaki25/heritage-2046",
+      "project_summary": "Le musée des réussites de l'Humanité, de 2006 à 2046. Nuit de l'Info 2026. Un musée 3D en 3 salles (Réalisé 2006-2025, En cours 2026, Imaginé 2027-2046), jouable à la souris, au clavier et au doigt, avec un copilote de visite, un contrôle de fiabilité du registre et une sentinelle des vitrines.",
+      "demo_url": "https://heritage-2046.vercel.app/",
+      "contributors": {
+        "count": 3,
+        "names": [
+          "funaki25",
+          "Funaki da SILVA",
+          "whoselevenn"
+        ],
+        "commits_in_window": 142,
+        "commit_distribution": [
+          {
+            "name": "funaki25",
+            "commits": 121,
+            "first_commit": "2026-12-03T20:07:22+01:00"
+          },
+          {
+            "name": "Funaki da SILVA",
+            "commits": 18,
+            "first_commit": "2026-12-03T21:01:18+01:00"
+          },
+          {
+            "name": "whoselevenn",
+            "commits": 3,
+            "first_commit": "2026-12-04T01:25:29+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 99.88,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 10,
+          "heijunka": 9.88,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:02:53.489035+00:00"
+      },
+      "project_type": "frontend (Next.js) avec API embarquée (routes Next + copilote IA), servi via Docker"
+    },
+    {
+      "rank": 2,
+      "team": "Claude خليها على",
+      "repo": "ndi-2026-khaliha-ala-claude/ndi-2026",
+      "project_summary": "Projet de l'équipe Claude خليها على pour la Nuit de l'Info 2026. Sujet : l'assistance numérique d'un explorateur en conditions extrêmes. Stéphane Lévin passe 121 jours seul dans le désert du Namib. Notre application web (pensée mobile) l'aide à garder toute sa concentration : cockpit numérique, alertes, check-lists et télé-assistance vers le QG. Stack : Python 3.12 + FastAPI (API) et React + Vite (front), servis par une seule app dans un conteneur Docker.",
+      "demo_url": "local",
+      "contributors": {
+        "count": 7,
+        "names": [
+          "Firas Ben Said",
+          "Adam Ngazzou",
+          "Eya Ben Hassine",
+          "Ahmed Khalil Omrani",
+          "BrahimJd",
+          "mohamedwardi068",
+          "Mohamed Bdira"
+        ],
+        "commits_in_window": 233,
+        "commit_distribution": [
+          {
+            "name": "Firas Ben Said",
+            "commits": 78,
+            "first_commit": "2026-12-03T19:45:02+01:00"
+          },
+          {
+            "name": "Adam Ngazzou",
+            "commits": 72,
+            "first_commit": "2026-12-03T22:01:19+01:00"
+          },
+          {
+            "name": "Eya Ben Hassine",
+            "commits": 57,
+            "first_commit": "2026-12-03T21:11:12+01:00"
+          },
+          {
+            "name": "Ahmed Khalil Omrani",
+            "commits": 8,
+            "first_commit": "2026-12-04T01:10:25+01:00"
+          },
+          {
+            "name": "BrahimJd",
+            "commits": 8,
+            "first_commit": "2026-12-03T22:57:08+01:00"
+          },
+          {
+            "name": "mohamedwardi068",
+            "commits": 6,
+            "first_commit": "2026-12-04T01:27:51+01:00"
+          },
+          {
+            "name": "Mohamed Bdira",
+            "commits": 4,
+            "first_commit": "2026-12-04T01:29:58+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 99.74,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 10,
+          "heijunka": 9.74,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:06:05.392182+00:00"
+      },
+      "project_type": "fullstack : backend Python/FastAPI + frontend React/Vite"
+    },
+    {
+      "rank": 3,
+      "team": "Kernel Zombies",
+      "repo": "OEOEOEDZ/archives-de-demain",
+      "project_summary": "Le musée de l’innovation scientifique et technologique, de 2006 à 2046, par Kernel Zombies pour la Nuit de l’Info 2026. Cette version réunit le site de Rayane (direction artistique, nœud de mémoire, vitrines animées, carnet, défi, API) et celui de Georges (plan interactif, cinq portes, frise, faille temporelle, réserve 2046).",
+      "demo_url": "local",
+      "contributors": {
+        "count": 3,
+        "names": [
+          "OUAZ",
+          "46",
+          "rba95"
+        ],
+        "commits_in_window": 41,
+        "commit_distribution": [
+          {
+            "name": "OUAZ",
+            "commits": 37,
+            "first_commit": "2026-12-03T22:49:54+01:00"
+          },
+          {
+            "name": "46",
+            "commits": 2,
+            "first_commit": "2026-12-03T21:53:25+01:00"
+          },
+          {
+            "name": "rba95",
+            "commits": 2,
+            "first_commit": "2026-12-03T20:36:35+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 99.32,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 10,
+          "heijunka": 9.32,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:09:18.806791+00:00"
+      },
+      "project_type": "frontend (Next.js) avec API embarquée (routes /api + MCP)"
+    },
+    {
+      "rank": 4,
+      "team": "Root Access",
+      "repo": "youssef-ayari/NI2018",
+      "project_summary": "Explorer Assist is the NI2018 web cockpit for field observations and internal emergency coordination. The app includes accounts, field observations, explainable risk, SOS coordination, recurring tasks, departure readiness, supply tracking and virtual robots. See project state for verification and numbered phases for the remaining plan.",
+      "demo_url": "local",
+      "contributors": {
+        "count": 3,
+        "names": [
+          "WassimBenAzzoun",
+          "youssef-ayari",
+          "sscodebug"
+        ],
+        "commits_in_window": 50,
+        "commit_distribution": [
+          {
+            "name": "WassimBenAzzoun",
+            "commits": 44,
+            "first_commit": "2026-12-03T19:42:30+01:00"
+          },
+          {
+            "name": "youssef-ayari",
+            "commits": 5,
+            "first_commit": "2026-12-04T03:05:15+01:00"
+          },
+          {
+            "name": "sscodebug",
+            "commits": 1,
+            "first_commit": "2026-12-03T18:18:03+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 97.95,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 10,
+          "heijunka": 7.95,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:09:09.525766+00:00"
+      },
+      "project_type": "fullstack : backend + frontend séparés"
+    },
+    {
+      "rank": 5,
+      "team": "spyder edn",
+      "repo": "SamiIlyas-Nouicer/Woovy",
+      "project_summary": "Application web réalisée en une nuit par l'équipe spyder edn pour la Nuit de l'Info 2026 (sujet national Surfrider Foundation). Woovy permet aux surfeurs et watermen de consulter les conditions de leur spot, d'enregistrer leur session en 30 secondes (sans mot de passe) et de fournir à Surfrider des données d'exposition et de pollution visualisables et exportables en CSV. - Dépôt GitHub : https://github.com/SamiIlyas-Nouicer/Woovy - Site déployé (Vercel) : https://woovy.vercel.app - Page produit (défi Decathlon) : https://woovy.vercel.app//materiel - Page Légèreté (défi Red Bull) : https://woovy.vercel.app//legerete - Documentation : docs/ — API, base de données, textes, Toyota, Decathlon, Brandak, mémoire, démo ; rapport greenskill : greenskill/RAPPORT.md ---",
+      "demo_url": "https://woovy.vercel.app",
+      "contributors": {
+        "count": 3,
+        "names": [
+          "LEMAIRE DIDIER",
+          "sami ilyas nouicer",
+          "Remi Kalkan"
+        ],
+        "commits_in_window": 417,
+        "commit_distribution": [
+          {
+            "name": "LEMAIRE DIDIER",
+            "commits": 258,
+            "first_commit": "2026-12-03T23:20:13+01:00"
+          },
+          {
+            "name": "sami ilyas nouicer",
+            "commits": 111,
+            "first_commit": "2026-12-03T22:30:12+01:00"
+          },
+          {
+            "name": "Remi Kalkan",
+            "commits": 48,
+            "first_commit": "2026-12-04T00:51:13+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 96.66,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 7.5,
+          "heijunka": 9.16,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:07:06.517691+00:00"
+      },
+      "project_type": "frontend (Vite) + fonctions API serverless (dossier api/)"
+    },
+    {
+      "rank": 6,
+      "team": "LUCIA CAMINOS",
+      "repo": "nuit-lucide/nuitlucide",
+      "project_summary": "Le musée des réussites de l'Humanité, de 2026 à 2046. La nuit, les souvenirs du futur dorment dans le noir : ta lampe les réveille. Projet de l'équipe LUCIA CAMINOS (ESIEA Paris) pour la Nuit de l'Info 2026, la 20ᵉ édition. | Visiter | Adresse | |---|---| | Pour le jury, en 5 minutes | https://nuitlucide.fr/jury | | 90 secondes pour tout voir, en 3D | https://nuitlucide.fr/musee/?visite=express | | Le musée | https://nuitlucide.fr | | La visite sans 3D, complète et accessible | https://nuitlucide.fr/visite | | La machine à souvenirs | https://nuitlucide.fr/machine | | Le labo de vérification (Data Detective) | https://nuitlucide.fr/labo/ | | Le serveur MCP (pour une IA), sa configuration s'affiche dans le navigateur | https://nuitlucide.fr/mcp | | Le musée en texte, dans un terminal | curl nuitlucide.fr, et curl -sL nuitlucide.fr/jury pour la page du jury | Aucun compte, aucune installation.",
+      "demo_url": "https://nuitlucide.fr",
+      "contributors": {
+        "count": 1,
+        "names": [
+          "Gaspard Guillot"
+        ],
+        "commits_in_window": 1227,
+        "commit_distribution": [
+          {
+            "name": "Gaspard Guillot",
+            "commits": 1227,
+            "first_commit": "2026-12-03T17:50:50+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 94.73,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 0,
+          "heijunka": 9.73,
+          "bonus_malus": 5
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:06:53.882690+00:00"
+      },
+      "project_type": "fullstack : backend Express (API, WebSocket, MCP) + frontend Three.js"
+    },
+    {
+      "rank": 7,
+      "team": "1 of 1’s",
+      "repo": "amazing-source/nuit-de-l-info",
+      "project_summary": "Le musée des réussites de l'Humanité, de 2006 à 2046. Équipe « 1 of 1's » (MIAGE de Nanterre), La Nuit de l'Info 2026. Le site : https://souvenirsdufutur.tech (aussi https://nuit-de-l-info-tau.vercel.app et https://souvenirsdufutur.vercel.app) Une main tape n'importe quoi dans le prompt d'Obscura, une IA un peu obscure, et l'on se retrouve projeté vingt ans plus loin : en 2046, dans un musée en 3D qui se visite à bord d'une embarcation sur rails. Nous revenons de ce futur, et nos souvenirs s'effacent déjà.",
+      "demo_url": "https://souvenirsdufutur.tech",
+      "contributors": {
+        "count": 1,
+        "names": [
+          "dilan"
+        ],
+        "commits_in_window": 69,
+        "commit_distribution": [
+          {
+            "name": "dilan",
+            "commits": 69,
+            "first_commit": "2026-12-03T17:27:23+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 94.22,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 0,
+          "heijunka": 9.22,
+          "bonus_malus": 5
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:00:34.674818+00:00"
+      },
+      "project_type": "frontend (Vite) + Supabase (base de données/auth) + fonctions api/"
+    },
+    {
+      "rank": 8,
+      "team": "1 of 1's",
+      "repo": "amazing-source/nuit-de-l-info",
+      "project_summary": "Le musée des réussites de l'Humanité, de 2006 à 2046. Équipe « 1 of 1's » (MIAGE de Nanterre), La Nuit de l'Info 2026. Le site : https://souvenirsdufutur.tech (aussi https://nuit-de-l-info-tau.vercel.app et https://souvenirsdufutur.vercel.app) Une main tape n'importe quoi dans le prompt d'Obscura, une IA un peu obscure, et l'on se retrouve projeté vingt ans plus loin : en 2046, dans un musée en 3D qui se visite à bord d'une embarcation sur rails. Nous revenons de ce futur, et nos souvenirs s'effacent déjà.",
+      "demo_url": "https://souvenirsdufutur.tech",
+      "contributors": {
+        "count": 1,
+        "names": [
+          "dilan"
+        ],
+        "commits_in_window": 69,
+        "commit_distribution": [
+          {
+            "name": "dilan",
+            "commits": 69,
+            "first_commit": "2026-12-03T17:27:23+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 94.22,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 0,
+          "heijunka": 9.22,
+          "bonus_malus": 5
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:05:26.676154+00:00"
+      },
+      "project_type": "frontend (Vite) + Supabase (base de données/auth) + fonctions api/"
+    },
+    {
+      "rank": 9,
+      "team": "esione",
+      "repo": "Estcool9/nuit-de-l-info-2026",
+      "project_summary": "![Project CI](https://github.com/Estcool9/nuit-de-l-info-2026/actions/workflows/project-ci.yml) ![CodeQL](https://github.com/Estcool9/nuit-de-l-info-2026/actions/workflows/codeql.yml) Équipe esione · Nuit de l'Info 2026 · Défi Toyota Motor Manufacturing France — Développez façon TPS Ouvrir la démonstration · Santé du service · Preuves de livraison Notre musée interactif invite le visiteur à transmettre des récits fiables aux générations futures. Sa conception, ses tests et sa livraison s'appuient sur les principes du Toyota Production System : la qualité se construit à chaque étape.",
+      "demo_url": "https://nuit-info.est1.dev/",
+      "contributors": {
+        "count": 3,
+        "names": [
+          "Estcool9",
+          "Arnaud Fruteau",
+          "Display7704"
+        ],
+        "commits_in_window": 160,
+        "commit_distribution": [
+          {
+            "name": "Estcool9",
+            "commits": 127,
+            "first_commit": "2026-12-03T20:51:47+01:00"
+          },
+          {
+            "name": "Arnaud Fruteau",
+            "commits": 29,
+            "first_commit": "2026-12-04T02:19:57+01:00"
+          },
+          {
+            "name": "Display7704",
+            "commits": 2,
+            "first_commit": "2026-12-04T05:04:19+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 93,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 0,
+          "heijunka": 8,
+          "bonus_malus": 5
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:05:52.510130+00:00"
+      },
+      "project_type": "fullstack : frontend Vite + petit serveur Node (health/terminal)"
+    },
+    {
+      "rank": 10,
+      "team": "Chuck Norris forever",
+      "repo": "hugorouff/nuit-info-2026",
+      "project_summary": "Musée numérique créé pour la Nuit de l’Info 2026. La collection couvre trois thèmes et juxtapose des faits historiques sourcés et des scénarios prospectifs. Symfony rend les pages avec Twig. Le moteur de recherche, les jetons et le passeport s’exécutent dans le navigateur, sans base de données ni compte.",
+      "demo_url": "local",
+      "contributors": {
+        "count": 1,
+        "names": [
+          "Hugo Rouff"
+        ],
+        "commits_in_window": 23,
+        "commit_distribution": [
+          {
+            "name": "Hugo Rouff",
+            "commits": 23,
+            "first_commit": "2026-12-03T22:48:37+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 92.66,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 0,
+          "heijunka": 7.66,
+          "bonus_malus": 5
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:01:59.530738+00:00"
+      },
+      "project_type": "backend PHP/Symfony (rendu Twig), logique client en navigateur, sans base de données"
+    },
+    {
+      "rank": 11,
+      "team": "Les Cafards du Net",
+      "repo": "Rajirahoui/Nuit-de-l-info-2026",
+      "project_summary": "Les inventions, découvertes et aventures humaines de 2006 à 2046, dans un musée en ligne ouvert à toutes et tous. - En ligne : https://ndli.maxdevtech.fr (prod, promue depuis la pré-prod) - Pré-prod : https://preprod.ndli.maxdevtech.fr (chaque fusion sur main y part seule, après une CI verte) - Sujet, défis et tâches : issue 4 de Rajirahoui/dark-brain",
+      "demo_url": "https://ndli.maxdevtech.fr",
+      "contributors": {
+        "count": 13,
+        "names": [
+          "Glody KUTUMBAKANA",
+          "mac",
+          "Raji Rahoui",
+          "maxence",
+          "Mohammed-Amine BAHRAOUI",
+          "Aya Handiri",
+          "theo",
+          "JXPM",
+          "Rez3ta",
+          "Lucien",
+          "Bilé Kouamé Johan Paul-Marie",
+          "Frizx",
+          "OIꓤOꓶ OƎHꓕ"
+        ],
+        "commits_in_window": 570,
+        "commit_distribution": [
+          {
+            "name": "Glody KUTUMBAKANA",
+            "commits": 96,
+            "first_commit": "2026-12-03T20:50:44+01:00"
+          },
+          {
+            "name": "mac",
+            "commits": 84,
+            "first_commit": "2026-12-04T00:48:49+01:00"
+          },
+          {
+            "name": "Raji Rahoui",
+            "commits": 76,
+            "first_commit": "2026-12-03T20:08:13+01:00"
+          },
+          {
+            "name": "maxence",
+            "commits": 76,
+            "first_commit": "2026-12-03T20:51:45+01:00"
+          },
+          {
+            "name": "Mohammed-Amine BAHRAOUI",
+            "commits": 54,
+            "first_commit": "2026-12-03T20:33:22+01:00"
+          },
+          {
+            "name": "Aya Handiri",
+            "commits": 47,
+            "first_commit": "2026-12-03T20:32:49+01:00"
+          },
+          {
+            "name": "theo",
+            "commits": 40,
+            "first_commit": "2026-12-03T20:43:59+01:00"
+          },
+          {
+            "name": "JXPM",
+            "commits": 33,
+            "first_commit": "2026-12-03T20:51:12+01:00"
+          },
+          {
+            "name": "Rez3ta",
+            "commits": 32,
+            "first_commit": "2026-12-03T20:35:11+01:00"
+          },
+          {
+            "name": "Lucien",
+            "commits": 14,
+            "first_commit": "2026-12-04T00:53:03+01:00"
+          },
+          {
+            "name": "Bilé Kouamé Johan Paul-Marie",
+            "commits": 10,
+            "first_commit": "2026-12-03T21:11:57+01:00"
+          },
+          {
+            "name": "Frizx",
+            "commits": 4,
+            "first_commit": "2026-12-03T21:48:11+01:00"
+          },
+          {
+            "name": "OIꓤOꓶ OƎHꓕ",
+            "commits": 4,
+            "first_commit": "2026-12-03T20:56:18+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 92.36,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 18,
+          "resilience": 0,
+          "heijunka": 9.36,
+          "bonus_malus": 5
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:04:16.204612+00:00"
+      },
+      "project_type": "frontend (Next.js) + Supabase (backend as a service)"
+    },
+    {
+      "rank": 12,
+      "team": "lablabi lab",
+      "repo": "lost4onin/4D-Museum",
+      "project_summary": "Le musée des réussites de l'Humanité, de 2006 à 2046, en un seul site web. La page d'accueil bascule et devient le sol d'une esplanade de quartz à ciel ouvert. On y avance dans le temps, le long d'une allée cramoisie, entre des œuvres en 3D posées sur des colonnes. Au bout de l'allée, seule sous un projecteur, la dernière œuvre est Prisme-26, le détecteur de vérité conçu par l'équipe. Le même site porte les cinq défis partenaires : Deliwrapp, A2TS, Cyberg, Brandak et Toyota. Site en ligne : https://4-d-museum.vercel.app",
+      "demo_url": "https://4-d-museum.vercel.app",
+      "contributors": {
+        "count": 4,
+        "names": [
+          "Akrem",
+          "Mohamed Maaloul",
+          "Spencer",
+          "akrem md"
+        ],
+        "commits_in_window": 115,
+        "commit_distribution": [
+          {
+            "name": "Akrem",
+            "commits": 91,
+            "first_commit": "2026-12-03T23:46:58+01:00"
+          },
+          {
+            "name": "Mohamed Maaloul",
+            "commits": 17,
+            "first_commit": "2026-12-04T03:22:56+01:00"
+          },
+          {
+            "name": "Spencer",
+            "commits": 5,
+            "first_commit": "2026-12-04T03:53:28+01:00"
+          },
+          {
+            "name": "akrem md",
+            "commits": 2,
+            "first_commit": "2026-12-04T06:28:06+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 92.1,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 2.5,
+          "heijunka": 9.6,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:05:10.209685+00:00"
+      },
+      "project_type": "frontend uniquement (Next.js + React Three Fiber, handler MCP embarqué)"
+    },
+    {
+      "rank": 13,
+      "team": "Ctrl + C",
+      "repo": "JUC0AG0G0/CTRL-C-nuit-de-linfo-2026",
+      "project_summary": "![Quality Gate](https://sonarcloud.io/summary/newcode?id=JUC0AG0G0CTRL-C-nuit-de-linfo-2026) ![Couverture](https://sonarcloud.io/summary/newcode?id=JUC0AG0G0CTRL-C-nuit-de-linfo-2026) ![Sécurité](https://sonarcloud.io/summary/newcode?id=JUC0AG0G0CTRL-C-nuit-de-linfo-2026) ![Maintenabilité](https://sonarcloud.io/summary/newcode?id=JUC0AG0G0CTRL-C-nuit-de-linfo-2026) ![Fiabilité](https://sonarcloud.io/summary/newcode?id=JUC0AG0G0CTRL-C-nuit-de-linfo-2026) ![Bugs](https://sonarcloud.io/summary/newcode?id=JUC0AG0G0CTRL-C-nuit-de-linfo-2026) ![Vulnérabilités](https://sonarcloud.io/summary/newcode?id=JUC0AG0G0CTRL-C-nuit-de-linfo-2026) ![Code smells](https://sonarcloud.io/summary/newcode?id=JUC0AG0G0CTRL-C-nuit-de-linfo-2026) ![Duplication](https://sonarcloud.io/summary/newcode?id=JUC0AG0G0CTRL-C-nuit-de-linfo-2026) L'original, c'est nous.",
+      "demo_url": "https://ctrlc-ndi-2026.julescorneille.fr",
+      "contributors": {
+        "count": 16,
+        "names": [
+          "JUC0AG0G0",
+          "Guillaume Weber",
+          "Jules",
+          "giovanni",
+          "shepa",
+          "William Hach",
+          "giovanni6846",
+          "Claude",
+          "hachwilliam89-spec",
+          "Sadok",
+          "Nicolas RICHARD",
+          "nicolasrichard-debug",
+          "dorian",
+          "agent",
+          "S0larou",
+          "Psycho-95"
+        ],
+        "commits_in_window": 324,
+        "commit_distribution": [
+          {
+            "name": "JUC0AG0G0",
+            "commits": 94,
+            "first_commit": "2026-12-03T18:56:13+01:00"
+          },
+          {
+            "name": "Guillaume Weber",
+            "commits": 65,
+            "first_commit": "2026-12-03T23:26:54+01:00"
+          },
+          {
+            "name": "Jules",
+            "commits": 50,
+            "first_commit": "2026-12-03T19:27:15+01:00"
+          },
+          {
+            "name": "giovanni",
+            "commits": 28,
+            "first_commit": "2026-12-03T22:40:37+01:00"
+          },
+          {
+            "name": "shepa",
+            "commits": 20,
+            "first_commit": "2026-12-03T23:40:30+01:00"
+          },
+          {
+            "name": "William Hach",
+            "commits": 19,
+            "first_commit": "2026-12-03T18:32:08+01:00"
+          },
+          {
+            "name": "giovanni6846",
+            "commits": 12,
+            "first_commit": "2026-12-03T22:18:29+01:00"
+          },
+          {
+            "name": "Claude",
+            "commits": 11,
+            "first_commit": "2026-12-03T20:28:12+01:00"
+          },
+          {
+            "name": "hachwilliam89-spec",
+            "commits": 10,
+            "first_commit": "2026-12-03T20:35:48+01:00"
+          },
+          {
+            "name": "Sadok",
+            "commits": 4,
+            "first_commit": "2026-12-04T02:30:19+01:00"
+          },
+          {
+            "name": "Nicolas RICHARD",
+            "commits": 3,
+            "first_commit": "2026-12-04T02:38:16+01:00"
+          },
+          {
+            "name": "nicolasrichard-debug",
+            "commits": 2,
+            "first_commit": "2026-12-04T05:42:14+01:00"
+          },
+          {
+            "name": "dorian",
+            "commits": 2,
+            "first_commit": "2026-12-04T05:27:38+01:00"
+          },
+          {
+            "name": "agent",
+            "commits": 2,
+            "first_commit": "2026-12-03T21:24:01+01:00"
+          },
+          {
+            "name": "S0larou",
+            "commits": 1,
+            "first_commit": "2026-12-04T05:34:21+01:00"
+          },
+          {
+            "name": "Psycho-95",
+            "commits": 1,
+            "first_commit": "2026-12-04T02:57:40+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 92.02,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 18,
+          "resilience": 0,
+          "heijunka": 9.02,
+          "bonus_malus": 5
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:01:52.488956+00:00"
+      },
+      "project_type": "fullstack : backend + frontend séparés, orchestrés via docker-compose"
+    },
+    {
+      "rank": 14,
+      "team": "PROS",
+      "repo": "Ccestmoi/NuitInfo2026",
+      "project_summary": "Projet de la Nuit de l'Info 2026 (20ème édition) : un musée en ligne qui retrace les grandes réussites de l'humanité de 2006 à 2046, salle par salle, artefact par artefact. - Site en ligne : https://nuit-info.gwenole.ch/ - Dépôt GitHub : https://github.com/Ccestmoi/NuitInfo2026 - Sujet officiel : SujetNuitInfo2026.pdf - Liste des 33 défis et sélection retenue : DEFIS.md - Ce README contient les spécifications détaillées des 5 défis choisis : c'est le document de guidage pour l'équipe et pour l'IA pendant la nuit.",
+      "demo_url": "https://nuit-info.gwenole.ch/",
+      "contributors": {
+        "count": 5,
+        "names": [
+          "Yassmina Rezzaqui",
+          "Florian Bredow",
+          "Yass_R",
+          "Jan",
+          "Ccestmoi"
+        ],
+        "commits_in_window": 159,
+        "commit_distribution": [
+          {
+            "name": "Yassmina Rezzaqui",
+            "commits": 77,
+            "first_commit": "2026-12-03T19:45:30+01:00"
+          },
+          {
+            "name": "Florian Bredow",
+            "commits": 31,
+            "first_commit": "2026-12-03T17:58:24+01:00"
+          },
+          {
+            "name": "Yass_R",
+            "commits": 19,
+            "first_commit": "2026-12-03T23:48:33+01:00"
+          },
+          {
+            "name": "Jan",
+            "commits": 19,
+            "first_commit": "2026-12-03T21:32:38+01:00"
+          },
+          {
+            "name": "Ccestmoi",
+            "commits": 13,
+            "first_commit": "2026-12-03T22:10:31+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 91.98,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 2.5,
+          "heijunka": 9.48,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:03:20.690837+00:00"
+      },
+      "project_type": "backend PHP (index.php, Twig) servi directement"
+    },
+    {
+      "rank": 15,
+      "team": "(CLUBBIZARRE × AWAVE × AKIIRRAN.MP3)²",
+      "repo": "AbderahmaneYOUSFI/nuit-info-2026",
+      "project_summary": "<div align=\"center\" <img src=\"docs/readme/hero.svg\" alt=\"Surf Tracker, Nuit de l'Info 2026 : une nuit étoilée au-dessus de l'océan, une planche de surf flotte sur les vagues\" width=\"100%\" Une nuit, une équipe, un océan à protéger. Codé du coucher au lever du soleil, du 3 au 4 décembre 2026. Le sujet · L'app · Sujet Surfrider · Défi Eurotunnel · Défi Toyota · Lancer le projet </div ---",
+      "demo_url": "local",
+      "contributors": {
+        "count": 1,
+        "names": [
+          "AbderahmaneYOUSFI"
+        ],
+        "commits_in_window": 54,
+        "commit_distribution": [
+          {
+            "name": "AbderahmaneYOUSFI",
+            "commits": 54,
+            "first_commit": "2026-12-03T21:25:56+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 91.85,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 5,
+          "heijunka": 6.85,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:02:33.518142+00:00"
+      },
+      "project_type": "frontend uniquement (Vite/React)"
+    },
+    {
+      "rank": 16,
+      "team": "Friteuse à RAM",
+      "repo": "EweezOff/friteuse-a-ram-musee",
+      "project_summary": "Projet de la Nuit de l'Info 2026 (sujet : « le musée des réussites de l'Humanité, 2006-2046 »). Cinq salles retracent quarante ans de numérique : | Salle | Thème | Œuvre phare (visite guidée) | | ----- | ----- | --------------------------- | | 1 | Le monde dans la poche | iPhone (2007) | | 2 | L'éveil des machines | AlphaGo bat Lee Sedol (2016) | | 3 | La science accélérée | AlphaFold 2 (2020) | | 4 | La forteresse numérique | WhatsApp chiffré de bout en bout (2016) | | 5 | Aile 2046 | projections fictives, badge « fiction » | Chaque salle a son identité visuelle (couleur, emblème SVG dessiné à la main, cartel d'entrée), la visite guidée montre sa progression et la visite se termine par un quiz de sortie corrigé dans le navigateur, sans rien enregistrer. Les textes des salles 1 à 4 décrivent des faits vérifiés, chacun avec ses sources primaires en lien dans la fiche de l'œuvre. npm run verifier:sources (hors CI, il dépend du réseau) contrôle que chaque URL répond et contient l'extrait qui étaye le cartel ; un PDF ou une page mise en file d'attente (EUR-Lex répond parfois 202) est signalé « à relire à la main ». L'aile 2046 expose quatre projections 2030-2046 (sécurité, IA, science, sobriété) : chaque texte se termine par la « tendance réelle », vérifiée, dont il prolonge la courbe. Site statique : Vite 5 + JavaScript vanilla, testé avec Vitest 2.1.",
+      "demo_url": "local",
+      "contributors": {
+        "count": 1,
+        "names": [
+          "Claude"
+        ],
+        "commits_in_window": 76,
+        "commit_distribution": [
+          {
+            "name": "Claude",
+            "commits": 76,
+            "first_commit": "2026-12-03T21:27:09+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 91.78,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 2.5,
+          "heijunka": 9.28,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:09:01.848077+00:00"
+      },
+      "project_type": "frontend statique (HTML) servi via Docker"
+    },
+    {
+      "rank": 17,
+      "team": "Le plus beau macon de France... et les autres",
+      "repo": "inspflof/nuit-de-l-info-2026",
+      "project_summary": "Explorer la bibliothèque en ligne Une bibliothèque interactive créée pour la Nuit de l’Info 2026 et inspirée de la nouvelle de Jorge Luis Borges. Explorez les galeries hexagonales, choisissez un volume et feuilletez ses pages. La recherche ouvre une page qui contient le fragment demandé.",
+      "demo_url": "https://babel-library.flogu.freeddns.org",
+      "contributors": {
+        "count": 1,
+        "names": [
+          "inspflof"
+        ],
+        "commits_in_window": 43,
+        "commit_distribution": [
+          {
+            "name": "inspflof",
+            "commits": 43,
+            "first_commit": "2026-12-03T17:19:04+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 91.3,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 2.5,
+          "heijunka": 8.8,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:04:22.467896+00:00"
+      },
+      "project_type": "frontend (Vite) servi via nginx (Docker)"
+    },
+    {
+      "rank": 18,
+      "team": "Le plus beau maçon de France... et les autres",
+      "repo": "inspflof/nuit-de-l-info-2026",
+      "project_summary": "Explorer la bibliothèque en ligne Une bibliothèque interactive créée pour la Nuit de l’Info 2026 et inspirée de la nouvelle de Jorge Luis Borges. Explorez les galeries hexagonales, choisissez un volume et feuilletez ses pages. La recherche ouvre une page qui contient le fragment demandé.",
+      "demo_url": "https://babel-library.flogu.freeddns.org",
+      "contributors": {
+        "count": 1,
+        "names": [
+          "inspflof"
+        ],
+        "commits_in_window": 43,
+        "commit_distribution": [
+          {
+            "name": "inspflof",
+            "commits": 43,
+            "first_commit": "2026-12-03T17:19:04+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 91.3,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 2.5,
+          "heijunka": 8.8,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:05:02.764309+00:00"
+      },
+      "project_type": "frontend (Vite) servi via nginx (Docker)"
+    },
+    {
+      "rank": 19,
+      "team": "Claude is geminiing",
+      "repo": "MaxenceLAURENCE/nuit_info_2026",
+      "project_summary": "- Sujet principal : La Nuit de l'Info 2026 — Musée des réussites de l'Humanité (2006–2046) - Défi 1 : Getlink - Eurotunnel : Mission sous la Manche (mode hors connexion / dégradé, bilingue FR/EN, mode sombre, tremblement, mini-activité famille) - Défi 2 : Toyota Motor Manufacturing France : Développez façon TPS (Quality Gate SonarCloud vert, branche main protégée, couverture LCOV/Vitest, workflow 3 lignes + SONARTOKEN + empreinte, ≥ 20 commits)",
+      "demo_url": "local",
+      "contributors": {
+        "count": 3,
+        "names": [
+          "Maxence Laurence",
+          "Fr0st16",
+          "CIUFFA Enzo"
+        ],
+        "commits_in_window": 62,
+        "commit_distribution": [
+          {
+            "name": "Maxence Laurence",
+            "commits": 29,
+            "first_commit": "2026-12-03T19:07:42+01:00"
+          },
+          {
+            "name": "Fr0st16",
+            "commits": 25,
+            "first_commit": "2026-12-03T20:34:58+01:00"
+          },
+          {
+            "name": "CIUFFA Enzo",
+            "commits": 8,
+            "first_commit": "2026-12-03T20:48:16+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 91.2,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 2.5,
+          "heijunka": 8.7,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:08:34.137965+00:00"
+      },
+      "project_type": "frontend uniquement (Vite/React)"
+    },
+    {
+      "rank": 20,
+      "team": "Andiamo",
+      "repo": "Oussema-Chatti/andon-99",
+      "project_summary": "A small, 90s-inspired Andon board for recording factory safety hazards, quality defects, and Kaizen ideas. Signals are stored in the current browser so they remain available after a refresh.",
+      "demo_url": "local",
+      "contributors": {
+        "count": 1,
+        "names": [
+          "Oussema-Chatti"
+        ],
+        "commits_in_window": 26,
+        "commit_distribution": [
+          {
+            "name": "Oussema-Chatti",
+            "commits": 26,
+            "first_commit": "2026-12-03T21:13:05+01:00"
+          }
+        ]
+      },
+      "score": {
+        "total": 91.07,
+        "breakdown": {
+          "qualite": 60,
+          "pente": 20,
+          "resilience": 2.5,
+          "heijunka": 8.57,
+          "bonus_malus": 0
+        },
+        "eligible": true,
+        "timestamp": "2026-12-04T07:07:49.011523+00:00"
+      },
+      "project_type": "frontend uniquement (Vite/React, stockage local navigateur)"
+    }
+  ]
+}
