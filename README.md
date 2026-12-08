@@ -55,7 +55,7 @@ Vous n'allez pas seulement développer une application. Vous allez construire un
 
 | Critère                                                                     | Points |
 | --------------------------------------------------------------------------- | ------ |
-| **Pente de progression** : écart entre votre premier et dernier score total | 20     |
+| **Pente de progression** : multi-critères, du premier scan de la nuit à maintenant | 20     |
 | **Résilience (Jidoka)** : chaque Quality Gate rouge ramené au vert          | 10     |
 | **Heijunka** : régularité des commits sur toute la nuit (pas de rush final) | 10     |
 
@@ -206,7 +206,7 @@ Cochez la case de confirmation.
 
 ### Kaizen — trajectoire (40 pts)
 
-- **Pente de progression (20 pts)** : différence entre votre **score total final** et votre **score total au premier scan** de la nuit. Plus vous progressez, plus vous marquez.
+- **Pente de progression (20 pts)** : progression mesurée entre votre **premier scan Sonar réel** de la nuit et le dernier batch, répartie sur 5 critères : qualité globale (8 pts), couverture gagnée (4 pts), dette technique réduite (3 pts), code smells éliminés (3 pts), lignes de code ajoutées (2 pts). Plus vous progressez sur chaque critère, plus vous marquez.
 - **Résilience / Jidoka (10 pts)** : chaque fois qu'un Quality Gate passé au rouge est ramené au vert, vous marquez des points.
 - **Heijunka (10 pts)** : régularité de la distribution de vos commits sur les 8 heures de la nuit. Un rythme constant vaut mieux qu'un pic final.
 

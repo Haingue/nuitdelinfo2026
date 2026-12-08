@@ -42,7 +42,7 @@ import yaml
 
 GITHUB_API = "https://api.github.com"
 SONAR_API = "https://sonarcloud.io/api"
-SCORING_VERSION = 2
+SCORING_VERSION = 4
 logger = logging.getLogger(__name__)
 
 # Notes Sonar -> points
@@ -50,6 +50,16 @@ MAINTENABILITY_POINTS = {"A": 15, "B": 10, "C": 5, "D": 0, "E": 0}
 SECURITY_POINTS = {"A": 10, "B": 6, "C": 3, "D": 0, "E": 0}
 COVERAGE_TARGET = 60.0          # % pour les 10 pts (proportionnel en dessous)
 MIN_COMMITS = 20                # seuil d'éligibilité trajectoire
+PENTE_MAX_POINTS = 20.0         # plafond de la pente
+PENTE_WEIGHTS = {               # répartition des 20 pts par critère de progression
+    "qualite": 8.0,             # composante qualité globale (gate, ratings, ...)
+    "couverture": 4.0,          # points de couverture gagnés (base COVERAGE_TARGET)
+    "dette": 3.0,               # dette technique (sqale_index) réduite, en relatif
+    "code_smells": 3.0,         # code smells éliminés, en relatif
+    "lignes": 2.0,              # lignes de code ajoutées (croissance ncloc)
+}
+PENTE_QUALITY_GAIN_FULL = 30.0  # gain de qualite donnant les 8 pts "qualite"
+PENTE_LINES_FULL = 1000.0       # lignes ajoutées donnant les 2 pts "lignes"
 
 
 def configure_logging() -> None:
@@ -176,7 +186,7 @@ def fetch_quality_measures(team: Team, token: str) -> dict:
                   component=team.project_key, organization=team.sonar_org,
                   branch="main",
                   metricKeys="security_rating,sqale_rating,coverage,sqale_index,"
-                             "sqale_debt_ratio,code_smells")
+                             "sqale_debt_ratio,code_smells,ncloc")
     if r.status_code != 200:
         logger.warning("[%s] Mesures Sonar indisponibles : HTTP %s", team.repo_full, r.status_code)
         return {}
@@ -314,8 +324,53 @@ def quality_breakdown(measures: dict, gate_current: bool,
         "technical_debt_minutes": numeric_measure(measures.get("sqale_index")),
         "technical_debt_ratio_percent": numeric_measure(measures.get("sqale_debt_ratio")),
         "code_smells": numeric_measure(measures.get("code_smells")),
+        "lines_of_code": numeric_measure(measures.get("ncloc")),
         "supply_chain": 5 if crit == 0 and high == 0 else 0,
     }
+
+
+def _progression_ratio(current, reference, full_scale: float) -> float:
+    """Progression 0..1 d'une métrique croissante (current vs reference)."""
+    if current is None or reference is None:
+        return 0.0
+    return min(max((current - reference) / full_scale, 0.0), 1.0)
+
+
+def _reduction_ratio(current, reference) -> float:
+    """Réduction relative 0..1 d'une métrique à faire baisser (dette, smells)."""
+    if current is None or reference is None or reference <= 0:
+        return 0.0
+    return min(max((reference - current) / reference, 0.0), 1.0)
+
+
+def pente_score(archive: list[dict], current: dict) -> float:
+    """20 pts : progression multi-critères depuis le premier snapshot où
+    Sonar avait réellement des mesures (premier vrai scan).
+
+    Chaque critère contribue au prorata de sa progression, capé à son poids
+    (PENTE_WEIGHTS) : qualite 8, couverture 4, dette technique 3,
+    code smells 3, lignes ajoutées 2. Les snapshots archivés dès
+    l'inscription, avant toute analyse Sonar (sonar_ok absent), sont ignorés
+    comme référence : la pente récompense la progression mesurée, pas le
+    moment de l'inscription. Tant qu'aucun vrai scan n'est archivé, la pente
+    est nulle. Un critère absent du snapshot de référence ou de la mesure
+    courante contribue 0.
+    """
+    reference = next((snap for snap in archive if snap.get("sonar_ok")), None)
+    if reference is None:
+        return 0.0
+    points = 0.0
+    points += PENTE_WEIGHTS["qualite"] * _progression_ratio(
+        current.get("qualite"), reference.get("qualite"), PENTE_QUALITY_GAIN_FULL)
+    points += PENTE_WEIGHTS["couverture"] * _progression_ratio(
+        current.get("couverture"), reference.get("couverture"), COVERAGE_TARGET)
+    points += PENTE_WEIGHTS["dette"] * _reduction_ratio(
+        current.get("dette"), reference.get("dette"))
+    points += PENTE_WEIGHTS["code_smells"] * _reduction_ratio(
+        current.get("code_smells"), reference.get("code_smells"))
+    points += PENTE_WEIGHTS["lignes"] * _progression_ratio(
+        current.get("lignes"), reference.get("lignes"), PENTE_LINES_FULL)
+    return round(min(points, PENTE_MAX_POINTS), 2)
 
 
 def score_team(team: Team, cfg) -> tuple[Score, dict]:
@@ -343,15 +398,20 @@ def score_team(team: Team, cfg) -> tuple[Score, dict]:
                 team.repo_full, s.quality, quality, tests["status"], crit, high)
 
     # --- B. Kaizen (40) ----------------------------------------------
-    # Pente (20) : trajectoire de la composante qualité depuis le début de
-    # la nuit. scores-history.json archive un snapshot complet par batch
-    # (ts + tous les sous-scores) -> sert aussi au graphique de progression.
+    # Pente (20) : trajectoire multi-critères. scores-history.json archive
+    # un snapshot complet par batch (ts + sous-scores + métriques brutes) ->
+    # sert aussi au graphique de progression. La référence est le premier
+    # snapshot où Sonar avait réellement des mesures (voir pente_score).
     archive = [snapshot for snapshot in cfg.history_archive.get(team.name, [])
                if snapshot.get("scoring_version") == SCORING_VERSION]
-    if archive:
-        first = archive[0]["qualite"]
-        s.pente = round(max((s.quality - first) / 30 * 20, 0), 2)
-        s.pente = min(s.pente, 20)
+    current_metrics = {
+        "qualite": s.quality,
+        "couverture": quality["coverage_percent"],
+        "dette": quality["technical_debt_minutes"],
+        "code_smells": quality["code_smells"],
+        "lignes": quality["lines_of_code"],
+    }
+    s.pente = pente_score(archive, current_metrics)
 
     # Résilience (10) : runs rouges repassés au vert (2.5 pts par redressement)
     runs = sorted(fetch_workflow_runs(team, cfg.gh_token),
@@ -409,7 +469,9 @@ def score_team(team: Team, cfg) -> tuple[Score, dict]:
                 team.repo_full, team.name, s.total, s.quality, s.pente, s.resilience,
                 s.heijunka, s.bonus, manual_total, s.eligible, len(commits), MIN_COMMITS, gate_current)
 
-    return s, {"measures": measures, "commits": len(commits),
+    return s, {"measures": measures, "sonar_ok": bool(measures),
+               "progression": current_metrics,
+               "commits": len(commits),
                "window_start": cfg.window_start.isoformat(),
                "recoveries": recoveries, "identity": ident,
                "tests": tests, "quality_breakdown": quality,
@@ -566,6 +628,7 @@ def main() -> None:
                 snapshot = {
                     "ts": datetime.now(timezone.utc).isoformat(),
                     "scoring_version": SCORING_VERSION,
+                    "sonar_ok": details.get("sonar_ok", False),
                     "total": score.total,
                     "qualite": score.quality,
                     "pente": score.pente,
@@ -574,6 +637,8 @@ def main() -> None:
                     "bonus_malus": score.bonus,
                     "manual_adjustment": manual_total,
                 }
+                # métriques brutes de progression (référence du prochain batch)
+                snapshot.update(details.get("progression", {}))
                 cfg.history_archive.setdefault(team.name, []).append(snapshot)
             leaderboard.append({
                 "team": team.name,
