@@ -11,6 +11,7 @@ const RootLayout = () => {
         <div className="mx-auto flex max-w-5xl items-center gap-2 px-6 py-3">
           <NavLink to="/">Leaderboard</NavLink>
           <NavLink to="/rapport-top20">Rapport Top 20</NavLink>
+          <NavLink to="/rescan" search={{}}>Rescan</NavLink>
         </div>
       </nav>
     </div>

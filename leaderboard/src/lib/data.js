@@ -279,6 +279,32 @@ export async function loadHistory() {
   }
 }
 
+// Charge un fichier leaderboard à un chemin relatif sous ./data/ (ex. rescan-leaderboard-20261208T191746Z.json).
+export async function loadLeaderboardFrom(filename) {
+  const res = await fetch(`./data/${filename}`, { cache: 'no-store' })
+  if (!res.ok) throw new Error(`HTTP ${res.status} pour ./data/${filename}`)
+  return await res.json()
+}
+
+// Charge un fichier history à un chemin relatif sous ./data/ (ex. rescan-history-20261208T191746Z.json).
+export async function loadHistoryFrom(filename) {
+  const res = await fetch(`./data/${filename}`, { cache: 'no-store' })
+  if (!res.ok) throw new Error(`HTTP ${res.status} pour ./data/${filename}`)
+  return await res.json()
+}
+
+// Charge le couple leaderboard + history d'un rescan à partir de son stamp
+// (ex. stamp="20261208T191746Z" -> rescan-leaderboard-20261208T191746Z.json
+// et rescan-history-20261208T191746Z.json). Lève une erreur si un fichier
+// est indisponible (pas de fallback sur les données de démo).
+export async function loadRescanData(stamp) {
+  const [lb, hist] = await Promise.all([
+    loadLeaderboardFrom(`rescan-leaderboard-${stamp}.json`),
+    loadHistoryFrom(`rescan-history-${stamp}.json`),
+  ])
+  return { leaderboard: lb, history: hist }
+}
+
 // Rapport Top 20 (data/rapport-top20.json) — en l'absence de fichier, une erreur est levée
 // pour que la page rapport affiche un état d'erreur explicite.
 export async function loadRapportTop20() {

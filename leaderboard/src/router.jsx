@@ -2,6 +2,7 @@ import { createRootRoute, createRoute, createRouter } from '@tanstack/react-rout
 import RootLayout from './routes/__root.jsx'
 import LeaderboardPage from './routes/index.jsx'
 import RapportTop20Page from './routes/rapport-top20.jsx'
+import RescanPage from './routes/rescan.jsx'
 
 const rootRoute = createRootRoute({
   component: RootLayout,
@@ -19,7 +20,16 @@ const rapportTop20Route = createRoute({
   component: RapportTop20Page,
 })
 
-const routeTree = rootRoute.addChildren([indexRoute, rapportTop20Route])
+const rescanRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/rescan',
+  validateSearch: (search) => ({
+    stamp: typeof search.stamp === 'string' ? search.stamp : undefined,
+  }),
+  component: RescanPage,
+})
+
+const routeTree = rootRoute.addChildren([indexRoute, rapportTop20Route, rescanRoute])
 
 export const router = createRouter({
   routeTree,

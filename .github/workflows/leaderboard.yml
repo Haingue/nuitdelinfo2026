@@ -107,6 +107,18 @@ jobs:
           cp -r data/. leaderboard/public/data/
           echo "Données utilisées depuis le repo (data/)."
 
+      - name: S'assurer que les fichiers rescan sont présents
+        run: |
+          mkdir -p leaderboard/public/data
+          # Copie explicite des rapports rescan (leaderboard + history) s'ils existent
+          for f in data/rescan-*.json; do
+            if [ -f "$f" ]; then
+              cp "$f" leaderboard/public/data/
+              echo "rescan copié : $f"
+            fi
+          done
+          ls -la leaderboard/public/data/rescan-*.json 2>/dev/null || echo "Aucun fichier rescan trouvé."
+
       - name: Build de la SPA React
         working-directory: leaderboard
         run: |

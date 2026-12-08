@@ -6,9 +6,14 @@ Pour chaque équipe inscrite (teams/*.yml), ce script rejoue le scoring à
 des points précis de la fenêtre du défi : par défaut, pour chaque créneau
 de 15 minutes entre WINDOW_START et WINDOW_END, le commit le plus proche
 du créneau est retenu (ex. commits à 00:14, 00:25, 00:44, 00:50 ->
-créneaux 00:15, 00:30, 00:45, 01:00). Le rapport est écrit dans
-data/rescan-<timestamp>.json (leaderboard.json et scores-history.json
-restent intacts).
+créneaux 00:15, 00:30, 00:45, 01:00). Trois fichiers sont écrits dans
+le répertoire de sortie (leaderboard.json et scores-history.json restent
+intacts) :
+  - rescan-<timestamp>.json            : rapport complet (snapshots)
+  - rescan-leaderboard-<timestamp>.json : format data/leaderboard.json
+                                          (dernier snapshot + rank)
+  - rescan-history-<timestamp>.json     : format data/scores-history.json
+                                          (historique par équipe)
 
 Composantes recalculées à chaque commit cible, par reconstitution API à
 ce point dans le temps :
@@ -443,6 +448,91 @@ def rescan_team(team: Team, cfg) -> dict:
 
 
 # ----------------------------------------------------------------------
+# Export vers les formats leaderboard.json et scores-history.json
+# ----------------------------------------------------------------------
+def snapshot_total(s: dict) -> float:
+    """Score total d'un snapshot (mêmes composantes que leaderboard.json)."""
+    return round(
+        (s.get("qualite") or 0) +
+        (s.get("pente") or 0) +
+        (s.get("resilience") or 0) +
+        (s.get("heijunka") or 0) +
+        0,  # bonus_malus : non reconstitué par le rescan
+        2
+    )
+
+
+def build_leaderboard(results: list[dict], cfg) -> list[dict]:
+    """Construit une liste au format data/leaderboard.json à partir des
+    résultats du rescan : pour chaque équipe, le dernier snapshot (le plus
+    récent) sert de score final, avec rank calculé sur le score total."""
+    entries = []
+    for r in results:
+        if "error" in r or not r.get("snapshots"):
+            continue
+        last = max(r["snapshots"], key=lambda s: s["slot"])
+        qualite = last.get("qualite")
+        pente = last.get("pente")
+        resilience = last.get("resilience") or 0
+        heijunka = last.get("heijunka") or 0
+        total = snapshot_total(last)
+        entry = {
+            "team": r["team"],
+            "repo": r["repo"],
+            "score": total,
+            "breakdown": {
+                "qualite": qualite if qualite is not None else 0,
+                "pente": pente if pente is not None else 0,
+                "resilience": resilience,
+                "heijunka": heijunka,
+                "bonus_malus": 0,
+            },
+            "eligible": last.get("eligible", False),
+            "timestamp": last["commit_date"],
+            "details": {
+                "measures": {},
+                "commits": last.get("commits_count", 0),
+                "window_start": cfg.window_start.isoformat(),
+                "recoveries": last.get("recoveries", 0),
+                "quality_breakdown": last.get("quality_breakdown"),
+                "slot": last["slot"],
+                "sha": last["sha"],
+                "qualite_source": last.get("qualite_source"),
+            },
+        }
+        entries.append(entry)
+    # Tri par score décroissant puis nom d'équipe, et attribution du rank
+    entries.sort(key=lambda e: (-e["score"], e["team"]))
+    for i, e in enumerate(entries, 1):
+        e["rank"] = i
+    return entries
+
+
+def build_history(results: list[dict]) -> dict:
+    """Construit un objet au format data/scores-history.json : pour chaque
+    équipe, la liste de ses snapshots avec ts, scoring_version, total et
+    composantes."""
+    history = {}
+    for r in results:
+        if "error" in r or not r.get("snapshots"):
+            continue
+        team_name = r["team"]
+        history[team_name] = []
+        for s in r["snapshots"]:
+            history[team_name].append({
+                "ts": s["commit_date"],
+                "scoring_version": SCORING_VERSION,
+                "total": snapshot_total(s),
+                "qualite": s.get("qualite") if s.get("qualite") is not None else 0,
+                "pente": s.get("pente") if s.get("pente") is not None else 0,
+                "resilience": s.get("resilience") or 0,
+                "heijunka": s.get("heijunka") or 0,
+                "bonus_malus": 0,
+            })
+    return history
+
+
+# ----------------------------------------------------------------------
 # Main
 # ----------------------------------------------------------------------
 def main() -> None:
@@ -502,12 +592,29 @@ def main() -> None:
     }
     os.makedirs(args.output_dir, exist_ok=True)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+
+    # Rapport rescan complet (format interne, inchangé)
     out_path = os.path.join(args.output_dir, f"rescan-{stamp}.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
+
+    # Export format leaderboard.json (dernier snapshot + rank)
+    leaderboard = build_leaderboard(results, cfg)
+    lb_path = os.path.join(args.output_dir, f"rescan-leaderboard-{stamp}.json")
+    with open(lb_path, "w", encoding="utf-8") as f:
+        json.dump(leaderboard, f, ensure_ascii=False, indent=2)
+
+    # Export format scores-history.json (tous les snapshots par équipe)
+    history = build_history(results)
+    hist_path = os.path.join(args.output_dir, f"rescan-history-{stamp}.json")
+    with open(hist_path, "w", encoding="utf-8") as f:
+        json.dump(history, f, ensure_ascii=False, indent=2)
+
     n_snapshots = sum(len(r.get("snapshots", [])) for r in results)
-    logger.info("Rescan termine : %s equipes | %s snapshots | rapport=%s",
-                len(results), n_snapshots, os.path.abspath(out_path))
+    logger.info("Rescan termine : %s equipes | %s snapshots", len(results), n_snapshots)
+    logger.info("  rapport   = %s", os.path.abspath(out_path))
+    logger.info("  leaderboard = %s (%s equipes classees)", os.path.abspath(lb_path), len(leaderboard))
+    logger.info("  history     = %s (%s equipes)", os.path.abspath(hist_path), len(history))
 
 
 if __name__ == "__main__":
