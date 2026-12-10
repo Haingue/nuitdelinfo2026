@@ -118,11 +118,25 @@ class Team:
     name: str
     repo_full: str
     sonar_org: str
+    manual_adjustments: dict = None  # bonus/penalty saisis à la main dans teams/<slug>.yml
 
     @property
     def project_key(self) -> str:
         owner, name = self.repo_full.split("/")
         return f"{owner}_{name}"
+
+    @property
+    def manual_total(self) -> float:
+        """Somme des ajustements manuels (bonus + penalty) définis dans le yml."""
+        if not self.manual_adjustments:
+            return 0.0
+        manual_bonus = self.manual_adjustments.get("bonus", []) or []
+        manual_penalty = self.manual_adjustments.get("penalty", []) or []
+        return round(
+            sum(float(b.get("value", 0)) for b in manual_bonus)
+            + sum(float(p.get("value", 0)) for p in manual_penalty),
+            2,
+        )
 
 
 def resolve_inside_repo(path: str, label: str) -> str:
@@ -146,7 +160,8 @@ def load_teams(teams_dir: str) -> list[Team]:
             print(f"[warn] {path} invalide, ignoré", file=sys.stderr)
             continue
         teams.append(Team(data["team-name"], data["repo"],
-                          data.get("sonar-org", "")))
+                          data.get("sonar-org", ""),
+                          manual_adjustments=data.get("manual-adjustments", {})))
     logger.info("%s equipe(s) chargee(s) depuis %s", len(teams),
                 os.path.abspath(teams_dir))
     return teams
@@ -474,6 +489,36 @@ def quality_from_measures(measures: dict, gate: Optional[bool]) -> dict:
 
 
 # ----------------------------------------------------------------------
+# Bonus / malus (mêmes règles que scoring/scoring.py)
+# ----------------------------------------------------------------------
+def compute_bonus_malus(s: dict, prev: Optional[dict], team: Team) -> float:
+    """Bonus/malus à l'instant du snapshot, selon les règles du barème :
+    +5 si jamais resté rouge jusqu'ici, -5 si régression vs snapshot
+    précédent, -10 si quality gate rouge à cet instant, plus les
+    ajustements manuels définis dans teams/<slug>.yml.
+    """
+    bonus = 0.0
+    if s.get("never_red"):
+        bonus += 5
+    if prev is not None:
+        prev_total = (prev.get("qualite") or 0) + (prev.get("pente") or 0) \
+            + (prev.get("resilience") or 0) + (prev.get("heijunka") or 0) \
+            + (prev.get("bonus_malus") or 0)
+        cur_total = (s.get("qualite") or 0) + (s.get("pente") or 0) \
+            + (s.get("resilience") or 0) + (s.get("heijunka") or 0)
+        if cur_total < prev_total:
+            bonus -= 5
+    gate = None
+    qb = s.get("quality_breakdown")
+    if qb is not None:
+        gate = qb.get("gate_known") and qb.get("gate", 0) > 0
+    if gate is False:
+        bonus -= 10
+    bonus += team.manual_total
+    return round(bonus, 2)
+
+
+# ----------------------------------------------------------------------
 # Rescan d'une équipe
 # ----------------------------------------------------------------------
 def rescan_team(team: Team, cfg) -> dict:
@@ -532,6 +577,12 @@ def rescan_team(team: Team, cfg) -> dict:
         else:
             s["pente"] = None
 
+    # Bonus/malus (C) à chaque snapshot, en comparant avec le précédent.
+    prev_snap = None
+    for s in snapshots:
+        s["bonus_malus"] = compute_bonus_malus(s, prev_snap, team)
+        prev_snap = s
+
     return {
         "team": team.name,
         "repo": team.repo_full,
@@ -551,7 +602,7 @@ def snapshot_total(s: dict) -> float:
         (s.get("pente") or 0) +
         (s.get("resilience") or 0) +
         (s.get("heijunka") or 0) +
-        0,  # bonus_malus : non reconstitué par le rescan
+        (s.get("bonus_malus") or 0),
         2
     )
 
@@ -569,6 +620,7 @@ def build_leaderboard(results: list[dict], cfg) -> list[dict]:
         pente = last.get("pente")
         resilience = last.get("resilience") or 0
         heijunka = last.get("heijunka") or 0
+        bonus_malus = last.get("bonus_malus") or 0
         total = snapshot_total(last)
         entry = {
             "team": r["team"],
@@ -579,7 +631,7 @@ def build_leaderboard(results: list[dict], cfg) -> list[dict]:
                 "pente": pente if pente is not None else 0,
                 "resilience": resilience,
                 "heijunka": heijunka,
-                "bonus_malus": 0,
+                "bonus_malus": bonus_malus,
             },
             "eligible": last.get("eligible", False),
             "timestamp": last["commit_date"],
@@ -621,7 +673,7 @@ def build_history(results: list[dict]) -> dict:
                 "pente": s.get("pente") if s.get("pente") is not None else 0,
                 "resilience": s.get("resilience") or 0,
                 "heijunka": s.get("heijunka") or 0,
-                "bonus_malus": 0,
+                "bonus_malus": s.get("bonus_malus") or 0,
             })
     return history
 
