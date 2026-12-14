@@ -121,13 +121,22 @@
   {
     "team": "Kernel Zombies",
     "repo": "OEOEOEDZ/archives-de-demain",
-    "score": 99.32,
+    "score": 89.32,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
       "resilience": 10,
       "heijunka": 9.32,
       "bonus_malus": 0
+    },
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
     },
     "eligible": true,
     "timestamp": "2026-12-04T07:09:18.806791+00:00",
@@ -180,7 +189,7 @@
   {
     "team": "Root Access",
     "repo": "youssef-ayari/NI2018",
-    "score": 97.95,
+    "score": 87.95,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
@@ -234,7 +243,16 @@
         "high": 0
       }
     },
-    "rank": 4
+    "rank": 4,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "spyder edn",
@@ -299,7 +317,7 @@
   {
     "team": "LUCIA CAMINOS",
     "repo": "nuit-lucide/nuitlucide",
-    "score": 94.73,
+    "score": 109.73,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
@@ -354,12 +372,22 @@
       }
     },
     "rank": 6,
-    "demo_url": "https://nuitlucide.fr"
+    "demo_url": "https://nuitlucide.fr",
+    "manual_adjustments": {
+      "bonus": [
+        {
+          "value": 15,
+          "reason": "Excellente progression (workflow mise en place dès le début) et projet abouti"
+        }
+      ],
+      "penalty": [],
+      "total": 15
+    }
   },
   {
     "team": "1 of 1's",
     "repo": "amazing-source/nuit-de-l-info",
-    "score": 94.22,
+    "score": 109.22,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
@@ -414,7 +442,17 @@
       }
     },
     "rank": 7,
-    "demo_url": "https://souvenirsdufutur.tech"
+    "demo_url": "https://souvenirsdufutur.tech",
+    "manual_adjustments": {
+      "bonus": [
+        {
+          "value": 15,
+          "reason": "Excellente progression  (workflow mise en place dès le début) et projet abouti"
+        }
+      ],
+      "penalty": [],
+      "total": 15
+    }
   },
   {
     "team": "esione",
@@ -479,7 +517,7 @@
   {
     "team": "Chuck Norris forever",
     "repo": "hugorouff/nuit-info-2026",
-    "score": 92.66,
+    "score": 82.66,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
@@ -533,7 +571,16 @@
         "high": 0
       }
     },
-    "rank": 9
+    "rank": 9,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Les Cafards du Net",
@@ -598,7 +645,7 @@
   {
     "team": "lablabi lab",
     "repo": "lost4onin/4D-Museum",
-    "score": 92.1,
+    "score": 82.1,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
@@ -653,12 +700,21 @@
       }
     },
     "rank": 11,
-    "demo_url": "https://4-d-museum.vercel.app"
+    "demo_url": "https://4-d-museum.vercel.app",
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Ctrl + C",
     "repo": "JUC0AG0G0/CTRL-C-nuit-de-linfo-2026",
-    "score": 92.02,
+    "score": 102.02,
     "breakdown": {
       "qualite": 60,
       "pente": 18,
@@ -713,7 +769,17 @@
       }
     },
     "rank": 12,
-    "demo_url": "https://ctrlc-ndi-2026.julescorneille.fr"
+    "demo_url": "https://ctrlc-ndi-2026.julescorneille.fr",
+    "manual_adjustments": {
+      "bonus": [
+        {
+          "value": 10,
+          "reason": "Projet abouti"
+        }
+      ],
+      "penalty": [],
+      "total": 10
+    }
   },
   {
     "team": "PROS",
@@ -1017,7 +1083,7 @@
   {
     "team": "Claude is geminiing",
     "repo": "MaxenceLAURENCE/nuit_info_2026",
-    "score": 91.2,
+    "score": 81.2,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
@@ -1071,7 +1137,16 @@
         "high": 0
       }
     },
-    "rank": 18
+    "rank": 18,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Andiamo",
@@ -1135,7 +1210,7 @@
   {
     "team": "Git Push n Pray",
     "repo": "GIT-PUSH-n-PRAY/nuit-de-linfo-2026",
-    "score": 90.53,
+    "score": 95.53,
     "breakdown": {
       "qualite": 60,
       "pente": 19.53,
@@ -1190,12 +1265,27 @@
       }
     },
     "rank": 20,
-    "demo_url": "https://www.gitpushnpray.eu/"
+    "demo_url": "https://www.gitpushnpray.eu/",
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": 5,
+      "bonus": [
+        {
+          "value": 15,
+          "reason": "Excellente progression et projet abouti"
+        }
+      ]
+    }
   },
   {
     "team": "erreur⁸",
     "repo": "NVTeyKozZ/Nuit_Info",
-    "score": 90.49,
+    "score": 80.49,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
@@ -1249,7 +1339,16 @@
         "high": 0
       }
     },
-    "rank": 21
+    "rank": 21,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "RedRum",
@@ -1314,7 +1413,7 @@
   {
     "team": "Les K-Lopards",
     "repo": "Les-K-Lopards/NuitInfo2026",
-    "score": 87.29,
+    "score": 77.29,
     "breakdown": {
       "qualite": 60,
       "pente": 13.33,
@@ -1368,7 +1467,16 @@
         "high": 0
       }
     },
-    "rank": 23
+    "rank": 23,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Ca marchait en local",
@@ -1432,7 +1540,7 @@
   {
     "team": "kurkkumopo",
     "repo": "Kurkkumopo-NDI-2026/ndi-2026-kurkkumopo-namib",
-    "score": 80.53,
+    "score": 80.39,
     "breakdown": {
       "qualite": 60,
       "pente": 3.33,
@@ -1632,7 +1740,7 @@
   {
     "team": "les pageyeurs d'or du code",
     "repo": "raphaelgery2505-blip/Les-pageyeurs-d-or-du-code",
-    "score": 77.18,
+    "score": 67.18,
     "breakdown": {
       "qualite": 48,
       "pente": 20,
@@ -1686,12 +1794,21 @@
         "high": -1
       }
     },
-    "rank": 28
+    "rank": 28,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Les barbares",
     "repo": "valentinloyal/la-nuit-au-muse-aka-Les-barbares-aka-la-nuit-de-l-info",
-    "score": 76.25,
+    "score": 66.25,
     "breakdown": {
       "qualite": 60,
       "pente": 1.83,
@@ -1745,7 +1862,16 @@
         "high": 0
       }
     },
-    "rank": 29
+    "rank": 29,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Friteuse a RAM",
@@ -1810,7 +1936,7 @@
   {
     "team": "Itherys",
     "repo": "LeBaptouBaptiste/MemoRAMa",
-    "score": 74.08,
+    "score": 79.08,
     "breakdown": {
       "qualite": 60,
       "pente": 0,
@@ -1864,12 +1990,27 @@
         "high": 0
       }
     },
-    "rank": 31
+    "rank": 31,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": 5,
+      "bonus": [
+        {
+          "value": 15,
+          "reason": "Excellente progression et projet abouti"
+        }
+      ]
+    }
   },
   {
     "team": "Kaizen Warriors",
     "repo": "touziachref08-dev/kaizen-museum",
-    "score": 72.54,
+    "score": 62.54,
     "breakdown": {
       "qualite": 43,
       "pente": 20,
@@ -1922,7 +2063,16 @@
         "high": 0
       }
     },
-    "rank": 32
+    "rank": 32,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "X-Mind",
@@ -1986,7 +2136,7 @@
   {
     "team": "La nuit du VibeCode",
     "repo": "theoblaise1/NDI-2026-toyota",
-    "score": 71.74,
+    "score": 61.74,
     "breakdown": {
       "qualite": 60,
       "pente": 0,
@@ -2041,12 +2191,21 @@
       }
     },
     "rank": 34,
-    "demo_url": "https://theoblaise1.github.io/NDI-2026-toyota/"
+    "demo_url": "https://theoblaise1.github.io/NDI-2026-toyota/",
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "EPI_Leaders",
     "repo": "epi-leaders/musee-2046",
-    "score": 70.99,
+    "score": 60.99,
     "breakdown": {
       "qualite": 60,
       "pente": 0,
@@ -2101,12 +2260,21 @@
       }
     },
     "rank": 35,
-    "demo_url": "https://epi-leaders.github.io/musee-2046/"
+    "demo_url": "https://epi-leaders.github.io/musee-2046/",
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Amadeus",
     "repo": "amadeus-squad/defi-principal",
-    "score": 70.96,
+    "score": 85.96,
     "breakdown": {
       "qualite": 60,
       "pente": 4.67,
@@ -2160,12 +2328,22 @@
         "high": 0
       }
     },
-    "rank": 36
+    "rank": 36,
+    "manual_adjustments": {
+      "bonus": [
+        {
+          "value": 15,
+          "reason": "Excellente progression et projet abouti"
+        }
+      ],
+      "penalty": [],
+      "total": 15
+    }
   },
   {
     "team": "Unzip Me",
     "repo": "CelestePihen/nuitinfo-2026",
-    "score": 70.95,
+    "score": 85.95,
     "breakdown": {
       "qualite": 60,
       "pente": 0,
@@ -2219,7 +2397,17 @@
         "high": 0
       }
     },
-    "rank": 37
+    "rank": 37,
+    "manual_adjustments": {
+      "bonus": [
+        {
+          "value": 15,
+          "reason": "Excellente progression et projet abouti"
+        }
+      ],
+      "penalty": [],
+      "total": 15
+    }
   },
   {
     "team": "NightShift",
@@ -2352,7 +2540,7 @@
   {
     "team": "Equipe 7",
     "repo": "Erwan-7/musee-2046",
-    "score": 57.68,
+    "score": 47.68,
     "breakdown": {
       "qualite": 50.67,
       "pente": 0,
@@ -2406,12 +2594,21 @@
         "high": 0
       }
     },
-    "rank": 40
+    "rank": 40,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "da builders",
     "repo": "achour2003/nuitdelinfo2026",
-    "score": 55.47,
+    "score": 45.47,
     "breakdown": {
       "qualite": 38,
       "pente": 13.33,
@@ -2466,12 +2663,21 @@
       }
     },
     "rank": 41,
-    "demo_url": "https://museum.84-46-249-140.sslip.io/"
+    "demo_url": "https://museum.84-46-249-140.sslip.io/",
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "SUNNY",
     "repo": "namib-guard-team/namib-guard",
-    "score": 55,
+    "score": 45,
     "breakdown": {
       "qualite": 40,
       "pente": 14.67,
@@ -2525,7 +2731,16 @@
         "high": 0
       }
     },
-    "rank": 42
+    "rank": 42,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Carrousel2",
@@ -2589,7 +2804,7 @@
   {
     "team": "Les Spectres d'Hadès",
     "repo": "Ulrichjack/ndi-2026-3il",
-    "score": 46.87,
+    "score": 36.87,
     "breakdown": {
       "qualite": 33,
       "pente": 12,
@@ -2644,7 +2859,16 @@
       }
     },
     "rank": 44,
-    "demo_url": "https://chronos-2046.onrender.com"
+    "demo_url": "https://chronos-2046.onrender.com",
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "VNStack",
@@ -2709,7 +2933,7 @@
   {
     "team": "Les Spectres d'Hades",
     "repo": "Ulrichjack/ndi-2026-3il",
-    "score": 37,
+    "score": 27,
     "breakdown": {
       "qualite": 33,
       "pente": 2.13,
@@ -2764,12 +2988,21 @@
       }
     },
     "rank": 46,
-    "demo_url": "https://chronos-2046.onrender.com"
+    "demo_url": "https://chronos-2046.onrender.com",
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Cherche Alternance/Stage",
     "repo": "Ninqo/Musee-de-etrange",
-    "score": 34.76,
+    "score": 24.76,
     "breakdown": {
       "qualite": 30.25,
       "pente": 0,
@@ -2823,12 +3056,21 @@
         "high": 0
       }
     },
-    "rank": 47
+    "rank": 47,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Bringjensenback(update he is back)",
     "repo": "Boj4ckk/projet_nuit_info",
-    "score": 34.03,
+    "score": 24.03,
     "breakdown": {
       "qualite": 33,
       "pente": 0,
@@ -2882,12 +3124,21 @@
         "high": 0
       }
     },
-    "rank": 48
+    "rank": 48,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "CAPELLO",
     "repo": "zo9lifa/fieldready",
-    "score": 33.54,
+    "score": 23.54,
     "breakdown": {
       "qualite": 33,
       "pente": 10,
@@ -2941,12 +3192,21 @@
         "high": 0
       }
     },
-    "rank": 49
+    "rank": 49,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "La Team en Mobilité",
     "repo": "LePetit45/NDI-2026",
-    "score": 30.09,
+    "score": 20.09,
     "breakdown": {
       "qualite": 26.22,
       "pente": 2.15,
@@ -3000,7 +3260,16 @@
         "high": 0
       }
     },
-    "rank": 50
+    "rank": 50,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "ANTRE",
@@ -3064,7 +3333,7 @@
   {
     "team": "portail de cookies",
     "repo": "Amaxi76/nuitdelinfo",
-    "score": 23.6,
+    "score": 13.6,
     "breakdown": {
       "qualite": 23,
       "pente": 0,
@@ -3118,7 +3387,16 @@
         "high": 0
       }
     },
-    "rank": 52
+    "rank": 52,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "Et puis thonpy",
@@ -3300,7 +3578,7 @@
   {
     "team": "ENI4C 1202",
     "repo": "lynalamloum/Nuit-de-l-informatique-03-12-26-",
-    "score": 9.25,
+    "score": -0.75,
     "breakdown": {
       "qualite": 5,
       "pente": 3.33,
@@ -3347,12 +3625,21 @@
         "high": 0
       }
     },
-    "rank": 56
+    "rank": 56,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "EPI&CoAuthoredByClodeOpus5.5",
     "repo": "LeClownBozo-set/Nuit-du-goon-2026",
-    "score": 8.62,
+    "score": -1.38,
     "breakdown": {
       "qualite": 5,
       "pente": 0,
@@ -3399,7 +3686,16 @@
         "high": 0
       }
     },
-    "rank": 57
+    "rank": 57,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "hardCoded",
@@ -3462,7 +3758,7 @@
   {
     "team": "Gemba",
     "repo": "25038-ux/memoria-2046",
-    "score": 2.56,
+    "score": -7.44,
     "breakdown": {
       "qualite": 0,
       "pente": 0,
@@ -3509,7 +3805,16 @@
         "high": -1
       }
     },
-    "rank": 59
+    "rank": 59,
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   },
   {
     "team": "4bits",
@@ -3566,7 +3871,7 @@
   {
     "team": "Les Noctambules",
     "repo": "fotso001/namib-cockpit",
-    "score": -0.7,
+    "score": -10.7,
     "breakdown": {
       "qualite": 0,
       "pente": 0,
@@ -3614,6 +3919,15 @@
       }
     },
     "rank": 61,
-    "demo_url": "https://namib-cockpit-production.up.railway.app"
+    "demo_url": "https://namib-cockpit-production.up.railway.app",
+    "manual_adjustments": {
+      "penalty": [
+        {
+          "value": -10,
+          "reason": "Score non représentatif, analyse intégrée trop tard"
+        }
+      ],
+      "total": -10
+    }
   }
 ]
