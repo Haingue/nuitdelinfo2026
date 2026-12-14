@@ -3,7 +3,7 @@
 team-name: "Les Noctambules"
 repo: "fotso001/namib-cockpit"
 identity-hash: "265eacb5ead770cc3a6e50d88e05cfa2f51b7e22629c901846d3cdcb0e41e258"
-sonar-org: "https://sonarcloud.io/project/configuration?id=fotso001_namib-cockpit"
+sonar-org: "fotso001"
 
 # === FICHIER D'APPEL — ne pas modifier ===
 name: "TPS Challenge — Appel de l'usine qualité"
@@ -20,7 +20,7 @@ jobs:
     with:
       team-name: "Les Noctambules"
       identity-hash: "265eacb5ead770cc3a6e50d88e05cfa2f51b7e22629c901846d3cdcb0e41e258"
-      sonar-org: "https://sonarcloud.io/project/configuration?id=fotso001_namib-cockpit"
+      sonar-org: "fotso001"
     secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 # === FIN DU FICHIER D'APPEL ===
